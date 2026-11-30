@@ -1,6 +1,6 @@
 {
  "Adyen": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "7862254": {
     "id": "7862254",
@@ -143,20 +143,8 @@
   }
  },
  "Backbase": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
-   "https://www.backbase.com/careers/jobs/8305310-solution-architect": {
-    "id": "https://www.backbase.com/careers/jobs/8305310-solution-architect",
-    "location": "",
-    "title": "8305310 solution architect",
-    "url": "https://www.backbase.com/careers/jobs/8305310-solution-architect"
-   },
-   "https://www.backbase.com/careers/jobs/8305324-project-manager": {
-    "id": "https://www.backbase.com/careers/jobs/8305324-project-manager",
-    "location": "",
-    "title": "8305324 project manager",
-    "url": "https://www.backbase.com/careers/jobs/8305324-project-manager"
-   },
    "https://www.backbase.com/careers/jobs/8330193-lead-principal-business-analyst": {
     "id": "https://www.backbase.com/careers/jobs/8330193-lead-principal-business-analyst",
     "location": "",
@@ -186,27 +174,27 @@
     "location": "",
     "title": "8405439 senior solution architect",
     "url": "https://www.backbase.com/careers/jobs/8405439-senior-solution-architect"
+   },
+   "https://www.backbase.com/careers/jobs/8418646-senior-product-manager": {
+    "id": "https://www.backbase.com/careers/jobs/8418646-senior-product-manager",
+    "location": "",
+    "title": "8418646 senior product manager",
+    "url": "https://www.backbase.com/careers/jobs/8418646-senior-product-manager"
    }
   }
  },
  "Bird": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {}
  },
  "Bol": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "8230359002": {
     "id": "8230359002",
     "location": "Utrecht",
     "title": "Marketing Data Analyst",
     "url": "https://banen.bol.com/vacature/8230359002/?gh_jid=8230359002"
-   },
-   "8720264002": {
-    "id": "8720264002",
-    "location": "Utrecht",
-    "title": "Marketing Intelligence Analyst",
-    "url": "https://banen.bol.com/vacature/8720264002/?gh_jid=8720264002"
    },
    "8785155002": {
     "id": "8785155002",
@@ -219,17 +207,11 @@
     "location": "Utrecht",
     "title": "Process Improvement Specialist Supplier Operations",
     "url": "https://banen.bol.com/vacature/8885066002/?gh_jid=8885066002"
-   },
-   "8934978002": {
-    "id": "8934978002",
-    "location": "Utrecht",
-    "title": "Supply Chain Analyst - Commercial Demand Fashion",
-    "url": "https://banen.bol.com/vacature/8934978002/?gh_jid=8934978002"
    }
   }
  },
  "Bolt": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "https://bolt.eu/en/careers/positions/0eaa3a50-323a-4756-80e0-0c6963b94c31": {
     "id": "https://bolt.eu/en/careers/positions/0eaa3a50-323a-4756-80e0-0c6963b94c31",
@@ -240,7 +222,7 @@
   }
  },
  "Booking": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "29692": {
     "id": "29692",
@@ -326,11 +308,11 @@
     "title": "Project Manager Finance and Procurement Systems",
     "url": "https://jobs.booking.com/booking/jobs/30511"
    },
-   "30573": {
-    "id": "30573",
+   "30538": {
+    "id": "30538",
     "location": "Amsterdam, Netherlands",
-    "title": "Customer Success Manager - Spanish speaking",
-    "url": "https://jobs.booking.com/booking/jobs/30573"
+    "title": "Security Product Manager",
+    "url": "https://jobs.booking.com/booking/jobs/30538"
    },
    "30577": {
     "id": "30577",
@@ -371,7 +353,7 @@
   }
  },
  "Catawiki": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "https://catawiki.careers/vacancies/senior-director-people-operations-and-facilities-netherlands-3533168-8164032": {
     "id": "https://catawiki.careers/vacancies/senior-director-people-operations-and-facilities-netherlands-3533168-8164032",
@@ -387,8 +369,19 @@
    }
   }
  },
+ "Chainels": {
+  "checked_at": "2026-11-30T07:08:45+00:00",
+  "items": {
+   "page-f8f6dcae7ee8": {
+    "id": "page-f8f6dcae7ee8",
+    "location": "",
+    "title": "Careers page content changed - check it",
+    "url": "https://chainels.factorial.com/"
+   }
+  }
+ },
  "Channable": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "2786321": {
     "id": "2786321",
@@ -399,7 +392,7 @@
   }
  },
  "EPI Company": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "https://careers.epicompany.eu/jobs/8151895-b2b-partner-operations-specialist-fintech-payments-remote-first": {
     "id": "https://careers.epicompany.eu/jobs/8151895-b2b-partner-operations-specialist-fintech-payments-remote-first",
@@ -410,7 +403,7 @@
   }
  },
  "Just Eat Takeaway": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "https://careers.justeattakeaway.com/global/en/job/R_051567/Operations-Manager-BeLux": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_051567/Operations-Manager-BeLux",
@@ -459,12 +452,6 @@
     "location": "",
     "title": "Senior Product Manager",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_053390/Senior-Product-Manager"
-   },
-   "https://careers.justeattakeaway.com/global/en/job/R_053493/Senior-Product-Manager": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_053493/Senior-Product-Manager",
-    "location": "",
-    "title": "Senior Product Manager",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_053493/Senior-Product-Manager"
    },
    "https://careers.justeattakeaway.com/global/en/job/R_053635/Retail-Media-Analyst": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_053635/Retail-Media-Analyst",
@@ -547,10 +534,10 @@
   }
  },
  "Klarna": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
-   "page-11293c90219e": {
-    "id": "page-11293c90219e",
+   "page-95aeeca097d6": {
+    "id": "page-95aeeca097d6",
     "location": "",
     "title": "Careers page content changed - check it",
     "url": "https://jobs.deel.com/klarna?locationIds=a013b13b-89f0-4d4b-9675-88594255fd0c"
@@ -558,7 +545,7 @@
   }
  },
  "Lightspeed": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "https://www.lightspeedhq.com/careers/job/senior-partner-development-manager-hospitality-partnerships/5b6a8237-9f59-4046-a726-9f2363059e9b": {
     "id": "https://www.lightspeedhq.com/careers/job/senior-partner-development-manager-hospitality-partnerships/5b6a8237-9f59-4046-a726-9f2363059e9b",
@@ -569,11 +556,11 @@
   }
  },
  "Miro": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {}
  },
  "Mollie": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "15979103-234f-4017-874e-a4b5c141f063": {
     "id": "15979103-234f-4017-874e-a4b5c141f063",
@@ -586,18 +573,6 @@
     "location": "Amsterdam (remote)",
     "title": "Solution Engineer I",
     "url": "https://jobs.ashbyhq.com/mollie/65ce6d8d-1ea4-47b7-a148-ae8b0812ee72"
-   },
-   "9c3e0b6f-ce76-4bd7-9144-cabce7d5b555": {
-    "id": "9c3e0b6f-ce76-4bd7-9144-cabce7d5b555",
-    "location": "Milan / Berlin / Amsterdam (remote)",
-    "title": "Senior Product Manager - Business Banking",
-    "url": "https://jobs.ashbyhq.com/mollie/9c3e0b6f-ce76-4bd7-9144-cabce7d5b555"
-   },
-   "9c99ed58-ef98-4d3c-8f28-1e53785cc6c0": {
-    "id": "9c99ed58-ef98-4d3c-8f28-1e53785cc6c0",
-    "location": "Amsterdam / Milan / Berlin (remote)",
-    "title": "Senior Product Manager - Business Banking",
-    "url": "https://jobs.ashbyhq.com/mollie/9c99ed58-ef98-4d3c-8f28-1e53785cc6c0"
    },
    "9f9528c2-9708-4e53-ae9c-43edeb0007e9": {
     "id": "9f9528c2-9708-4e53-ae9c-43edeb0007e9",
@@ -631,11 +606,11 @@
   }
  },
  "Notion": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {}
  },
  "Otrium": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "list-76443f88f9c2": {
     "id": "list-76443f88f9c2",
@@ -647,7 +622,7 @@
   }
  },
  "Picnic": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands": {
     "id": "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands",
@@ -664,46 +639,46 @@
   }
  },
  "Rituals": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {}
  },
  "Sendcloud": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {}
  },
  "Silverflow": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {}
  },
  "Swapfiets": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {}
  },
  "Tebi": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "9196e58c-31cb-4dc6-a835-a58e3f4e84be": {
     "id": "9196e58c-31cb-4dc6-a835-a58e3f4e84be",
     "location": "Amsterdam",
     "title": "Senior Product Manager - AI Team",
     "url": "https://jobs.ashbyhq.com/tebi/9196e58c-31cb-4dc6-a835-a58e3f4e84be"
+   },
+   "ced63465-9342-406f-9c07-dede985b3f9e": {
+    "id": "ced63465-9342-406f-9c07-dede985b3f9e",
+    "location": "Amsterdam",
+    "title": "Revenue Operations Manager",
+    "url": "https://jobs.ashbyhq.com/tebi/ced63465-9342-406f-9c07-dede985b3f9e"
    }
   }
  },
  "Tiqets": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
-   "product-manager-performance-marketing": {
-    "id": "product-manager-performance-marketing",
+   "product-marketing-tech-performance": {
+    "id": "product-marketing-tech-performance",
     "location": "",
-    "title": "Product Manager Performance Marketing",
-    "url": "https://tiqets.homerun.co/product-manager-performance-marketing"
-   },
-   "senior-data-analyst-2": {
-    "id": "senior-data-analyst-2",
-    "location": "",
-    "title": "Senior Data Analyst 2",
-    "url": "https://tiqets.homerun.co/senior-data-analyst-2"
+    "title": "Product Marketing Tech Performance",
+    "url": "https://tiqets.homerun.co/product-marketing-tech-performance"
    },
    "senior-product-manager-b2c": {
     "id": "senior-product-manager-b2c",
@@ -714,7 +689,7 @@
   }
  },
  "Vinted": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "https://careers.vinted.com/jobs/j/4429199101": {
     "id": "https://careers.vinted.com/jobs/j/4429199101",
@@ -733,11 +708,17 @@
     "location": "",
     "title": "Director of Product, Order",
     "url": "https://careers.vinted.com/jobs/j/5034631101"
+   },
+   "https://careers.vinted.com/jobs/j/5048321101": {
+    "id": "https://careers.vinted.com/jobs/j/5048321101",
+    "location": "",
+    "title": "Senior Technical Program Manager, 10x Scale Infrastructure Program",
+    "url": "https://careers.vinted.com/jobs/j/5048321101"
    }
   }
  },
  "Woolsocks": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "junior-operations-specialist": {
     "id": "junior-operations-specialist",
@@ -760,7 +741,7 @@
   }
  },
  "Zenchef": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
    "page-5ce6300482dd": {
     "id": "page-5ce6300482dd",
@@ -771,25 +752,13 @@
   }
  },
  "bunq": {
-  "checked_at": "2026-11-27T06:57:06+00:00",
+  "checked_at": "2026-11-30T07:08:45+00:00",
   "items": {
-   "https://careers.bunq.com/positions/head-of-product-6": {
-    "id": "https://careers.bunq.com/positions/head-of-product-6",
-    "location": "",
-    "title": "Head of ProductProductAmsterdam, Sofiahead-of-product-6",
-    "url": "https://careers.bunq.com/positions/head-of-product-6"
-   },
    "https://careers.bunq.com/positions/product-owner-credit": {
     "id": "https://careers.bunq.com/positions/product-owner-credit",
     "location": "",
     "title": "Product Owner - CreditProductAmsterdamproduct-owner-credit",
     "url": "https://careers.bunq.com/positions/product-owner-credit"
-   },
-   "https://careers.bunq.com/positions/senior-product-owner-1": {
-    "id": "https://careers.bunq.com/positions/senior-product-owner-1",
-    "location": "",
-    "title": "(Senior) Product OwnerProductAmsterdamsenior-product-owner-1",
-    "url": "https://careers.bunq.com/positions/senior-product-owner-1"
    }
   }
  }
