@@ -1,11 +1,24 @@
 {
- "run_at": "2026-11-27T06:28:07+00:00",
- "new": [],
+ "run_at": "2026-11-30T06:47:52+00:00",
+ "new": [
+  {
+   "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
+   "title": "B2B MARKETING INTERN",
+   "url": "https://careers.eventim.nl/o/b2b-marketing-intern",
+   "location": "",
+   "company": "Eventim"
+  },
+  {
+   "id": "https://www.stage-entertainment.nl/vacancy/deputy-company-manager-0",
+   "title": "Deputy Company Manager",
+   "url": "https://www.stage-entertainment.nl/vacancy/deputy-company-manager-0",
+   "location": "",
+   "company": "Stage Entertainment"
+  }
+ ],
  "closed": [],
  "errors": {},
- "baseline_sources": [
-  "Stage Entertainment"
- ],
+ "baseline_sources": [],
  "counts": {
   "CM.com": 18,
   "Fever": 11,
@@ -13,10 +26,10 @@
   "Weeztix": 6,
   "Bleep": 1,
   "Celebratix": 1,
-  "Eventim": 4,
+  "Eventim": 5,
   "Fastlane": 5,
   "Tixly": 1,
   "WeTicket": 1,
-  "Stage Entertainment": 8
+  "Stage Entertainment": 9
  }
 }
