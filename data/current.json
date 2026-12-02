@@ -1,6 +1,6 @@
 {
  "Bleep": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "page-f7dba9f468c5": {
     "id": "page-f7dba9f468c5",
@@ -11,7 +11,7 @@
   }
  },
  "CM.com": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "2697688": {
     "id": "2697688",
@@ -39,7 +39,7 @@
    },
    "2773474": {
     "id": "2773474",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "location": "Breda, Noord-Brabant, Netherlands",
     "title": "AI Software Development Internship",
     "url": "https://jobs.cm.com/o/ai-software-development-internship"
    },
@@ -48,12 +48,6 @@
     "location": "Amsterdam, Noord-Holland, Netherlands",
     "title": "AI Internship",
     "url": "https://jobs.cm.com/o/ai-internship"
-   },
-   "2774118": {
-    "id": "2774118",
-    "location": "Breda, Noord-Brabant, Netherlands",
-    "title": "Events & Facility Internship",
-    "url": "https://jobs.cm.com/o/events-facility-internship"
    },
    "2787107": {
     "id": "2787107",
@@ -115,6 +109,12 @@
     "title": "iOS Developer",
     "url": "https://jobs.cm.com/o/ios-developer-3"
    },
+   "2849477": {
+    "id": "2849477",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "Junior IT Engineer (NOC)",
+    "url": "https://jobs.cm.com/o/junior-it-engineer-noc-5"
+   },
    "748554": {
     "id": "748554",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -124,7 +124,7 @@
   }
  },
  "Celebratix": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "page-38f9c1cb8948": {
     "id": "page-38f9c1cb8948",
@@ -135,7 +135,7 @@
   }
  },
  "Eventim": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "https://careers.eventim.nl/o/b2b-marketing-intern": {
     "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
@@ -170,7 +170,7 @@
   }
  },
  "Fastlane": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager": {
     "id": "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager",
@@ -205,7 +205,7 @@
   }
  },
  "Fever": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "4940985101": {
     "id": "4940985101",
@@ -276,7 +276,7 @@
   }
  },
  "Stage Entertainment": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring": {
     "id": "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring",
@@ -341,8 +341,20 @@
   }
  },
  "Stager": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
+   "internship-business-development-marketing-3": {
+    "id": "internship-business-development-marketing-3",
+    "location": "",
+    "title": "Internship Business Development Marketing 3",
+    "url": "https://stager.homerun.co/internship-business-development-marketing-3"
+   },
+   "internship-software-engineer-2": {
+    "id": "internship-software-engineer-2",
+    "location": "",
+    "title": "Internship Software Engineer 2",
+    "url": "https://stager.homerun.co/internship-software-engineer-2"
+   },
    "operations-executive": {
     "id": "operations-executive",
     "location": "",
@@ -358,7 +370,7 @@
   }
  },
  "Tixly": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "list-d13bb18cf207": {
     "id": "list-d13bb18cf207",
@@ -370,7 +382,7 @@
   }
  },
  "WeTicket": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "page-cb9a9216ef2a": {
     "id": "page-cb9a9216ef2a",
@@ -381,7 +393,7 @@
   }
  },
  "Weeztix": {
-  "checked_at": "2026-12-01T07:44:55+00:00",
+  "checked_at": "2026-12-02T07:43:54+00:00",
   "items": {
    "2220560": {
     "id": "2220560",

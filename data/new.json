@@ -1,21 +1,43 @@
 {
- "run_at": "2026-12-01T07:44:55+00:00",
+ "run_at": "2026-12-02T07:43:54+00:00",
  "new": [
   {
-   "id": "https://www.stage-entertainment.nl/vacancy/assistent-company-manager",
-   "title": "Assistent Company Manager",
-   "url": "https://www.stage-entertainment.nl/vacancy/assistent-company-manager",
+   "id": "2849477",
+   "title": "Junior IT Engineer (NOC)",
+   "url": "https://jobs.cm.com/o/junior-it-engineer-noc-5",
+   "location": "Breda, Noord-Brabant, Netherlands",
+   "company": "CM.com"
+  },
+  {
+   "id": "internship-business-development-marketing-3",
+   "title": "Internship Business Development Marketing 3",
+   "url": "https://stager.homerun.co/internship-business-development-marketing-3",
    "location": "",
-   "company": "Stage Entertainment"
+   "company": "Stager"
+  },
+  {
+   "id": "internship-software-engineer-2",
+   "title": "Internship Software Engineer 2",
+   "url": "https://stager.homerun.co/internship-software-engineer-2",
+   "location": "",
+   "company": "Stager"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "id": "2774118",
+   "location": "Breda, Noord-Brabant, Netherlands",
+   "title": "Events & Facility Internship",
+   "url": "https://jobs.cm.com/o/events-facility-internship",
+   "company": "CM.com"
+  }
+ ],
  "errors": {},
  "baseline_sources": [],
  "counts": {
   "CM.com": 18,
   "Fever": 11,
-  "Stager": 2,
+  "Stager": 4,
   "Weeztix": 6,
   "Bleep": 1,
   "Celebratix": 1,
