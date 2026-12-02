@@ -2,7 +2,7 @@ name: careers-watch
 
 on:
   schedule:
-    - cron: "30 5 * * 1-5"   # 05:30 UTC on weekdays = 06:30 Amsterdam in winter, 07:30 in summer
+    - cron: "30 5 * * 1,3,5"   # 05:30 UTC Mon/Wed/Fri = 06:30 Amsterdam in winter (weekdays until 2 Dec 2026)
   workflow_dispatch:          # adds a "Run workflow" button for manual runs
 
 permissions:
@@ -11,7 +11,7 @@ permissions:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

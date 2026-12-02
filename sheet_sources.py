@@ -47,7 +47,10 @@ def lever(board, eu=False):
         if (j.get("workplaceType") or "").lower() == "remote":
             loc += " (remote)"
         if ts.in_nl(loc):
-            it = item(j["id"], j.get("text"), j.get("hostedUrl"), loc)
+            text = "\n".join([j.get("descriptionPlain") or ""]
+                              + [(l.get("text") or "") + "\n" + (l.get("content") or "") for l in j.get("lists") or []]
+                              + [j.get("additionalPlain") or ""])
+            it = item(j["id"], j.get("text"), j.get("hostedUrl"), loc, text.strip())
             out[it["id"]] = it
     return out
 
@@ -74,7 +77,9 @@ def personio(host):
         offices = [p.findtext("office") or ""] + [o.text or "" for o in p.iter("additionalOffice")]
         loc = " / ".join(o for o in offices if o)
         if ts.in_nl(loc):
-            it = item(pid, title, f"https://{host}/job/{pid}", loc)
+            text = "\n".join((d.findtext("name") or "") + "\n" + (d.findtext("value") or "")
+                              for d in p.iter("jobDescription"))
+            it = item(pid, title, f"https://{host}/job/{pid}", loc, text.strip())
             out[it["id"]] = it
     return out
 
@@ -84,7 +89,10 @@ def generic_page(page, name, url):
     try:
         return ts.jobs_on_page(page, name, url, min_expected=1)
     except RuntimeError:
-        return page_text_hash(page, url)
+        out = page_text_hash(page, url)
+        for v in out.values():
+            v["fallback"] = True     # no job links found: watch.py reports this as a warning
+        return out
 
 
 def reader_for(name, url):

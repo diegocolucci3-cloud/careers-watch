@@ -12,7 +12,7 @@ from urllib.parse import urljoin
 import hashlib
 import urllib.request
 
-from watch import http_get, item, recruitee_api, homerun_sitemap, page_text_hash, NL_PLACES, REMOTE_EU, UA
+from watch import http_get, item, recruitee_api, homerun_sitemap, page_text_hash, NL_PLACES, REMOTE_EU, UA, bad_title, slug_title
 
 DEBUG = pathlib.Path(__file__).parent / "data" / "tech" / "debug"
 
@@ -24,12 +24,12 @@ def in_nl(loc):
 
 # ---------- feeds ----------
 def greenhouse(board):
-    data = json.loads(http_get(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs"))
+    data = json.loads(http_get(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true"))
     out = {}
     for j in data.get("jobs", []):
         loc = (j.get("location") or {}).get("name", "")
         if in_nl(loc):
-            it = item(j["id"], j.get("title"), j.get("absolute_url"), loc)
+            it = item(j["id"], j.get("title"), j.get("absolute_url"), loc, j.get("content") or "")
             out[it["id"]] = it
     return out
 
@@ -43,7 +43,8 @@ def ashby(board):
         if j.get("isRemote") or j.get("workplaceType") == "Remote":
             loc += " (remote)"
         if in_nl(loc) or (("remote" in loc.lower()) and re.search(r"europe|emea", loc, re.I)):
-            it = item(j["id"], j.get("title"), j.get("jobUrl"), loc)
+            it = item(j["id"], j.get("title"), j.get("jobUrl"), loc,
+                      j.get("descriptionPlain") or j.get("descriptionHtml") or "")
             out[it["id"]] = it
     return out
 
@@ -59,7 +60,8 @@ def booking():
             d = j.get("data", j)
             slug = d.get("slug") or d.get("req_id")
             loc = d.get("full_location") or d.get("location_name") or d.get("city") or ""
-            it = item(slug, d.get("title"), f"https://jobs.booking.com/booking/jobs/{slug}", loc)
+            text = "\n".join(str(d.get(f) or "") for f in ("description", "responsibilities", "qualifications"))
+            it = item(slug, d.get("title"), f"https://jobs.booking.com/booking/jobs/{slug}", loc, text.strip())
             out[it["id"]] = it
     return out
 
@@ -76,7 +78,8 @@ def netflix():
         for p in pos:
             if not in_nl(p.get("location", "")):
                 continue
-            it = item(p["id"], p.get("name"), p.get("canonicalPositionUrl"), p.get("location", ""))
+            it = item(p["id"], p.get("name"), p.get("canonicalPositionUrl"), p.get("location", ""),
+                      p.get("job_description") or "")
             out[it["id"]] = it
         start += len(pos)
     return out
@@ -122,7 +125,8 @@ JOBLIKE = re.compile(
     r"greenhouse\.io/.+/jobs/\d+|lever\.co/[^/]+/[0-9a-f-]{36}|ashbyhq\.com/[^/]+/[0-9a-f-]{36}"
     r"|recruitee\.com/o/|teamtailor\.com/jobs/\d+|workable\.com/.+/j/|personio\.(de|com)/job/\d+"
     r"|smartrecruiters\.com/[^/]+/\d+|homerun\.co/[^/]+$|/careers/list/\d+"
-    r"|/jobs?/[^/]+|/vacanc(y|ies)/[^/]+|/positions?/[^/]+|/openings?/[^/]+|/vacatures?/[^/]+", re.I)
+    r"|/jobs?/[^/]+|/vacanc(y|ies)/[^/]+|/positions?/[^/]+|/openings?/[^/]+|/vacatures?/[^/]+"
+    r"|/job_posting/[^/]+|/job-details/[^/]+", re.I)
 
 
 def render(page, url, load_more=True):
@@ -138,6 +142,12 @@ def render(page, url, load_more=True):
             break
         except Exception:
             pass
+    for _ in range(4):                      # lazy-loaded lists: scroll to the bottom a few times
+        try:
+            page.mouse.wheel(0, 20000)
+            page.wait_for_timeout(800)
+        except Exception:
+            break
     if load_more:
         for _ in range(10):
             try:
@@ -169,7 +179,7 @@ def jobs_on_page(page, name, url, pattern=JOBLIKE, exclude=None, min_expected=1,
         if href == base or not pattern.search(href) or (exc and exc.search(href)):
             continue
         lines = [l.strip() for l in (text or "").splitlines() if l.strip()]
-        title = lines[0] if lines else href.rsplit("/", 1)[-1].replace("-", " ")
+        title = lines[0] if lines and not bad_title(lines[0]) else slug_title(href)
         prev = out.get(href)
         if prev and len(prev["title"]) >= len(title):
             continue

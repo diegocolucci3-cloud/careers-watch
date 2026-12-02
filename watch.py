@@ -7,6 +7,7 @@ Which companies are read is set by the "Watched companies" tab of the Job Search
 Reads every source, compares with the previous run (data/current.json) and writes:
   data/current.json  - every posting currently listed, per source
   data/new.json      - only what changed since the last run (new / closed / errors)
+  New postings carry "details" (location, Dutch, years, SQL/API mentions, text excerpt; see details.py).
 The Claude task reads data/new.json and judges fit. No job filtering happens here,
 except Fever, which is limited to Dutch and remote-Europe locations (it has ~560 jobs worldwide).
 """
@@ -39,9 +40,27 @@ def http_get(url):
         return r.read().decode("utf-8", "replace")
 
 
-def item(id_, title, url, location=""):
-    return {"id": str(id_), "title": " ".join(str(title).split()), "url": url,
-            "location": " ".join(str(location or "").split())}
+def item(id_, title, url, location="", text=""):
+    it = {"id": str(id_), "title": " ".join(str(title).split()), "url": url,
+          "location": " ".join(str(location or "").split())}
+    if text:
+        it["text"] = text            # description from the feed; stripped before saving current.json
+    return it
+
+
+ID_LIKE = re.compile(r"(?i)^(r_?\d+|\d+|[0-9a-f-]{20,}|overview|apply|details?|en(-[a-z]{2})?)$")
+
+
+def slug_title(href):
+    """Readable title from a job URL when the link has no text (e.g. /jobs/senior-product-specialist/R31217)."""
+    segs = [x for x in urlparse(href).path.split("/") if x and not ID_LIKE.match(x)]
+    slug = segs[-1] if segs else href.rsplit("/", 1)[-1]
+    slug = re.sub(r"[-_]\d{4,}$", "", slug)
+    return slug.replace("-", " ").replace("_", " ").strip().capitalize()
+
+
+def bad_title(t):
+    return not t or t.startswith(("/", "http")) or bool(ID_LIKE.match(t))
 
 
 # ---------- source readers ----------
@@ -52,19 +71,20 @@ def recruitee_api(sub):
         loc = o.get("location") or ", ".join(x for x in [o.get("city"), o.get("country")] if x)
         if o.get("remote"):
             loc = f"{loc} (remote possible)".strip()
-        it = item(o.get("id") or o.get("slug"), o.get("title"), o.get("careers_url"), loc)
+        text = (o.get("description") or "") + "\n" + (o.get("requirements") or "")
+        it = item(o.get("id") or o.get("slug"), o.get("title"), o.get("careers_url"), loc, text)
         out[it["id"]] = it
     return out
 
 
 def greenhouse_fever():
-    data = json.loads(http_get("https://boards-api.greenhouse.io/v1/boards/feverup/jobs"))
+    data = json.loads(http_get("https://boards-api.greenhouse.io/v1/boards/feverup/jobs?content=true"))
     out = {}
     for j in data.get("jobs", []):
         loc = (j.get("location") or {}).get("name", "")
         low = loc.lower()
         if any(p in low for p in NL_PLACES) or REMOTE_EU.search(loc):
-            it = item(j["id"], j.get("title"), j.get("absolute_url"), loc)
+            it = item(j["id"], j.get("title"), j.get("absolute_url"), loc, j.get("content") or "")
             out[it["id"]] = it
     return out
 
@@ -101,7 +121,7 @@ def page_links(page, url, href_pattern, exclude=None):
         if not pat.search(href) or (exc and exc.search(href)):
             continue
         lines = [l.strip() for l in (text or "").splitlines() if l.strip()]
-        title = lines[0] if lines else href.rsplit("/", 1)[-1]
+        title = lines[0] if lines and not bad_title(lines[0]) else slug_title(href)
         prev = out.get(href)
         if prev and len(prev["title"]) >= len(title):
             continue
@@ -220,7 +240,7 @@ def main(watch_set="ticketing"):
             errors.setdefault(name, f"browser failed: {e}"[:300])
 
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
-    current, new, closed, baseline = {}, [], [], []
+    current, new, closed, baseline, warnings = {}, [], [], [], {}
     for name in list(API_SOURCES) + list(browser_sources()):
         old = prev.get(name, {}).get("items", {})
         if name not in results:          # failed: keep last known list, report nothing as closed
@@ -228,17 +248,47 @@ def main(watch_set="ticketing"):
                 current[name] = prev[name]
             continue
         items = results[name]
+        raw_count = len(items)
         if prefilter and os.environ.get("TECH_DEBUG"):   # test runs: keep the unfiltered list for tuning
             (DATA / "debug").mkdir(exist_ok=True)
             (DATA / "debug" / f"raw_{name}.json").write_text(json.dumps(items, indent=1, ensure_ascii=False))
         if prefilter:
-            items = {k: v for k, v in items.items() if k.startswith(("page-", "list-")) or keep_title(v["title"])}
-        current[name] = {"items": items, "checked_at": now}
-        if name not in prev:
-            baseline.append(name)        # first read: record, don't flood "new"
+            kept = {k: v for k, v in items.items() if k.startswith(("page-", "list-")) or keep_title(v["title"])}
+            if raw_count and not kept:   # everything filtered out: save titles so the reader can be checked
+                (DATA / "debug").mkdir(exist_ok=True)
+                (DATA / "debug" / f"filtered_{name}.json").write_text(
+                    json.dumps(sorted(v["title"] for v in items.values()), indent=1, ensure_ascii=False))
+            items = kept
+        # health check: a reader that keeps returning nothing is probably broken
+        page_only = all(k.startswith(("page-", "list-")) for k in items) and bool(items)
+        zero_runs = 0 if (raw_count and not page_only) else prev.get(name, {}).get("zero_runs", 0) + 1
+        is_alert_source = name in prev and all(k.startswith(("page-", "list-")) for k in old) and bool(old) and page_only
+        if any(v.get("fallback") for v in items.values()):
+            warnings[name] = "job links not found on the page; fell back to a page-change alert - reader needs fixing"
+        elif zero_runs >= 3 and not is_alert_source:
+            warnings[name] = (f"no postings read for {zero_runs} runs in a row"
+                              + (" (page-change alert only)" if page_only else "") + " - reader may be broken")
+        current[name] = {"items": {k: {f: x for f, x in v.items() if f != "text"} for k, v in items.items()},
+                         "checked_at": now, "raw_count": raw_count, "zero_runs": zero_runs}
+        old_kind = {k.startswith(("page-", "list-")) for k in old}
+        new_kind = {k.startswith(("page-", "list-")) for k in items}
+        reader_changed = bool(old) and bool(items) and old_kind != new_kind
+        if name not in prev or reader_changed:
+            baseline.append(name)        # first read (or reader changed): record, don't flood "new"
             continue
         new += [dict(v, company=name) for k, v in items.items() if k not in old]
-        closed += [dict(v, company=name) for k, v in old.items() if k not in items]
+        closed += [dict({f: x for f, x in v.items() if f != "text"}, company=name) for k, v in old.items() if k not in items]
+
+    baseline_items = [dict(v, company=name) for name in baseline for v in results[name].values()
+                      if not prefilter or v["id"].startswith(("page-", "list-")) or keep_title(v["title"])]
+    with_text = without_text = 0
+    try:
+        import details
+        with_text, without_text = details.enrich(new + baseline_items, _browser_ctx)
+    except Exception as e:
+        errors["details"] = f"posting details not added: {type(e).__name__}: {e}"[:300]
+        for it in new + baseline_items:
+            it.pop("text", None)
 
     cur_path.write_text(json.dumps(current, indent=1, ensure_ascii=False, sort_keys=True))
     (DATA / "new.json").write_text(json.dumps({
@@ -246,10 +296,29 @@ def main(watch_set="ticketing"):
         "new": new,
         "closed": closed,
         "errors": errors,
+        "warnings": warnings,
         "baseline_sources": baseline,
+        "baseline_items": baseline_items,
+        "details_coverage": {"with_text": with_text, "without_text": without_text},
         "counts": {k: len(v.get("items", {})) for k, v in current.items()},
     }, indent=1, ensure_ascii=False))
-    print(f"new={len(new)} closed={len(closed)} errors={list(errors)} baseline={baseline}")
+    print(f"new={len(new)} closed={len(closed)} errors={list(errors)} warnings={list(warnings)} "
+          f"baseline={baseline} details={with_text}/{with_text + without_text}")
+
+
+class _browser_ctx:
+    """Context manager: a fresh Chromium context for opening posting pages."""
+    def __enter__(self):
+        from playwright.sync_api import sync_playwright
+        self._pw = sync_playwright().start()
+        self._browser = self._pw.chromium.launch()
+        return self._browser.new_context(user_agent=UA, locale="en-GB")
+
+    def __exit__(self, *a):
+        try:
+            self._browser.close()
+        finally:
+            self._pw.stop()
 
 
 if __name__ == "__main__":

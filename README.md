@@ -1,6 +1,14 @@
 # careers-watch
 
-Daily check of Dutch ticketing careers pages. `watch.py` runs on GitHub Actions each weekday morning and writes `data/new.json` (only what changed) and `data/current.json` (all current postings). Public job postings only.
+Check of Dutch ticketing (`python watch.py`) and tech (`python watch.py tech`) careers pages. Both run on GitHub Actions on Monday, Wednesday and Friday mornings (ticketing ran every weekday until 2 Dec 2026) and write `data/new.json` (only what changed) and `data/current.json` (all current postings). Public job postings only.
+
+## What new.json holds (since 2 Dec 2026)
+
+- `new`, `closed`, `errors`, `counts`, `baseline_sources` as before.
+- Each new posting has `details` (see `details.py`): location, `abroad`, work mode, `dutch` (required / nice-to-have / mentioned - check / Dutch-language posting / not mentioned) with the sentence it came from, years-of-experience snippets, SQL / API / Python mentions, seniority words from the title, `page_says_filled`, and a text excerpt (intro + requirements). Text comes from the feed where it has one, otherwise from the posting page (JobPosting JSON-LD or the page text), up to 30 pages a run.
+- `baseline_items`: the postings of sources read for the first time (or whose reader changed), with the same details, so the task never needs current.json.
+- `warnings`: a reader that found no job links and fell back to a page-change alert, or a source that returned nothing for 3+ runs in a row.
+- `details_coverage`: how many postings got text.
 
 ## Which companies are watched
 
