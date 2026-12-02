@@ -1,7 +1,7 @@
 {
  "https://catawiki.careers/vacancies/favorites": {
   "id": "https://catawiki.careers/vacancies/favorites",
-  "title": "favorites",
+  "title": "Favorites",
   "url": "https://catawiki.careers/vacancies/favorites",
   "location": ""
  },
@@ -16,6 +16,42 @@
   "title": "Spotlight",
   "url": "https://catawiki.careers/vacancies/senior-manager-data-engineering-machine-learning-netherlands-3584652-8288546",
   "location": "Senior Manager – Data Engineering & Machine Learning | Netherlands | View vacancy"
+ },
+ "https://catawiki.careers/vacancies/expert-stamps-benelux-netherlands-3315594-8043054": {
+  "id": "https://catawiki.careers/vacancies/expert-stamps-benelux-netherlands-3315594-8043054",
+  "title": "Expert Stamps Benelux",
+  "url": "https://catawiki.careers/vacancies/expert-stamps-benelux-netherlands-3315594-8043054",
+  "location": "Netherlands | View vacancy"
+ },
+ "https://catawiki.careers/vacancies/senior-category-lead-modern-art-netherlands-3572442-8416526": {
+  "id": "https://catawiki.careers/vacancies/senior-category-lead-modern-art-netherlands-3572442-8416526",
+  "title": "Senior Category Lead Modern Art",
+  "url": "https://catawiki.careers/vacancies/senior-category-lead-modern-art-netherlands-3572442-8416526",
+  "location": "Netherlands | View vacancy"
+ },
+ "https://catawiki.careers/vacancies/backend-engineer-netherlands-3538951-8404845": {
+  "id": "https://catawiki.careers/vacancies/backend-engineer-netherlands-3538951-8404845",
+  "title": "Backend Engineer",
+  "url": "https://catawiki.careers/vacancies/backend-engineer-netherlands-3538951-8404845",
+  "location": "Netherlands | View vacancy"
+ },
+ "https://catawiki.careers/vacancies/category-manager-music-movies-cameras-netherlands-3629644-8410901": {
+  "id": "https://catawiki.careers/vacancies/category-manager-music-movies-cameras-netherlands-3629644-8410901",
+  "title": "Category Manager Music, Movies & Cameras",
+  "url": "https://catawiki.careers/vacancies/category-manager-music-movies-cameras-netherlands-3629644-8410901",
+  "location": "Netherlands | View vacancy"
+ },
+ "https://catawiki.careers/vacancies/paralegal-intern-netherlands-3485422-8041201": {
+  "id": "https://catawiki.careers/vacancies/paralegal-intern-netherlands-3485422-8041201",
+  "title": "Paralegal Intern",
+  "url": "https://catawiki.careers/vacancies/paralegal-intern-netherlands-3485422-8041201",
+  "location": "Netherlands | View vacancy"
+ },
+ "https://catawiki.careers/vacancies/accounting-reporting-intern-netherlands-3623404-8395157": {
+  "id": "https://catawiki.careers/vacancies/accounting-reporting-intern-netherlands-3623404-8395157",
+  "title": "Accounting & Reporting Intern",
+  "url": "https://catawiki.careers/vacancies/accounting-reporting-intern-netherlands-3623404-8395157",
+  "location": "Netherlands | View vacancy"
  },
  "https://catawiki.careers/vacancies/expert-automobilia-belgium-3617110-8378625": {
   "id": "https://catawiki.careers/vacancies/expert-automobilia-belgium-3617110-8378625",
@@ -41,18 +77,6 @@
   "url": "https://catawiki.careers/vacancies/it-systems-services-intern-netherlands-3575903-8264441",
   "location": "Netherlands | View vacancy"
  },
- "https://catawiki.careers/vacancies/digital-marketing-intern-netherlands-3469837-8333754": {
-  "id": "https://catawiki.careers/vacancies/digital-marketing-intern-netherlands-3469837-8333754",
-  "title": "Digital Marketing Intern",
-  "url": "https://catawiki.careers/vacancies/digital-marketing-intern-netherlands-3469837-8333754",
-  "location": "Netherlands | View vacancy"
- },
- "https://catawiki.careers/vacancies/expert-stamps-benelux-belgium-3315594-8043054": {
-  "id": "https://catawiki.careers/vacancies/expert-stamps-benelux-belgium-3315594-8043054",
-  "title": "Expert Stamps Benelux",
-  "url": "https://catawiki.careers/vacancies/expert-stamps-benelux-belgium-3315594-8043054",
-  "location": "Belgium, Netherlands | View vacancy"
- },
  "https://catawiki.careers/vacancies/tax-analyst-netherlands-3581812-8280727": {
   "id": "https://catawiki.careers/vacancies/tax-analyst-netherlands-3581812-8280727",
   "title": "Tax Analyst",
@@ -71,12 +95,6 @@
   "url": "https://catawiki.careers/vacancies/category-manager-asian-tribal-arts-netherlands-3346867-7566301",
   "location": "Netherlands | View vacancy"
  },
- "https://catawiki.careers/vacancies/crm-marketing-intern-netherlands-3469837-8002465": {
-  "id": "https://catawiki.careers/vacancies/crm-marketing-intern-netherlands-3469837-8002465",
-  "title": "CRM Marketing Intern",
-  "url": "https://catawiki.careers/vacancies/crm-marketing-intern-netherlands-3469837-8002465",
-  "location": "Netherlands | View vacancy"
- },
  "https://catawiki.careers/vacancies/expert-model-trains-belgium-3377594-8043049": {
   "id": "https://catawiki.careers/vacancies/expert-model-trains-belgium-3377594-8043049",
   "title": "Expert Model Trains",
@@ -89,28 +107,10 @@
   "url": "https://catawiki.careers/vacancies/expert-modern-and-world-coins-expert-coins-banknotes-belgium-3338503-7540940",
   "location": "Belgium, Germany, Italy, Netherlands, Poland, Portugal, Spain | View vacancy"
  },
- "https://catawiki.careers/vacancies/expert-tribal-art-belgium-3518903-8125475": {
-  "id": "https://catawiki.careers/vacancies/expert-tribal-art-belgium-3518903-8125475",
-  "title": "Expert Tribal Art",
-  "url": "https://catawiki.careers/vacancies/expert-tribal-art-belgium-3518903-8125475",
-  "location": "Belgium, France, Germany, Italy, Netherlands, Portugal, Spain, United Kingdom | View vacancy"
- },
- "https://catawiki.careers/vacancies/expert-watches-belgium-3501141-8081440": {
-  "id": "https://catawiki.careers/vacancies/expert-watches-belgium-3501141-8081440",
-  "title": "Expert Watches",
-  "url": "https://catawiki.careers/vacancies/expert-watches-belgium-3501141-8081440",
-  "location": "Belgium, Germany, Italy, Netherlands | View vacancy"
- },
  "https://catawiki.careers/vacancies/it-support-lead-netherlands-3561509-8230130": {
   "id": "https://catawiki.careers/vacancies/it-support-lead-netherlands-3561509-8230130",
   "title": "IT Support Lead",
   "url": "https://catawiki.careers/vacancies/it-support-lead-netherlands-3561509-8230130",
-  "location": "Netherlands | View vacancy"
- },
- "https://catawiki.careers/vacancies/senior-accounting-reporting-manager-netherlands-3537314-8173192": {
-  "id": "https://catawiki.careers/vacancies/senior-accounting-reporting-manager-netherlands-3537314-8173192",
-  "title": "(Senior) Accounting & Reporting Manager",
-  "url": "https://catawiki.careers/vacancies/senior-accounting-reporting-manager-netherlands-3537314-8173192",
   "location": "Netherlands | View vacancy"
  },
  "https://catawiki.careers/vacancies/senior-director-people-operations-and-facilities-netherlands-3533168-8164032": {

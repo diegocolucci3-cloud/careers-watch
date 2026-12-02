@@ -1,15 +1,33 @@
 {
+ "https://jobs.sendcloud.com/jobs/8802130-junior-analytics-engineer": {
+  "id": "https://jobs.sendcloud.com/jobs/8802130-junior-analytics-engineer",
+  "title": "Junior Analytics Engineer",
+  "url": "https://jobs.sendcloud.com/jobs/8802130-junior-analytics-engineer",
+  "location": "Operations · Eindhoven HQ · Hybrid"
+ },
+ "https://jobs.sendcloud.com/jobs/8781953-hr-intern": {
+  "id": "https://jobs.sendcloud.com/jobs/8781953-hr-intern",
+  "title": "HR Intern",
+  "url": "https://jobs.sendcloud.com/jobs/8781953-hr-intern",
+  "location": "House of Talent · Eindhoven HQ · Hybrid"
+ },
+ "https://jobs.sendcloud.com/jobs/8770534-account-executive-denmark": {
+  "id": "https://jobs.sendcloud.com/jobs/8770534-account-executive-denmark",
+  "title": "Account Executive - Denmark",
+  "url": "https://jobs.sendcloud.com/jobs/8770534-account-executive-denmark",
+  "location": "Sales · Eindhoven HQ · Hybrid"
+ },
+ "https://jobs.sendcloud.com/jobs/8770524-account-executive-sweden": {
+  "id": "https://jobs.sendcloud.com/jobs/8770524-account-executive-sweden",
+  "title": "Account Executive - Sweden",
+  "url": "https://jobs.sendcloud.com/jobs/8770524-account-executive-sweden",
+  "location": "Sales · Eindhoven HQ · Hybrid"
+ },
  "https://jobs.sendcloud.com/jobs/8743153-senior-product-designer": {
   "id": "https://jobs.sendcloud.com/jobs/8743153-senior-product-designer",
   "title": "Senior Product Designer",
   "url": "https://jobs.sendcloud.com/jobs/8743153-senior-product-designer",
   "location": "Product · Eindhoven HQ · Hybrid"
- },
- "https://jobs.sendcloud.com/jobs/8709663-cs-systems-specialist": {
-  "id": "https://jobs.sendcloud.com/jobs/8709663-cs-systems-specialist",
-  "title": "CS Systems Specialist",
-  "url": "https://jobs.sendcloud.com/jobs/8709663-cs-systems-specialist",
-  "location": "Operations · Eindhoven HQ · Hybrid"
  },
  "https://jobs.sendcloud.com/jobs/8679603-account-executive-italy-florence": {
   "id": "https://jobs.sendcloud.com/jobs/8679603-account-executive-italy-florence",
@@ -34,23 +52,5 @@
   "title": "Customer Support Consultant (German Speaker) - ...",
   "url": "https://jobs.sendcloud.com/jobs/8652669-customer-support-consultant-german-speaker-remote-from-croatia",
   "location": "Customer Support · Croatia - Remote · Fully Remote"
- },
- "https://jobs.sendcloud.com/jobs/8643898-customer-support-consultant-french-speaker-remote-from-lisbon": {
-  "id": "https://jobs.sendcloud.com/jobs/8643898-customer-support-consultant-french-speaker-remote-from-lisbon",
-  "title": "Customer Support Consultant (French Speaker) - ...",
-  "url": "https://jobs.sendcloud.com/jobs/8643898-customer-support-consultant-french-speaker-remote-from-lisbon",
-  "location": "Customer Support · Portugal - Remote · Fully Remote"
- },
- "https://jobs.sendcloud.com/jobs/8643437-customer-support-consultant-dutch-speaker-remote-from-lisbon": {
-  "id": "https://jobs.sendcloud.com/jobs/8643437-customer-support-consultant-dutch-speaker-remote-from-lisbon",
-  "title": "Customer Support Consultant (Dutch Speaker) - R...",
-  "url": "https://jobs.sendcloud.com/jobs/8643437-customer-support-consultant-dutch-speaker-remote-from-lisbon",
-  "location": "Customer Support · Portugal - Remote · Fully Remote"
- },
- "https://jobs.sendcloud.com/jobs/8622145-account-executive-italy": {
-  "id": "https://jobs.sendcloud.com/jobs/8622145-account-executive-italy",
-  "title": "Account Executive - Italy",
-  "url": "https://jobs.sendcloud.com/jobs/8622145-account-executive-italy",
-  "location": "Sales · Eindhoven HQ · Hybrid"
  }
 }

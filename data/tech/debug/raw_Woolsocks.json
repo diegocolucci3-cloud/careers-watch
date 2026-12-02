@@ -1,0 +1,38 @@
+{
+ "product-manager-investing": {
+  "id": "product-manager-investing",
+  "title": "Product Manager Investing",
+  "url": "https://apc.homerun.co/product-manager-investing",
+  "location": ""
+ },
+ "senior-sales-manager": {
+  "id": "senior-sales-manager",
+  "title": "Senior Sales Manager",
+  "url": "https://apc.homerun.co/senior-sales-manager",
+  "location": ""
+ },
+ "operations-analyst": {
+  "id": "operations-analyst",
+  "title": "Operations Analyst",
+  "url": "https://apc.homerun.co/operations-analyst",
+  "location": ""
+ },
+ "hr-specialist": {
+  "id": "hr-specialist",
+  "title": "Hr Specialist",
+  "url": "https://apc.homerun.co/hr-specialist",
+  "location": ""
+ },
+ "junior-operations-specialist": {
+  "id": "junior-operations-specialist",
+  "title": "Junior Operations Specialist",
+  "url": "https://apc.homerun.co/junior-operations-specialist",
+  "location": ""
+ },
+ "insights-consultant": {
+  "id": "insights-consultant",
+  "title": "Insights Consultant",
+  "url": "https://apc.homerun.co/insights-consultant",
+  "location": ""
+ }
+}
