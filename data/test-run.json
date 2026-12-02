@@ -1,6 +1,6 @@
 {
  "ticketing": {
-  "run_at": "2026-12-02T10:18:54+00:00",
+  "run_at": "2026-12-02T10:44:22+00:00",
   "sources": {
    "CM.com": 18,
    "Fever": 11,
@@ -26,11 +26,11 @@
   "sample": []
  },
  "tech": {
-  "run_at": "2026-12-02T10:28:27+00:00",
+  "run_at": "2026-12-02T10:54:35+00:00",
   "sources": {
    "Adyen": 23,
    "Bol": 4,
-   "Booking": 20,
+   "Booking": 19,
    "Channable": 1,
    "Miro": 0,
    "Mollie": 5,
@@ -53,7 +53,7 @@
    "Swapfiets": 0,
    "Vinted": 4,
    "Zenchef": 1,
-   "Rituals": 2,
+   "Rituals": 10,
    "EPI Company": 1,
    "Klarna": 0,
    "Chainels": 2
@@ -61,12 +61,165 @@
   "errors": {},
   "warnings": {},
   "details_coverage": {
-   "with_text": 0,
+   "with_text": 8,
    "without_text": 0
   },
-  "new": 0,
-  "closed": 0,
+  "new": 8,
+  "closed": 1,
   "baseline": [],
-  "sample": []
+  "sample": [
+   {
+    "company": "Rituals",
+    "title": "Senior product specialist home",
+    "url": "https://careers.rituals.com/en-NL/jobs/senior-product-specialist-home/R31217",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "At Rituals, we create products that turn everyday routines into meaningful moments. Beautiful design helps. A great fragrance helps. But if the product is not compliant, not sustainable enough, or not delivered on time… it becomes a “meaningful moment” for all the wrong reasons. \nWe are hiring a Sen"
+    }
+   },
+   {
+    "company": "Rituals",
+    "title": "Platform operations specialist commerce platform",
+    "url": "https://careers.rituals.com/en-NL/jobs/platform-operations-specialist-commerce-platform/R31159",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "s Platform Operations Specialist, you play a key role in keeping Rituals' Commerce Platform running smoothly and continuously improving its performance.\nThis business-critical platform supports our retail and digital operations, covering everything from checkout and payments to orders, fulfilment, l"
+    }
+   },
+   {
+    "company": "Rituals",
+    "title": "Product analyst commerce platform",
+    "url": "https://careers.rituals.com/en-NL/jobs/product-analyst-commerce-platform/R31137",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "As a Product Analyst – Commerce Platform, you play a key role in shaping and evolving the technology that powers Rituals’ global retail and digital commerce capabilities. Sitting at the intersection of business, product and technology, you translate business needs and operational challenges into cle"
+    }
+   },
+   {
+    "company": "Rituals",
+    "title": "Product lead finance and sustainability",
+    "url": "https://careers.rituals.com/en-NL/jobs/product-lead-finance-and-sustainability/R31126",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "lead",
+     "page_says_filled": false,
+     "text": "As Finance & Sustainability product lead, you lead and further develop your team within our Tech & Data organization. You do this by creating clarity around roles and responsibilities, ways of working, and roadmap priorities while fostering collaboration, wellbeing and professional growth. \nFurtherm"
+    }
+   },
+   {
+    "company": "Rituals",
+    "title": "Product analyst learning",
+    "url": "https://careers.rituals.com/en-NL/jobs/product-analyst-learning/R30867",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "As a Product Analyst within the Learning domain, you help shape and improve the digital learning experience at Rituals. You translate business needs, employee insights and operational challenges into clear requirements and practical solutions that support learning and development across our internat"
+    }
+   },
+   {
+    "company": "Rituals",
+    "title": "Head of operations and hr control",
+    "url": "https://careers.rituals.com/en-NL/jobs/head-of-operations-and-hr-control/R28811",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "head",
+     "page_says_filled": false,
+     "text": "As Head of Operations & HR Control, you will play a pivotal role in bringing business and cost control across Operations and HR to the next level. Together with your team, you will act as a trusted and challenging partner to the COO Management Team and HR Management Team, providing financial insight"
+    }
+   },
+   {
+    "company": "Rituals",
+    "title": "Director digital product",
+    "url": "https://careers.rituals.com/en-NL/jobs/director-digital-product/R25585",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "director",
+     "page_says_filled": false,
+     "text": "As Director Digital Product, you will shape the future of Rituals' global digital experience. You will define and drive the product vision, strategy and roadmap across Rituals.com and the Rituals App, ensuring our digital ecosystem delivers exceptional customer experiences and measurable business va"
+    }
+   },
+   {
+    "company": "Rituals",
+    "title": "Director of product tech and data",
+    "url": "https://careers.rituals.com/en-NL/jobs/director-of-product-tech-and-data/R29876",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "director",
+     "page_says_filled": false,
+     "text": "Shape how Rituals creates value in the future\nAt Rituals, we are entering one of the most important transformations in our growth journey.\nOver the past years, we have invested heavily in simplifying our technology landscape, strengthening ownership and creating multidisciplinary teams that bring Bu"
+    }
+   }
+  ]
  }
 }
