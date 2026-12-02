@@ -229,6 +229,24 @@ def jet(page):
     return out
 
 
+def rituals(page):
+    """Office jobs list is built client-side and paginated (?page=N); the offices page shows only a few."""
+    out = {}
+    for n in range(1, 11):
+        url = f"https://careers.rituals.com/en-NL/jobs/?locationType=offices&page={n}"
+        try:
+            found = jobs_on_page(page, "Rituals", url, re.compile(r"/jobs/[^/?#]+/R\d+"), min_expected=0, load_more=False)
+        except RuntimeError:
+            found = {}
+        new = {k: v for k, v in found.items() if k not in out}
+        if not new:
+            break
+        out.update(new)
+    if not out:
+        raise RuntimeError("no office job links found on the jobs list")
+    return out
+
+
 def browser_sources():
     return {
         "Zenchef": lambda p: page_text_hash(p, "https://www.zenchef.com/join-us"),
@@ -247,5 +265,6 @@ def browser_sources():
         "Otrium": lambda p: hibob(p, "https://otrium.careers.hibob.com/jobs"),
         "Swapfiets": lambda p: jobs_on_page(p, "Swapfiets", "https://jobs.swapfiets.com/departments/hq-roles",
                                             re.compile(r"jobs\.swapfiets\.com/jobs/\d+"), min_expected=2),
+        "Rituals": rituals,
         "Sendcloud": lambda p: jobs_on_page(p, "Sendcloud", "https://www.sendcloud.com/careers/", min_expected=2),
     }
