@@ -42,16 +42,26 @@ def in_nl(loc):
     return any(p in low for p in NL_PLACES) or bool(REMOTE_EU.search(loc or ""))
 
 
+FOREIGN = re.compile(
+    r"\b(london|uk|united kingdom|england|scotland|ireland|dublin|berlin|munich|m[uü]nchen|hamburg|frankfurt|cologne|"
+    r"germany|deutschland|paris|france|madrid|barcelona|valencia|spain|lisbon|porto|portugal|milan|rome|florence|italy|"
+    r"brussels|antwerp|ghent|belgium|luxembourg|zurich|geneva|switzerland|vienna|austria|copenhagen|denmark|"
+    r"stockholm|sweden|oslo|norway|helsinki|finland|warsaw|krak[oó]w|poland|prague|czech|budapest|hungary|"
+    r"bucharest|romania|sofia|bulgaria|athens|greece|istanbul|turkey|tallinn|estonia|vilnius|lithuania|riga|latvia|"
+    r"kyiv|ukraine|tel aviv|israel|dubai|uae|india|hyderabad|bangalore|bengaluru|pune|mumbai|delhi|singapore|"
+    r"hong kong|china|shanghai|tokyo|japan|sydney|melbourne|australia|toronto|vancouver|canada|new york|"
+    r"san francisco|chicago|austin|seattle|boston|usa|united states|mexico|s[aã]o paulo|brazil|cape town|"
+    r"johannesburg|south africa|manila|philippines|kuala lumpur|malaysia)\b", re.I)
+
+
 def abroad(loc):
-    """True if the location is known and outside NL / remote Europe; None if unknown."""
+    """True only if the location names a place outside NL and no Dutch / remote-Europe option; else False or None."""
     loc = (loc or "").strip()
     if not loc:
         return None
-    if in_nl(loc) or re.search(r"\b(europe|emea|eu)\b", loc, re.I):
+    if in_nl(loc) or re.search(r"remote[^|/]{0,20}\b(europe|emea|eu)\b|\b(europe|emea)\b[^|/]{0,20}remote", loc, re.I):
         return False
-    if re.fullmatch(r"(?i)\W*remote\W*", loc):
-        return None
-    return True
+    return True if FOREIGN.search(loc) else None
 
 
 def snippet(text, m, width=70):
@@ -207,8 +217,7 @@ def enrich(items, browser_ctx_factory):
     with_text = 0
     for it in todo:
         text = it.pop("text", "") or ""
-        loc = it.get("location") or it.pop("page_location", "")
-        it.pop("page_location", None)
+        loc = it.pop("page_location", "") or it.get("location") or ""   # posting page beats card text
         if text.strip():
             with_text += 1
             it["details"] = analyse(it.get("title", ""), loc, text)
