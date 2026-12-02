@@ -1,6 +1,6 @@
 {
  "ticketing": {
-  "run_at": "2026-12-02T10:06:51+00:00",
+  "run_at": "2026-12-02T10:18:54+00:00",
   "sources": {
    "CM.com": 18,
    "Fever": 11,
@@ -26,7 +26,7 @@
   "sample": []
  },
  "tech": {
-  "run_at": "2026-12-02T10:16:24+00:00",
+  "run_at": "2026-12-02T10:28:27+00:00",
   "sources": {
    "Adyen": 23,
    "Bol": 4,
@@ -58,100 +58,15 @@
    "Klarna": 0,
    "Chainels": 2
   },
-  "errors": {
-   "Netflix": "HTTPError: HTTP Error 429: TOO MANY REQUESTS"
-  },
+  "errors": {},
   "warnings": {},
   "details_coverage": {
-   "with_text": 4,
+   "with_text": 0,
    "without_text": 0
   },
-  "new": 2,
-  "closed": 1,
-  "baseline": [
-   "Chainels"
-  ],
-  "sample": [
-   {
-    "company": "Rituals",
-    "title": "Learning operations specialist",
-    "url": "https://careers.rituals.com/en-NL/jobs/learning-operations-specialist/R29817",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "",
-     "page_says_filled": false,
-     "text": "You are all about enabling learning at scale\nDo you get energy from creating structure, simplifying processes and improving the way people learn? Are you passionate about learning technology and do you enjoy balancing operational excellence with continuous improvement? Then this could be your next c"
-    }
-   },
-   {
-    "company": "Rituals",
-    "title": "Sr talent acquisition tech partner",
-    "url": "https://careers.rituals.com/en-NL/jobs/sr-talent-acquisition-tech-partner/R31057",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "sr",
-     "page_says_filled": false,
-     "text": "Look closer. Help build and recruit teams that shape what Rituals becomes next.\nMost people know Rituals through our products, boutiques and customer experience. Behind the brand is a growing Tech, Data and Digital organization building the products, platforms, integrations and data capabilities tha"
-    }
-   },
-   {
-    "company": "Chainels",
-    "title": "Product Owner, Integrations Marketplace",
-    "url": "https://chainels.factorial.com/job_posting/product-owner-integrations-marketplace-327319",
-    "details": {
-     "location": "Product | Hybrid | Apply now",
-     "abroad": true,
-     "work_mode": "hybrid",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [
-      "terprise and Claude Code What You Bring 3+ years as a Product Owner or technical product"
-     ],
-     "sql": false,
-     "api": true,
-     "python": false,
-     "seniority": "",
-     "page_says_filled": false,
-     "text": "Values\nBenefits\nJobs\nOffices\nJobs\n>\nProduct Owner, Integrations Marketplace\nProduct Owner, Integrations Marketplace\nTL;DR\nWe're looking for our first Product Owner for the Integrations Marketplace. Someone who can scope a Salesforce integration with a client in the morning, turn it into a spec for o"
-    }
-   },
-   {
-    "company": "Chainels",
-    "title": "Solutions Engineer",
-    "url": "https://chainels.factorial.com/job_posting/solutions-engineer-327318",
-    "details": {
-     "location": "Product | Hybrid | Apply now",
-     "abroad": true,
-     "work_mode": "hybrid",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [
-      "e engineering department What You Bring 3+ years experience with automations and integra"
-     ],
-     "sql": false,
-     "api": true,
-     "python": false,
-     "seniority": "",
-     "page_says_filled": false,
-     "text": "Values\nBenefits\nJobs\nOffices\nJobs\n>\nSolutions Engineer\nSolutions Engineer\nTL;DR\nWe're hiring a Solutions Engineer to grow our integrations team. Someone who can connect a client's ERP to Chainels in the morning, migrate a shopping centre's turnover history over lunch, and ship a Claude-powered agent"
-    }
-   }
-  ]
+  "new": 0,
+  "closed": 0,
+  "baseline": [],
+  "sample": []
  }
 }
