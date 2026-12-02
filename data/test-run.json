@@ -1,52 +1,157 @@
 {
  "ticketing": {
-  "run_at": "2026-11-18T11:42:42+00:00",
+  "run_at": "2026-12-02T10:06:51+00:00",
   "sources": {
-   "CM.com": 17,
+   "CM.com": 18,
    "Fever": 11,
-   "Stager": 2,
+   "Stager": 4,
    "Weeztix": 6,
    "Bleep": 1,
    "Celebratix": 1,
-   "Eventim": 4,
+   "Eventim": 5,
    "Fastlane": 5,
    "Tixly": 1,
-   "WeTicket": 1
+   "WeTicket": 1,
+   "Stage Entertainment": 10
   },
   "errors": {},
-  "new": 1,
-  "closed": 1,
-  "baseline": []
+  "warnings": {},
+  "details_coverage": {
+   "with_text": 0,
+   "without_text": 0
+  },
+  "new": 0,
+  "closed": 0,
+  "baseline": [],
+  "sample": []
  },
  "tech": {
-  "run_at": "2026-11-18T11:49:39+00:00",
+  "run_at": "2026-12-02T10:16:24+00:00",
   "sources": {
-   "Adyen": 25,
+   "Adyen": 23,
    "Bol": 4,
    "Booking": 20,
    "Channable": 1,
    "Miro": 0,
-   "Mollie": 8,
-   "Netflix": 0,
-   "Tebi": 1,
+   "Mollie": 5,
+   "Netflix": 2,
+   "Tebi": 2,
    "Tiqets": 2,
-   "Backbase": 5,
-   "Bird": 1,
-   "Bolt": 1,
-   "bunq": 4,
+   "Woolsocks": 3,
+   "Notion": 0,
+   "Silverflow": 0,
+   "Backbase": 6,
+   "Bird": 0,
+   "Bolt": 2,
+   "bunq": 0,
    "Catawiki": 2,
-   "Just Eat Takeaway": 26,
+   "Just Eat Takeaway": 23,
    "Lightspeed": 1,
    "Otrium": 1,
-   "Picnic": 1,
+   "Picnic": 2,
    "Sendcloud": 0,
    "Swapfiets": 0,
-   "Vinted": 2,
-   "Zenchef": 1
+   "Vinted": 4,
+   "Zenchef": 1,
+   "Rituals": 2,
+   "EPI Company": 1,
+   "Klarna": 0,
+   "Chainels": 2
   },
-  "errors": {},
+  "errors": {
+   "Netflix": "HTTPError: HTTP Error 429: TOO MANY REQUESTS"
+  },
+  "warnings": {},
+  "details_coverage": {
+   "with_text": 4,
+   "without_text": 0
+  },
   "new": 2,
-  "closed": 4,
-  "baseline": []
+  "closed": 1,
+  "baseline": [
+   "Chainels"
+  ],
+  "sample": [
+   {
+    "company": "Rituals",
+    "title": "Learning operations specialist",
+    "url": "https://careers.rituals.com/en-NL/jobs/learning-operations-specialist/R29817",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "You are all about enabling learning at scale\nDo you get energy from creating structure, simplifying processes and improving the way people learn? Are you passionate about learning technology and do you enjoy balancing operational excellence with continuous improvement? Then this could be your next c"
+    }
+   },
+   {
+    "company": "Rituals",
+    "title": "Sr talent acquisition tech partner",
+    "url": "https://careers.rituals.com/en-NL/jobs/sr-talent-acquisition-tech-partner/R31057",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "sr",
+     "page_says_filled": false,
+     "text": "Look closer. Help build and recruit teams that shape what Rituals becomes next.\nMost people know Rituals through our products, boutiques and customer experience. Behind the brand is a growing Tech, Data and Digital organization building the products, platforms, integrations and data capabilities tha"
+    }
+   },
+   {
+    "company": "Chainels",
+    "title": "Product Owner, Integrations Marketplace",
+    "url": "https://chainels.factorial.com/job_posting/product-owner-integrations-marketplace-327319",
+    "details": {
+     "location": "Product | Hybrid | Apply now",
+     "abroad": true,
+     "work_mode": "hybrid",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "terprise and Claude Code What You Bring 3+ years as a Product Owner or technical product"
+     ],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Values\nBenefits\nJobs\nOffices\nJobs\n>\nProduct Owner, Integrations Marketplace\nProduct Owner, Integrations Marketplace\nTL;DR\nWe're looking for our first Product Owner for the Integrations Marketplace. Someone who can scope a Salesforce integration with a client in the morning, turn it into a spec for o"
+    }
+   },
+   {
+    "company": "Chainels",
+    "title": "Solutions Engineer",
+    "url": "https://chainels.factorial.com/job_posting/solutions-engineer-327318",
+    "details": {
+     "location": "Product | Hybrid | Apply now",
+     "abroad": true,
+     "work_mode": "hybrid",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "e engineering department What You Bring 3+ years experience with automations and integra"
+     ],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Values\nBenefits\nJobs\nOffices\nJobs\n>\nSolutions Engineer\nSolutions Engineer\nTL;DR\nWe're hiring a Solutions Engineer to grow our integrations team. Someone who can connect a client's ERP to Chainels in the morning, migrate a shopping centre's turnover history over lunch, and ship a Claude-powered agent"
+    }
+   }
+  ]
  }
 }
