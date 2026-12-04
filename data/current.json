@@ -1,6 +1,6 @@
 {
  "Bleep": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "page-f7dba9f468c5": {
     "id": "page-f7dba9f468c5",
@@ -8,10 +8,12 @@
     "title": "Careers page content changed - check it",
     "url": "https://www.justbleep.it/jobs"
    }
-  }
+  },
+  "raw_count": 1,
+  "zero_runs": 1
  },
  "CM.com": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "2697688": {
     "id": "2697688",
@@ -121,10 +123,12 @@
     "title": "The CM.com Talent Pool",
     "url": "https://jobs.cm.com/o/the-cmcom-talent-pool"
    }
-  }
+  },
+  "raw_count": 18,
+  "zero_runs": 0
  },
  "Celebratix": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "page-38f9c1cb8948": {
     "id": "page-38f9c1cb8948",
@@ -132,22 +136,18 @@
     "title": "Careers page content changed - check it",
     "url": "https://www.celebratix.io/en/careers"
    }
-  }
+  },
+  "raw_count": 1,
+  "zero_runs": 1
  },
  "Eventim": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "https://careers.eventim.nl/o/b2b-marketing-intern": {
     "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
     "location": "",
     "title": "B2B MARKETING INTERN",
     "url": "https://careers.eventim.nl/o/b2b-marketing-intern"
-   },
-   "https://careers.eventim.nl/o/client-success-executive-2211": {
-    "id": "https://careers.eventim.nl/o/client-success-executive-2211",
-    "location": "",
-    "title": "CLIENT SUCCESS EXECUTIVE",
-    "url": "https://careers.eventim.nl/o/client-success-executive-2211"
    },
    "https://careers.eventim.nl/o/meewerkstage-human-resources-recruitment": {
     "id": "https://careers.eventim.nl/o/meewerkstage-human-resources-recruitment",
@@ -167,10 +167,12 @@
     "title": "TEAM LEAD ACCOUNTING",
     "url": "https://careers.eventim.nl/o/team-lead-accounting"
    }
-  }
+  },
+  "raw_count": 4,
+  "zero_runs": 0
  },
  "Fastlane": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager": {
     "id": "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager",
@@ -202,10 +204,12 @@
     "title": "Productie stagiair(e)",
     "url": "https://www.fastlane.events/en/vacatures/stagiaire-productie-evenementen"
    }
-  }
+  },
+  "raw_count": 5,
+  "zero_runs": 0
  },
  "Fever": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "4940985101": {
     "id": "4940985101",
@@ -273,10 +277,12 @@
     "title": "Lead Partner Project Manager",
     "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5028952101"
    }
-  }
+  },
+  "raw_count": 11,
+  "zero_runs": 0
  },
  "Stage Entertainment": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring": {
     "id": "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring",
@@ -314,11 +320,11 @@
     "title": "Medewerker Licht / Volgspotter &Juliet",
     "url": "https://www.stage-entertainment.nl/vacancy/medewerker-licht/volgspotter-juliet-0"
    },
-   "https://www.stage-entertainment.nl/vacancy/medewerker-receptie-beatrix-theater-oproepkracht-0": {
-    "id": "https://www.stage-entertainment.nl/vacancy/medewerker-receptie-beatrix-theater-oproepkracht-0",
+   "https://www.stage-entertainment.nl/vacancy/medewerker-techniek-harry-potter-fulltime": {
+    "id": "https://www.stage-entertainment.nl/vacancy/medewerker-techniek-harry-potter-fulltime",
     "location": "",
-    "title": "Medewerker Receptie Beatrix Theater (Oproepkracht)",
-    "url": "https://www.stage-entertainment.nl/vacancy/medewerker-receptie-beatrix-theater-oproepkracht-0"
+    "title": "Medewerker Techniek Harry Potter - Fulltime",
+    "url": "https://www.stage-entertainment.nl/vacancy/medewerker-techniek-harry-potter-fulltime"
    },
    "https://www.stage-entertainment.nl/vacancy/medewerker-technische-dienst/facilitaire-zaken-2": {
     "id": "https://www.stage-entertainment.nl/vacancy/medewerker-technische-dienst/facilitaire-zaken-2",
@@ -326,11 +332,11 @@
     "title": "Medewerker Technische dienst/ Facilitaire zaken",
     "url": "https://www.stage-entertainment.nl/vacancy/medewerker-technische-dienst/facilitaire-zaken-2"
    },
-   "https://www.stage-entertainment.nl/vacancy/stagiaire-marketing/pr-3": {
-    "id": "https://www.stage-entertainment.nl/vacancy/stagiaire-marketing/pr-3",
+   "https://www.stage-entertainment.nl/vacancy/sales-manager-events": {
+    "id": "https://www.stage-entertainment.nl/vacancy/sales-manager-events",
     "location": "",
-    "title": "Stagiaire marketing/PR",
-    "url": "https://www.stage-entertainment.nl/vacancy/stagiaire-marketing/pr-3"
+    "title": "Sales Manager Events",
+    "url": "https://www.stage-entertainment.nl/vacancy/sales-manager-events"
    },
    "https://www.stage-entertainment.nl/vacancy/stagiaire-sales-events-b2b-5": {
     "id": "https://www.stage-entertainment.nl/vacancy/stagiaire-sales-events-b2b-5",
@@ -338,10 +344,12 @@
     "title": "Stagiaire Sales & Events B2B",
     "url": "https://www.stage-entertainment.nl/vacancy/stagiaire-sales-events-b2b-5"
    }
-  }
+  },
+  "raw_count": 10,
+  "zero_runs": 0
  },
  "Stager": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "internship-business-development-marketing-3": {
     "id": "internship-business-development-marketing-3",
@@ -360,17 +368,13 @@
     "location": "",
     "title": "Operations Executive",
     "url": "https://stager.homerun.co/operations-executive"
-   },
-   "software-developer": {
-    "id": "software-developer",
-    "location": "",
-    "title": "Software Developer",
-    "url": "https://stager.homerun.co/software-developer"
    }
-  }
+  },
+  "raw_count": 3,
+  "zero_runs": 0
  },
  "Tixly": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "list-d13bb18cf207": {
     "id": "list-d13bb18cf207",
@@ -379,21 +383,25 @@
     "title": "Job list changed (Total: 2 openings) - read snippet",
     "url": "https://tixly.careers.hibob.com/jobs"
    }
-  }
+  },
+  "raw_count": 1,
+  "zero_runs": 1
  },
  "WeTicket": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
-   "page-cb9a9216ef2a": {
-    "id": "page-cb9a9216ef2a",
+   "page-34e8fa587756": {
+    "id": "page-34e8fa587756",
     "location": "",
     "title": "Careers page content changed - check it",
     "url": "https://www.weticket.com/jobs"
    }
-  }
+  },
+  "raw_count": 1,
+  "zero_runs": 1
  },
  "Weeztix": {
-  "checked_at": "2026-12-02T07:43:54+00:00",
+  "checked_at": "2026-12-04T06:30:03+00:00",
   "items": {
    "2220560": {
     "id": "2220560",
@@ -431,6 +439,8 @@
     "title": "Senior Back-end Developer",
     "url": "https://weeztix.recruitee.com/o/backend-developer"
    }
-  }
+  },
+  "raw_count": 6,
+  "zero_runs": 0
  }
 }
