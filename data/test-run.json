@@ -1,14 +1,14 @@
 {
  "ticketing": {
-  "run_at": "2026-12-02T10:44:22+00:00",
+  "run_at": "2026-12-07T09:52:23+00:00",
   "sources": {
-   "CM.com": 18,
+   "CM.com": 19,
    "Fever": 11,
-   "Stager": 4,
+   "Stager": 2,
    "Weeztix": 6,
    "Bleep": 1,
    "Celebratix": 1,
-   "Eventim": 5,
+   "Eventim": 4,
    "Fastlane": 5,
    "Tixly": 1,
    "WeTicket": 1,
@@ -21,203 +21,120 @@
    "without_text": 0
   },
   "new": 0,
-  "closed": 0,
+  "closed": 1,
   "baseline": [],
   "sample": []
  },
  "tech": {
-  "run_at": "2026-12-02T10:54:35+00:00",
+  "run_at": "2026-12-07T10:03:09+00:00",
   "sources": {
-   "Adyen": 23,
-   "Bol": 4,
-   "Booking": 19,
+   "Adyen": 25,
+   "Bol": 6,
+   "Booking": 23,
    "Channable": 1,
    "Miro": 0,
-   "Mollie": 5,
+   "Mollie": 3,
    "Netflix": 2,
-   "Tebi": 2,
+   "Tebi": 3,
    "Tiqets": 2,
    "Woolsocks": 3,
    "Notion": 0,
    "Silverflow": 0,
+   "Growy": 0,
+   "Capisoft": 1,
    "Backbase": 6,
    "Bird": 0,
    "Bolt": 2,
-   "bunq": 0,
+   "bunq": 1,
    "Catawiki": 2,
-   "Just Eat Takeaway": 23,
+   "Just Eat Takeaway": 29,
    "Lightspeed": 1,
    "Otrium": 1,
-   "Picnic": 2,
+   "Picnic": 1,
    "Sendcloud": 0,
    "Swapfiets": 0,
-   "Vinted": 4,
+   "Vinted": 3,
    "Zenchef": 1,
-   "Rituals": 10,
+   "Rituals": 8,
    "EPI Company": 1,
    "Klarna": 0,
-   "Chainels": 2
+   "Chainels": 2,
+   "Polarsteps": 0,
+   "Holie's": 0
   },
   "errors": {},
   "warnings": {},
   "details_coverage": {
-   "with_text": 8,
+   "with_text": 3,
    "without_text": 0
   },
-  "new": 8,
-  "closed": 1,
-  "baseline": [],
+  "new": 2,
+  "closed": 3,
+  "baseline": [
+   "Capisoft"
+  ],
   "sample": [
    {
-    "company": "Rituals",
-    "title": "Senior product specialist home",
-    "url": "https://careers.rituals.com/en-NL/jobs/senior-product-specialist-home/R31217",
+    "company": "Backbase",
+    "title": "8305324 project manager",
+    "url": "https://www.backbase.com/careers/jobs/8305324-project-manager",
     "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
+     "location": "",
+     "abroad": null,
+     "work_mode": "hybrid",
      "dutch": "not mentioned",
      "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "senior",
-     "page_says_filled": false,
-     "text": "At Rituals, we create products that turn everyday routines into meaningful moments. Beautiful design helps. A great fragrance helps. But if the product is not compliant, not sustainable enough, or not delivered on time… it becomes a “meaningful moment” for all the wrong reasons. \nWe are hiring a Sen"
-    }
-   },
-   {
-    "company": "Rituals",
-    "title": "Platform operations specialist commerce platform",
-    "url": "https://careers.rituals.com/en-NL/jobs/platform-operations-specialist-commerce-platform/R31159",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
+     "years": [
+      "n to its full potential. Fundamentals: ●5-8 years experience; ●Can demonstrate experience"
+     ],
      "sql": false,
      "api": false,
      "python": false,
      "seniority": "",
      "page_says_filled": false,
-     "text": "s Platform Operations Specialist, you play a key role in keeping Rituals' Commerce Platform running smoothly and continuously improving its performance.\nThis business-critical platform supports our retail and digital operations, covering everything from checkout and payments to orders, fulfilment, l"
+     "text": "Backbase introduces Delivery Factory\nSkip to main content\nSolutions\nSegments\nBanking OS\nMarketplace\nCustomers\nInsights\nSearch\nBook a strategy call\nBOOK A STRATEGY CALL\nCareers\nOverview\nJobs\nStories\nLocations\nBackbase\n/\nCareers\n/\nJobs\n/\nProject Manager\nHYDERABAD - SERVICES\nProject Manager\nJoin our Se"
     }
    },
    {
-    "company": "Rituals",
-    "title": "Product analyst commerce platform",
-    "url": "https://careers.rituals.com/en-NL/jobs/product-analyst-commerce-platform/R31137",
+    "company": "Vinted",
+    "title": "Senior Technical Program Manager, 10x Scale Infrastructure Program",
+    "url": "https://careers.vinted.com/jobs/j/5027453101",
     "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
+     "location": "",
+     "abroad": null,
+     "work_mode": "hybrid",
      "dutch": "not mentioned",
      "dutch_evidence": "",
-     "years": [],
+     "years": [
+      "ng some of your personal data for up to 2 years – this includes your CV, email address,"
+     ],
      "sql": false,
      "api": true,
      "python": false,
-     "seniority": "",
+     "seniority": "senior",
      "page_says_filled": false,
-     "text": "As a Product Analyst – Commerce Platform, you play a key role in shaping and evolving the technology that powers Rituals’ global retail and digital commerce capabilities. Sitting at the intersection of business, product and technology, you translate business needs and operational challenges into cle"
+     "text": "Vinted\nRelocation\nHow We Hire\nEarly Careers\nBlog\nAbout\nEn\nJobs\nSenior Technical Program Manager, 10x Scale Infrastructure Program\nEngineering\nAmsterdam, Netherlands\nVinted Group\nBrief info about Vinted \nOur mission is to make second-hand the first choice, and we're looking for people who want to hel"
     }
    },
    {
-    "company": "Rituals",
-    "title": "Product lead finance and sustainability",
-    "url": "https://careers.rituals.com/en-NL/jobs/product-lead-finance-and-sustainability/R31126",
+    "company": "Capisoft",
+    "title": "Projectmanager marketing",
+    "url": "https://capisoft.nl/careers/projectmanager-marketing",
     "details": {
      "location": "Amsterdam, NL",
      "abroad": false,
      "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "lead",
-     "page_says_filled": false,
-     "text": "As Finance & Sustainability product lead, you lead and further develop your team within our Tech & Data organization. You do this by creating clarity around roles and responsibilities, ways of working, and roadmap priorities while fostering collaboration, wellbeing and professional growth. \nFurtherm"
-    }
-   },
-   {
-    "company": "Rituals",
-    "title": "Product analyst learning",
-    "url": "https://careers.rituals.com/en-NL/jobs/product-analyst-learning/R30867",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
+     "dutch": "required",
+     "dutch_evidence": "Je spreekt en schrijft vloeiend Nederlands en Engels",
+     "years": [
+      "tegelijk Wie je bent Je hebt minimaal 1-3 jaar ervaring als project manager, bij voork"
+     ],
      "sql": false,
      "api": false,
      "python": false,
      "seniority": "",
      "page_says_filled": false,
-     "text": "As a Product Analyst within the Learning domain, you help shape and improve the digital learning experience at Rituals. You translate business needs, employee insights and operational challenges into clear requirements and practical solutions that support learning and development across our internat"
-    }
-   },
-   {
-    "company": "Rituals",
-    "title": "Head of operations and hr control",
-    "url": "https://careers.rituals.com/en-NL/jobs/head-of-operations-and-hr-control/R28811",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "head",
-     "page_says_filled": false,
-     "text": "As Head of Operations & HR Control, you will play a pivotal role in bringing business and cost control across Operations and HR to the next level. Together with your team, you will act as a trusted and challenging partner to the COO Management Team and HR Management Team, providing financial insight"
-    }
-   },
-   {
-    "company": "Rituals",
-    "title": "Director digital product",
-    "url": "https://careers.rituals.com/en-NL/jobs/director-digital-product/R25585",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "director",
-     "page_says_filled": false,
-     "text": "As Director Digital Product, you will shape the future of Rituals' global digital experience. You will define and drive the product vision, strategy and roadmap across Rituals.com and the Rituals App, ensuring our digital ecosystem delivers exceptional customer experiences and measurable business va"
-    }
-   },
-   {
-    "company": "Rituals",
-    "title": "Director of product tech and data",
-    "url": "https://careers.rituals.com/en-NL/jobs/director-of-product-tech-and-data/R29876",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "director",
-     "page_says_filled": false,
-     "text": "Shape how Rituals creates value in the future\nAt Rituals, we are entering one of the most important transformations in our growth journey.\nOver the past years, we have invested heavily in simplifying our technology landscape, strengthening ownership and creating multidisciplinary teams that bring Bu"
+     "text": "Je houdt overzicht over alles wat er voor een merk gemaakt en gelanceerd wordt: content, campagnes, shoots en de mensen die het doen. Bij Capisoft word je verantwoordelijk voor een van de merken die we nu opbouwen.\n Over Capisoft\n Capisoft is ontstaan aan de Vrije Universiteit Amsterdam en is uitgeg"
     }
    }
   ]
