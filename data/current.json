@@ -1,6 +1,6 @@
 {
  "Bleep": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "page-f7dba9f468c5": {
     "id": "page-f7dba9f468c5",
@@ -10,10 +10,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 1
+  "zero_runs": 2
  },
  "CM.com": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "2697688": {
     "id": "2697688",
@@ -51,12 +51,6 @@
     "title": "AI Internship",
     "url": "https://jobs.cm.com/o/ai-internship"
    },
-   "2787107": {
-    "id": "2787107",
-    "location": "Breda, Noord-Brabant, Netherlands",
-    "title": "Head of Internal Audit",
-    "url": "https://jobs.cm.com/o/head-of-internal-audit"
-   },
    "2787499": {
     "id": "2787499",
     "location": "Paris, Île-de-France, France",
@@ -87,12 +81,6 @@
     "title": "Partner Manager",
     "url": "https://jobs.cm.com/o/partner-manager-2"
    },
-   "2818321": {
-    "id": "2818321",
-    "location": "Remote job (remote possible)",
-    "title": "Marketing Manager US",
-    "url": "https://jobs.cm.com/o/marketing-manager-us"
-   },
    "2826533": {
     "id": "2826533",
     "location": "Copenhagen, Hovedstaden, Denmark",
@@ -111,11 +99,29 @@
     "title": "iOS Developer",
     "url": "https://jobs.cm.com/o/ios-developer-3"
    },
+   "2838555": {
+    "id": "2838555",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "HR Specialist",
+    "url": "https://jobs.cm.com/o/hr-specialist-1"
+   },
+   "2842150": {
+    "id": "2842150",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "Customer Success Manager",
+    "url": "https://jobs.cm.com/o/customer-success-manager-14"
+   },
    "2849477": {
     "id": "2849477",
     "location": "Breda, Noord-Brabant, Netherlands",
     "title": "Junior IT Engineer (NOC)",
     "url": "https://jobs.cm.com/o/junior-it-engineer-noc-5"
+   },
+   "2853656": {
+    "id": "2853656",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "HR Payroll Specialist",
+    "url": "https://jobs.cm.com/o/hr-payroll-specialist"
    },
    "748554": {
     "id": "748554",
@@ -124,11 +130,11 @@
     "url": "https://jobs.cm.com/o/the-cmcom-talent-pool"
    }
   },
-  "raw_count": 18,
+  "raw_count": 19,
   "zero_runs": 0
  },
  "Celebratix": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "page-38f9c1cb8948": {
     "id": "page-38f9c1cb8948",
@@ -138,10 +144,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 1
+  "zero_runs": 2
  },
  "Eventim": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "https://careers.eventim.nl/o/b2b-marketing-intern": {
     "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
@@ -172,7 +178,7 @@
   "zero_runs": 0
  },
  "Fastlane": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager": {
     "id": "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager",
@@ -209,7 +215,7 @@
   "zero_runs": 0
  },
  "Fever": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "4940985101": {
     "id": "4940985101",
@@ -282,7 +288,7 @@
   "zero_runs": 0
  },
  "Stage Entertainment": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring": {
     "id": "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring",
@@ -349,7 +355,7 @@
   "zero_runs": 0
  },
  "Stager": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "internship-business-development-marketing-3": {
     "id": "internship-business-development-marketing-3",
@@ -374,34 +380,34 @@
   "zero_runs": 0
  },
  "Tixly": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
-   "list-d13bb18cf207": {
-    "id": "list-d13bb18cf207",
+   "list-a919ddbb4aba": {
+    "id": "list-a919ddbb4aba",
     "location": "",
-    "snippet": "Total: 2 Sort by General application On site · All Posted on Dec 13, 2024 General application - DACH On site · Munich Posted on Dec 30, 2024 General application On site · All Share job Apply Department General Application Employment type Full time Job description Are you excited about the idea of joining a dynamic, global team? We’d love to hear from you! Submit your application, and we’ll get in touch when a position that matches your skills and interests becomes available. Are you passionate about making an impact and being part of a global, innovative team? At Tixly, we’re always looking for talented, driven individuals to join us on our journey to create the best ticketing experience in the world. We are a team of 50+ dedicated professionals, spread across 10 countries, with offices in Iceland, Denmark, Finland, Norway, Sweden, The Netherlands, Germany, the UK, and the US. Our solution powers over 150 venues and theaters around the globe. From managing events and selling millions of tickets online to providing data-driven marketing and customer insights, we enable our customers to create unforgettable experiences for their audiences. At Tixly, we pride ourselves on our collaborative and supportive work culture. Whether you’re working from one of our offices or remotely, you’ll find a flexible and exciting environment where exploration, innovation, and teamwork thrive. We love celebrating wins—big and small—and live by our values: Exploration Innovation Teamwork Fun Trust ",
+    "snippet": "Total: 2 Sort by General application General Application · All · Full time · On site Posted on Dec 13, 2024 General application - DACH General Application · Munich · Full time · On site Posted on Dec 30, 2024 General application General Application · Full time · On site · All Share job Apply Job description Are you excited about the idea of joining a dynamic, global team? We’d love to hear from you! Submit your application, and we’ll get in touch when a position that matches your skills and interests becomes available. Are you passionate about making an impact and being part of a global, innovative team? At Tixly, we’re always looking for talented, driven individuals to join us on our journey to create the best ticketing experience in the world. We are a team of 50+ dedicated professionals, spread across 10 countries, with offices in Iceland, Denmark, Finland, Norway, Sweden, The Netherlands, Germany, the UK, and the US. Our solution powers over 150 venues and theaters around the globe. From managing events and selling millions of tickets online to providing data-driven marketing and customer insights, we enable our customers to create unforgettable experiences for their audiences. At Tixly, we pride ourselves on our collaborative and supportive work culture. Whether you’re working from one of our offices or remotely, you’ll find a flexible and exciting environment where exploration, innovation, and teamwork thrive. We love celebrating wins—big and small—and live by our value",
     "title": "Job list changed (Total: 2 openings) - read snippet",
     "url": "https://tixly.careers.hibob.com/jobs"
    }
   },
   "raw_count": 1,
-  "zero_runs": 1
+  "zero_runs": 2
  },
  "WeTicket": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
-   "page-34e8fa587756": {
-    "id": "page-34e8fa587756",
+   "page-668160f50bec": {
+    "id": "page-668160f50bec",
     "location": "",
     "title": "Careers page content changed - check it",
     "url": "https://www.weticket.com/jobs"
    }
   },
   "raw_count": 1,
-  "zero_runs": 1
+  "zero_runs": 2
  },
  "Weeztix": {
-  "checked_at": "2026-12-04T06:30:03+00:00",
+  "checked_at": "2026-12-07T06:47:50+00:00",
   "items": {
    "2220560": {
     "id": "2220560",

@@ -1,91 +1,118 @@
 {
- "run_at": "2026-12-04T06:30:03+00:00",
+ "run_at": "2026-12-07T06:47:50+00:00",
  "new": [
   {
-   "id": "page-34e8fa587756",
+   "id": "2853656",
+   "title": "HR Payroll Specialist",
+   "url": "https://jobs.cm.com/o/hr-payroll-specialist",
+   "location": "Breda, Noord-Brabant, Netherlands",
+   "company": "CM.com",
+   "details": {
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "abroad": false,
+    "work_mode": "on-site",
+    "dutch": "required",
+    "dutch_evidence": "Fluent in Dutch and English",
+    "years": [
+     "what works with your team. You have 3+ years of experience in Dutch payroll, running"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleague, connects to our 4 shared values :\n Drive and Lead \n You take initiative, make decisions and recognize opportunities. Making mistakes is part of moving forward.\n Grow and Learn \n The growth of our colleagues and our customers is our priority. You like to experiment, learn continuously and actively share knowledge and insights with others.\n Together and Care \n We work together and we believe that diverse perspectives lead to stronger outcomes. You value the social side of work, you show genuin [...] You have \n 3+ years of experience in Dutch payroll, running payroll across multiple entities, ideally with an outsourced payroll provider\n Solid knowledge of Dutch payroll taxes, pensions, sick pay and leave rules, and the 30% ruling\n Experience with Workday and TMF Horizon is a big plus\n A Praktijkdiploma Loonadministratie (PDL) is a plus\n Strong Excel skills and an eye for detail: when numbers don't add up, you want to know why\n Fluent in Dutch and English\n You are accurate, structured and reliable, work well under deadlines and handle confidential information with care\n Genuinely curious about AI: You’re actively experimenting with the newest models / products to supercharge yourself at work.\n Believe you’d be a great fit for this role, even if you don’t tick every box? Reach out to our Recruitment team! We’d be happy to connect and see if we can make it work together.\n What we offer \n As a CM.com club member, you’ll have the following benefits:\n Onboarding : Join our unique 3-days Global Onboarding program in our Headquarters in Breda, a deep dive into the culture of CM.com.\n Healthy food: Daily healthy lunches and snacks to keep you energized.\n Effortless commute: The Shuttle mobility card, commuting allowance and Lease-a-bike options get you where you need to be. We have CM company cars that you can use for client visits as well.\n Value for work : Participate in our Sales Incentive Plan, rewarding your achievements with bonuses.\n Invest in your future : A solid pension plan.\n Time off: Recharge with 25 vacation days, plus the option to purchase 10 additional days.\n Own your success: Become a shareholder with our Employee Share Purchase Program.\n Your Development : W"
+   }
+  },
+  {
+   "id": "2842150",
+   "title": "Customer Success Manager",
+   "url": "https://jobs.cm.com/o/customer-success-manager-14",
+   "location": "Breda, Noord-Brabant, Netherlands",
+   "company": "CM.com",
+   "details": {
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "abroad": false,
+    "work_mode": "on-site",
+    "dutch": "required",
+    "dutch_evidence": "Fluency in both Dutch and English",
+    "years": [],
+    "sql": false,
+    "api": true,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleague, connects to our 4 shared values :\n Drive and Lead \n You take initiative, make decisions and recognize opportunities. Making mistakes is part of moving forward.\n Grow and Learn \n The growth of our colleagues and our customers is our priority. You like to experiment, learn continuously and actively share knowledge and insights with others.\n Together and Care \n We work together and we believe that diverse perspectives lead to stronger outcomes. You value the social side of work, you show genuin [...] You bring the right people and solutions together so the customer gets real results. We add the most value by thinking along on both a strategic and a tactical level, about the customer and their business processes, and not by working only operationally. One of the questions we help answer: how do we make your processes AI ready?\n You will focus on customers in three segments: Regulated Markets , E-Commerce & Retail and Tech, Media & Telecom . You are responsible for the entire CM.com product stack: HALO, Service Cloud, Marketing Cloud, Channels and APIs, Payments, Ticketing and Signing. You don’t have to know everything yourself. You work together with product specialists to bring the right knowledge and expertise to the table, so you can stay focused on what the customer needs.\n You will \n Be the trusted advisor and first point of contact for your customers. You help them create the most value for their business with CM.com’s products and involve the right specialists from Product, Support and Sales at the right moment.\n Think along strategically and tactically with your customers. You get to know how their company operates and show how our software fits into their business processes.\n Make processes AI ready by helping customers transform the way they work, with HALO and the rest of our platform as the means to get there.\n Build long term relationships in your segments. You earn trust as a reliable advisor and aim for win win situations for the customer and for CM.com .\n Develop tailored account plans that focus on retention, satisfaction and growth, and drive adoption so customers see measurable results from our products.\n Solve challenges with a solution oriented min"
+   }
+  },
+  {
+   "id": "2838555",
+   "title": "HR Specialist",
+   "url": "https://jobs.cm.com/o/hr-specialist-1",
+   "location": "Breda, Noord-Brabant, Netherlands",
+   "company": "CM.com",
+   "details": {
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "abroad": false,
+    "work_mode": "on-site",
+    "dutch": "required",
+    "dutch_evidence": "Excellent Dutch and English, spoken and written",
+    "years": [
+     "elated field, or equivalent experience 3+ years of experience in HR Operations, HR admi"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleague, connects to our 4 shared values :\n Drive and Lead \n You take initiative, make decisions and recognize opportunities. Making mistakes is part of moving forward.\n Grow and Learn \n The growth of our colleagues and our customers is our priority. You like to experiment, learn continuously and actively share knowledge and insights with others.\n Together and Care \n We work together and we believe that diverse perspectives lead to stronger outcomes. You value the social side of work, you show genuin [...] You have \n A bachelor's degree in HR, Business Administration or a related field, or equivalent experience\n 3+ years of experience in HR Operations, HR administration or People Services, preferably in an international environment\n Solid knowledge of Dutch labour law, employment conditions and HR processes (knowledge of labour laws outside the Netherlands is a plus)\n Strong Excel skills and experience with larger HR datasets and reports. Workday experience is a big plus\n Excellent Dutch and English, spoken and written\n You are accurate, analytical and proactive, handle confidential information with care, and enjoy improving and digitalising processes\n Genuinely curious about AI: You're actively experimenting with the newest models / products to supercharge yourself at work.\n Believe you’d be a great fit for this role, even if you don’t tick every box? Reach out to our Recruitment team! We’d be happy to connect and see if we can make it work together.\n What we offer \n As a CM.com club member, you’ll have the following benefits:\n Onboarding : Join our unique 3-days Global Onboarding program in our Headquarters in Breda, a deep dive into the culture of CM.com.\n Healthy food: Daily healthy lunches and snacks to keep you energized.\n Effortless commute: The Shuttle mobility card, commuting allowance and Lease-a-bike options get you where you need to be. We have CM company cars that you can use for client visits as well.\n Invest in your future : A solid pension plan.\n Time off: Recharge with 25 vacation days, plus the option to purchase 10 additional days.\n Own your success: Become a shareholder with our Employee Share Purchase Program.\n Your Development : We support your growth "
+   }
+  },
+  {
+   "id": "list-a919ddbb4aba",
+   "title": "Job list changed (Total: 2 openings) - read snippet",
+   "url": "https://tixly.careers.hibob.com/jobs",
+   "location": "",
+   "snippet": "Total: 2 Sort by General application General Application · All · Full time · On site Posted on Dec 13, 2024 General application - DACH General Application · Munich · Full time · On site Posted on Dec 30, 2024 General application General Application · Full time · On site · All Share job Apply Job description Are you excited about the idea of joining a dynamic, global team? We’d love to hear from you! Submit your application, and we’ll get in touch when a position that matches your skills and interests becomes available. Are you passionate about making an impact and being part of a global, innovative team? At Tixly, we’re always looking for talented, driven individuals to join us on our journey to create the best ticketing experience in the world. We are a team of 50+ dedicated professionals, spread across 10 countries, with offices in Iceland, Denmark, Finland, Norway, Sweden, The Netherlands, Germany, the UK, and the US. Our solution powers over 150 venues and theaters around the globe. From managing events and selling millions of tickets online to providing data-driven marketing and customer insights, we enable our customers to create unforgettable experiences for their audiences. At Tixly, we pride ourselves on our collaborative and supportive work culture. Whether you’re working from one of our offices or remotely, you’ll find a flexible and exciting environment where exploration, innovation, and teamwork thrive. We love celebrating wins—big and small—and live by our value",
+   "company": "Tixly"
+  },
+  {
+   "id": "page-668160f50bec",
    "title": "Careers page content changed - check it",
    "url": "https://www.weticket.com/jobs",
    "location": "",
    "company": "WeTicket"
-  },
-  {
-   "id": "https://www.stage-entertainment.nl/vacancy/medewerker-techniek-harry-potter-fulltime",
-   "title": "Medewerker Techniek Harry Potter - Fulltime",
-   "url": "https://www.stage-entertainment.nl/vacancy/medewerker-techniek-harry-potter-fulltime",
-   "location": "",
-   "company": "Stage Entertainment",
-   "details": {
-    "location": "",
-    "abroad": null,
-    "work_mode": "",
-    "dutch": "Dutch-language posting",
-    "dutch_evidence": "",
-    "years": [],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Overslaan en naar de inhoud gaan\nMain navigation\nShows en meer\nTheaters\nMusical Cadeaukaart\nGroepen & Zakelijk\nNieuws\nService\nMijn account\nMedewerker Techniek Harry Potter - Fulltime\nScheveningen Circustheater\nFull time\nSet Technician\nMedewerker Techniek – STAGE ENTERTAINMENT NEDERLAND\nStap in de Spotlight bij Stage Entertainment: Maak van elke werkdag een beleving!\nWij zijn Stage Entertainment! Een van 's werelds toonaangevende bedrijven in live-entertainment. In Nederland ontwikkelen, produceren en brengen we hoogwaardige musicals en shows zoals De theatersensatie Harry Potter en &Juliet op de markt. Bij Stage Entertainment brengen wij magie tot leven op het toneel. We zijn op zoek naar gepassioneerde professionals die ons team willen versterken. Als marktleider in live entertainment in Europa, bieden wij een inspirerende werkomgeving waar respect, passie, verantwoordelijkheid en uitdaging centraal staan. Onze missie? Touching hearts, creating memories.\nWat je van ons mag verwachten:\nEen podiumwaardige werkomgeving die creativiteit en innovatie stimuleert met korte communicatielijnen, platte hiërarchieën en een hoge mate van eigen verantwoordelijkheid en een \"Never-Ending-Success-Story\". Bij ons krijg je volop kansen om je te ontwikkelen en is er ruimte voor jouw initiatieven en innovaties.\nProfiel van een Stage Entertainment medewerker:\nPassie voor het vak en een proactieve werkhouding\nStreven naar kwaliteit en het hoogst haalbare\nGoede communicatieve vaardigheden en een teamplayer mentaliteit\nCreatief en oplossingsgericht denkvermogen\nDe wil om te blijven leren en jezelf te ontwikkelen\nWij zijn op zoek naar een: Medewerker Technniek\nDe theatersensatie Harry Potter is op technisch gebied een gigantische show. We werken met een groot technisch team elke dag samen om de voorstelling veilig en op het hoogste niveau neer te zetten. Hiervoor zoeken wij een nieuwe medewerker techniek om als onderdeel van de crew op de vloer zorg te dragen voor het decor, de rekwisieten, complexe changementen en het algemeen veilig verloop van de voorstelling. Daarnaast ben je als medewerker techniek ook betrokken bij technisch onderhoud en repetities om de show op het hoogste niveau elke avond te realiseren.\nWerkzaamheden als medewerker techniek zijn o.a.:\nTechnische route(s) lopen op de vloer tijdens de show: uitvoeren van tijdsgevoelige changementen, pre-setten van decor en rekwisieten volgens gemaakte afspraken met cast, crew en andere afdelingen voor en tijdens en na de s"
-   }
-  },
-  {
-   "id": "https://www.stage-entertainment.nl/vacancy/sales-manager-events",
-   "title": "Sales Manager Events",
-   "url": "https://www.stage-entertainment.nl/vacancy/sales-manager-events",
-   "location": "",
-   "company": "Stage Entertainment",
-   "details": {
-    "location": "",
-    "abroad": null,
-    "work_mode": "",
-    "dutch": "required",
-    "dutch_evidence": "Je communiceert goed in het Nederlands en Engels en bent waar nodig aanwezig bij evenementen overdag, ’s avonds en in het weekend.",
-    "years": [],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Overslaan en naar de inhoud gaan\nMain navigation\nShows en meer\nTheaters\nMusical Cadeaukaart\nGroepen & Zakelijk\nNieuws\nService\nMijn account\nSales Manager Events\nScheveningen Circustheater\nFull time\nSales Generalist\nStage Entertainment zoekt een Sales Manager Events die het AFAS Circustheater in Scheveningen stevig op de kaart zet als locatie voor grote zakelijke evenementen. Jij zorgt dat bedrijven en eventbureaus aan ons denken én voor ons kiezen.\nTouching Hearts, Creating Memories geldt niet alleen voor onze musicalproducties, maar ook voor onze zakelijke evenementen. Van aandeelhoudersvergadering tot jubileumgala: jij begrijpt wat de opdrachtgever belangrijk vindt en vertaalt dat naar een sterk commercieel voorstel. Daarnaast ontwikkel je partnerships met merken die zich aan het theater of een evenement willen verbinden.\nWat ga je doen?\nJe bepaalt de commerciële koers. Samen met de Directeur Theaters Nederland bepaal je op welke evenementen, opdrachtgevers en sponsorpartners je je richt. Je vertaalt die keuzes naar een verkoopplan en stuurt op omzet en marge.\nJe haalt opdrachten binnen. Je benadert bedrijven, eventbureaus en congresorganisatoren, ontvangt hen in het theater en bouwt relaties op die leiden tot nieuwe en terugkerende boekingen.\nJe brengt voorstellen tot een contract. Je verkoopt het theater voor exclusieve evenementen, bepaalt de prijs en onderhandelt over de voorwaarden. Bij iedere boeking weeg je de opbrengst af tegen de tijd die het evenement op de theaterkalender vraagt.\nJe bouwt sponsorrelaties op. Je werft merken en onderhandelt over hun bijdrage en wat Stage daar tegenoverstelt, bijvoorbeeld zichtbaarheid in het theater of hospitality voor zakelijke relaties. Je bewaakt dat de afspraken worden nagekomen.\nJe blijft eigenaar van de klantrelatie. Je toetst je voorstel vooraf bij de Hoofd Duty Manager, techniek, facilitaire zaken en catering. Na ondertekening draag je de afspraken over aan het theaterteam en blijf je het commerciële aanspreekpunt tot en met de evaluatie.\nWie zoeken wij?\nJe bent een ervaren salesprofessional met minimaal vijf jaar commerciële ervaring in de acquisitie van zakelijke evenementen, congressen en private events. Je beschikt over een actief netwerk van opdrachtgevers, bureaus en congresorganisatoren. Je hebt daarnaast ervaring met sponsoring of commerciële partnerships en beschikt over hbo-werk- en -denkniveau.\nJe bent proactief en resultaatgericht: je bouwt sterke commerciële relaties op, onderhoudt ze en wee"
-   }
   }
  ],
  "closed": [
   {
-   "id": "software-developer",
-   "location": "",
-   "title": "Software Developer",
-   "url": "https://stager.homerun.co/software-developer",
-   "company": "Stager"
+   "id": "2787107",
+   "location": "Breda, Noord-Brabant, Netherlands",
+   "title": "Head of Internal Audit",
+   "url": "https://jobs.cm.com/o/head-of-internal-audit",
+   "company": "CM.com"
   },
   {
-   "id": "https://careers.eventim.nl/o/client-success-executive-2211",
-   "location": "",
-   "title": "CLIENT SUCCESS EXECUTIVE",
-   "url": "https://careers.eventim.nl/o/client-success-executive-2211",
-   "company": "Eventim"
+   "id": "2818321",
+   "location": "Remote job (remote possible)",
+   "title": "Marketing Manager US",
+   "url": "https://jobs.cm.com/o/marketing-manager-us",
+   "company": "CM.com"
   },
   {
-   "id": "page-cb9a9216ef2a",
+   "id": "list-d13bb18cf207",
+   "location": "",
+   "snippet": "Total: 2 Sort by General application On site · All Posted on Dec 13, 2024 General application - DACH On site · Munich Posted on Dec 30, 2024 General application On site · All Share job Apply Department General Application Employment type Full time Job description Are you excited about the idea of joining a dynamic, global team? We’d love to hear from you! Submit your application, and we’ll get in touch when a position that matches your skills and interests becomes available. Are you passionate about making an impact and being part of a global, innovative team? At Tixly, we’re always looking for talented, driven individuals to join us on our journey to create the best ticketing experience in the world. We are a team of 50+ dedicated professionals, spread across 10 countries, with offices in Iceland, Denmark, Finland, Norway, Sweden, The Netherlands, Germany, the UK, and the US. Our solution powers over 150 venues and theaters around the globe. From managing events and selling millions of tickets online to providing data-driven marketing and customer insights, we enable our customers to create unforgettable experiences for their audiences. At Tixly, we pride ourselves on our collaborative and supportive work culture. Whether you’re working from one of our offices or remotely, you’ll find a flexible and exciting environment where exploration, innovation, and teamwork thrive. We love celebrating wins—big and small—and live by our values: Exploration Innovation Teamwork Fun Trust ",
+   "title": "Job list changed (Total: 2 openings) - read snippet",
+   "url": "https://tixly.careers.hibob.com/jobs",
+   "company": "Tixly"
+  },
+  {
+   "id": "page-34e8fa587756",
    "location": "",
    "title": "Careers page content changed - check it",
    "url": "https://www.weticket.com/jobs",
    "company": "WeTicket"
-  },
-  {
-   "id": "https://www.stage-entertainment.nl/vacancy/medewerker-receptie-beatrix-theater-oproepkracht-0",
-   "location": "",
-   "title": "Medewerker Receptie Beatrix Theater (Oproepkracht)",
-   "url": "https://www.stage-entertainment.nl/vacancy/medewerker-receptie-beatrix-theater-oproepkracht-0",
-   "company": "Stage Entertainment"
-  },
-  {
-   "id": "https://www.stage-entertainment.nl/vacancy/stagiaire-marketing/pr-3",
-   "location": "",
-   "title": "Stagiaire marketing/PR",
-   "url": "https://www.stage-entertainment.nl/vacancy/stagiaire-marketing/pr-3",
-   "company": "Stage Entertainment"
   }
  ],
  "errors": {},
@@ -93,11 +120,11 @@
  "baseline_sources": [],
  "baseline_items": [],
  "details_coverage": {
-  "with_text": 2,
+  "with_text": 3,
   "without_text": 0
  },
  "counts": {
-  "CM.com": 18,
+  "CM.com": 19,
   "Fever": 11,
   "Stager": 3,
   "Weeztix": 6,
