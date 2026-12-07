@@ -31,6 +31,7 @@ NL_PLACES = [
     "nijmegen", "den bosch", "zwolle", "enschede", "maastricht",
 ]
 REMOTE_EU = re.compile(r"remote.*(europe|emea|\beu\b|netherlands)|(europe|emea).*remote", re.I)
+NL_CODE = re.compile(r"(^|[\s,/(|;-])NLD?($|[\s,/)|;-])")   # country code as an office, e.g. Personio office "NL"
 
 
 # ---------- helpers ----------
@@ -38,6 +39,14 @@ def http_get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read().decode("utf-8", "replace")
+
+
+class FeedItems(dict):
+    """Postings kept by a feed reader, plus how many jobs the feed held before the location filter.
+    A feed with jobs elsewhere but none in NL is working, not broken (health check in run())."""
+    def __init__(self, *a, feed_total=0, **k):
+        super().__init__(*a, **k)
+        self.feed_total = feed_total
 
 
 def item(id_, title, url, location="", text=""):
@@ -261,7 +270,9 @@ def main(watch_set="ticketing"):
             items = kept
         # health check: a reader that keeps returning nothing is probably broken
         page_only = all(k.startswith(("page-", "list-")) for k in items) and bool(items)
-        zero_runs = 0 if (raw_count and not page_only) else prev.get(name, {}).get("zero_runs", 0) + 1
+        feed_total = getattr(results[name], "feed_total", 0)   # jobs in the feed before the NL filter
+        healthy = (raw_count and not page_only) or feed_total > 0
+        zero_runs = 0 if healthy else prev.get(name, {}).get("zero_runs", 0) + 1
         is_alert_source = name in prev and all(k.startswith(("page-", "list-")) for k in old) and bool(old) and page_only
         if any(v.get("fallback") for v in items.values()):
             warnings[name] = "job links not found on the page; fell back to a page-change alert - reader needs fixing"
@@ -269,7 +280,8 @@ def main(watch_set="ticketing"):
             warnings[name] = (f"no postings read for {zero_runs} runs in a row"
                               + (" (page-change alert only)" if page_only else "") + " - reader may be broken")
         current[name] = {"items": {k: {f: x for f, x in v.items() if f != "text"} for k, v in items.items()},
-                         "checked_at": now, "raw_count": raw_count, "zero_runs": zero_runs}
+                         "checked_at": now, "raw_count": raw_count, "zero_runs": zero_runs,
+                         **({"feed_total": feed_total} if feed_total else {})}
         old_kind = {k.startswith(("page-", "list-")) for k in old}
         new_kind = {k.startswith(("page-", "list-")) for k in items}
         reader_changed = bool(old) and bool(items) and old_kind != new_kind

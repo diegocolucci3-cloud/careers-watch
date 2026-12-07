@@ -7,7 +7,7 @@ Check of Dutch ticketing (`python watch.py`) and tech (`python watch.py tech`) c
 - `new`, `closed`, `errors`, `counts`, `baseline_sources` as before.
 - Each new posting has `details` (see `details.py`): location, `abroad`, work mode, `dutch` (required / nice-to-have / mentioned - check / Dutch-language posting / not mentioned) with the sentence it came from, years-of-experience snippets, SQL / API / Python mentions, seniority words from the title, `page_says_filled`, and a text excerpt (intro + requirements). Text comes from the feed where it has one, otherwise from the posting page (JobPosting JSON-LD or the page text), up to 30 pages a run.
 - `baseline_items`: the postings of sources read for the first time (or whose reader changed), with the same details, so the task never needs current.json.
-- `warnings`: a reader that found no job links and fell back to a page-change alert, or a source that returned nothing for 3+ runs in a row.
+- `warnings`: a reader that found no job links and fell back to a page-change alert, or a source that returned nothing for 3+ runs in a row. Feed readers (Greenhouse, Ashby, Lever, Workable, Personio) count as healthy when the feed has jobs elsewhere but none in NL (`feed_total` in current.json), so no warning for those (since 7 Dec 2026).
 - `details_coverage`: how many postings got text.
 
 ## Which companies are watched

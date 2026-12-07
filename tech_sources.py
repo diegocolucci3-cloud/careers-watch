@@ -11,21 +11,22 @@ from urllib.parse import urljoin
 
 import hashlib
 import urllib.request
+import xml.etree.ElementTree as ET
 
-from watch import http_get, item, recruitee_api, homerun_sitemap, page_text_hash, NL_PLACES, REMOTE_EU, UA, bad_title, slug_title
+from watch import http_get, item, FeedItems, NL_CODE, recruitee_api, homerun_sitemap, page_text_hash, NL_PLACES, REMOTE_EU, UA, bad_title, slug_title
 
 DEBUG = pathlib.Path(__file__).parent / "data" / "tech" / "debug"
 
 
 def in_nl(loc):
     low = (loc or "").lower()
-    return any(p in low for p in NL_PLACES) or bool(REMOTE_EU.search(loc or ""))
+    return any(p in low for p in NL_PLACES) or bool(REMOTE_EU.search(loc or "")) or bool(NL_CODE.search(loc or ""))
 
 
 # ---------- feeds ----------
 def greenhouse(board):
     data = json.loads(http_get(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true"))
-    out = {}
+    out = FeedItems(feed_total=len(data.get("jobs", [])))
     for j in data.get("jobs", []):
         loc = (j.get("location") or {}).get("name", "")
         if in_nl(loc):
@@ -36,7 +37,7 @@ def greenhouse(board):
 
 def ashby(board):
     data = json.loads(http_get(f"https://api.ashbyhq.com/posting-api/job-board/{board}"))
-    out = {}
+    out = FeedItems(feed_total=len(data.get("jobs", [])))
     for j in data.get("jobs", []):
         locs = [j.get("location") or ""] + [s.get("location", "") for s in j.get("secondaryLocations") or []]
         loc = " / ".join(l for l in locs if l)
@@ -107,6 +108,23 @@ def uber():
     return out
 
 
+def capisoft():
+    """Capisoft's vacancy cards don't render as links for the headless browser (page-change fallback
+    on 7 Dec 2026), but the sitemap lists every vacancy as /careers/<slug> (plus a /nl/ copy)."""
+    root = ET.fromstring(http_get("https://capisoft.nl/sitemap.xml"))
+    out = {}
+    for el in root.iter():
+        if not el.tag.endswith("loc") or not el.text:
+            continue
+        url = el.text.strip().split("?")[0].rstrip("/")
+        m = re.match(r"https?://(www\.)?capisoft\.nl/careers/([^/]+)$", url)
+        if m:
+            out[url] = item(url, slug_title(url), url, "Amsterdam")
+    if not out:
+        raise RuntimeError("no /careers/<slug> URLs in capisoft.nl/sitemap.xml")
+    return out
+
+
 API_SOURCES = {
     "Adyen": lambda: greenhouse("adyen"),
     "Bol": lambda: greenhouse("bolcom"),
@@ -117,6 +135,7 @@ API_SOURCES = {
     "Booking": booking,
     "Netflix": netflix,
     "Tiqets": lambda: homerun_sitemap("https://tiqets.homerun.co"),
+    "Capisoft": capisoft,
 }
 
 

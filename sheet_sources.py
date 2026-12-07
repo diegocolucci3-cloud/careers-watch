@@ -14,7 +14,7 @@ import re
 import xml.etree.ElementTree as ET
 from urllib.parse import urlparse
 
-from watch import http_get, item, recruitee_api, homerun_sitemap, page_text_hash
+from watch import http_get, item, FeedItems, recruitee_api, homerun_sitemap, page_text_hash
 import tech_sources as ts
 
 TAB_CSV = ("https://docs.google.com/spreadsheets/d/e/2PACX-1vQob3E1dhIRNDLdMVgj3bV3crjaHM4-N21EOEKn_jIh0gYIGL__81uxxYudMqh7Tx2l6o2q43A6NKoV"
@@ -40,8 +40,9 @@ def read_tab(text=None):
 # ---------- extra job-board feeds ----------
 def lever(board, eu=False):
     host = "api.eu.lever.co" if eu else "api.lever.co"
-    out = {}
-    for j in json.loads(http_get(f"https://{host}/v0/postings/{board}?mode=json")):
+    jobs = json.loads(http_get(f"https://{host}/v0/postings/{board}?mode=json"))
+    out = FeedItems(feed_total=len(jobs))
+    for j in jobs:
         cat = j.get("categories") or {}
         loc = " / ".join([cat.get("location") or ""] + list(cat.get("allLocations") or []))
         if (j.get("workplaceType") or "").lower() == "remote":
@@ -57,7 +58,7 @@ def lever(board, eu=False):
 
 def workable(account):
     data = json.loads(http_get(f"https://apply.workable.com/api/v1/widget/accounts/{account}"))
-    out = {}
+    out = FeedItems(feed_total=len(data.get("jobs", [])))
     for j in data.get("jobs", []):
         locs = [", ".join(x for x in [l.get("city"), l.get("country")] if x) for l in j.get("locations") or []]
         loc = " / ".join(locs) or ", ".join(x for x in [j.get("city"), j.get("country")] if x)
@@ -71,7 +72,7 @@ def workable(account):
 
 def personio(host):
     root = ET.fromstring(http_get(f"https://{host}/xml"))
-    out = {}
+    out = FeedItems(feed_total=len(list(root.iter("position"))))
     for p in root.iter("position"):
         pid, title = p.findtext("id"), p.findtext("name")
         offices = [p.findtext("office") or ""] + [o.text or "" for o in p.iter("additionalOffice")]
