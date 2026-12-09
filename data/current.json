@@ -1,6 +1,6 @@
 {
  "Bleep": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "page-f7dba9f468c5": {
     "id": "page-f7dba9f468c5",
@@ -10,10 +10,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 2
+  "zero_runs": 3
  },
  "CM.com": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "2697688": {
     "id": "2697688",
@@ -32,24 +32,6 @@
     "location": "Breda, Noord-Brabant, Netherlands",
     "title": "Legal Counsel",
     "url": "https://jobs.cm.com/o/legal-counsel-2"
-   },
-   "2773467": {
-    "id": "2773467",
-    "location": "Breda, Noord-Brabant, Netherlands",
-    "title": "Marketing Internship",
-    "url": "https://jobs.cm.com/o/marketing-internship"
-   },
-   "2773474": {
-    "id": "2773474",
-    "location": "Breda, Noord-Brabant, Netherlands",
-    "title": "AI Software Development Internship",
-    "url": "https://jobs.cm.com/o/ai-software-development-internship"
-   },
-   "2773478": {
-    "id": "2773478",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "title": "AI Internship",
-    "url": "https://jobs.cm.com/o/ai-internship"
    },
    "2787499": {
     "id": "2787499",
@@ -130,11 +112,11 @@
     "url": "https://jobs.cm.com/o/the-cmcom-talent-pool"
    }
   },
-  "raw_count": 19,
+  "raw_count": 16,
   "zero_runs": 0
  },
  "Celebratix": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "page-38f9c1cb8948": {
     "id": "page-38f9c1cb8948",
@@ -144,10 +126,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 2
+  "zero_runs": 3
  },
  "Eventim": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "https://careers.eventim.nl/o/b2b-marketing-intern": {
     "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
@@ -178,7 +160,7 @@
   "zero_runs": 0
  },
  "Fastlane": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager": {
     "id": "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager",
@@ -215,7 +197,7 @@
   "zero_runs": 0
  },
  "Fever": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "4940985101": {
     "id": "4940985101",
@@ -288,7 +270,7 @@
   "zero_runs": 0
  },
  "Stage Entertainment": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring": {
     "id": "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring",
@@ -338,6 +320,12 @@
     "title": "Medewerker Technische dienst/ Facilitaire zaken",
     "url": "https://www.stage-entertainment.nl/vacancy/medewerker-technische-dienst/facilitaire-zaken-2"
    },
+   "https://www.stage-entertainment.nl/vacancy/receptionist-2": {
+    "id": "https://www.stage-entertainment.nl/vacancy/receptionist-2",
+    "location": "",
+    "title": "Receptionist 2",
+    "url": "https://www.stage-entertainment.nl/vacancy/receptionist-2"
+   },
    "https://www.stage-entertainment.nl/vacancy/sales-manager-events": {
     "id": "https://www.stage-entertainment.nl/vacancy/sales-manager-events",
     "location": "",
@@ -351,11 +339,11 @@
     "url": "https://www.stage-entertainment.nl/vacancy/stagiaire-sales-events-b2b-5"
    }
   },
-  "raw_count": 10,
+  "raw_count": 11,
   "zero_runs": 0
  },
  "Stager": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "internship-business-development-marketing-3": {
     "id": "internship-business-development-marketing-3",
@@ -368,33 +356,27 @@
     "location": "",
     "title": "Internship Software Engineer 2",
     "url": "https://stager.homerun.co/internship-software-engineer-2"
-   },
-   "operations-executive": {
-    "id": "operations-executive",
-    "location": "",
-    "title": "Operations Executive",
-    "url": "https://stager.homerun.co/operations-executive"
    }
   },
-  "raw_count": 3,
+  "raw_count": 2,
   "zero_runs": 0
  },
  "Tixly": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
-   "list-a919ddbb4aba": {
-    "id": "list-a919ddbb4aba",
+   "list-d13bb18cf207": {
+    "id": "list-d13bb18cf207",
     "location": "",
-    "snippet": "Total: 2 Sort by General application General Application · All · Full time · On site Posted on Dec 13, 2024 General application - DACH General Application · Munich · Full time · On site Posted on Dec 30, 2024 General application General Application · Full time · On site · All Share job Apply Job description Are you excited about the idea of joining a dynamic, global team? We’d love to hear from you! Submit your application, and we’ll get in touch when a position that matches your skills and interests becomes available. Are you passionate about making an impact and being part of a global, innovative team? At Tixly, we’re always looking for talented, driven individuals to join us on our journey to create the best ticketing experience in the world. We are a team of 50+ dedicated professionals, spread across 10 countries, with offices in Iceland, Denmark, Finland, Norway, Sweden, The Netherlands, Germany, the UK, and the US. Our solution powers over 150 venues and theaters around the globe. From managing events and selling millions of tickets online to providing data-driven marketing and customer insights, we enable our customers to create unforgettable experiences for their audiences. At Tixly, we pride ourselves on our collaborative and supportive work culture. Whether you’re working from one of our offices or remotely, you’ll find a flexible and exciting environment where exploration, innovation, and teamwork thrive. We love celebrating wins—big and small—and live by our value",
+    "snippet": "Total: 2 Sort by General application On site · All Posted on Dec 13, 2024 General application - DACH On site · Munich Posted on Dec 30, 2024 General application On site · All Share job Apply Department General Application Employment type Full time Job description Are you excited about the idea of joining a dynamic, global team? We’d love to hear from you! Submit your application, and we’ll get in touch when a position that matches your skills and interests becomes available. Are you passionate about making an impact and being part of a global, innovative team? At Tixly, we’re always looking for talented, driven individuals to join us on our journey to create the best ticketing experience in the world. We are a team of 50+ dedicated professionals, spread across 10 countries, with offices in Iceland, Denmark, Finland, Norway, Sweden, The Netherlands, Germany, the UK, and the US. Our solution powers over 150 venues and theaters around the globe. From managing events and selling millions of tickets online to providing data-driven marketing and customer insights, we enable our customers to create unforgettable experiences for their audiences. At Tixly, we pride ourselves on our collaborative and supportive work culture. Whether you’re working from one of our offices or remotely, you’ll find a flexible and exciting environment where exploration, innovation, and teamwork thrive. We love celebrating wins—big and small—and live by our values: Exploration Innovation Teamwork Fun Trust ",
     "title": "Job list changed (Total: 2 openings) - read snippet",
     "url": "https://tixly.careers.hibob.com/jobs"
    }
   },
   "raw_count": 1,
-  "zero_runs": 2
+  "zero_runs": 3
  },
  "WeTicket": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "page-668160f50bec": {
     "id": "page-668160f50bec",
@@ -404,10 +386,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 2
+  "zero_runs": 3
  },
  "Weeztix": {
-  "checked_at": "2026-12-07T06:47:50+00:00",
+  "checked_at": "2026-12-09T07:10:03+00:00",
   "items": {
    "2220560": {
     "id": "2220560",
