@@ -1,10 +1,10 @@
 {
- "run_at": "2026-12-09T07:32:41+00:00",
+ "run_at": "2026-12-11T07:30:24+00:00",
  "new": [
   {
-   "id": "8379087",
-   "title": "Commercial Enablement Program Manager",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8379087",
+   "id": "8352419",
+   "title": "Disputes specialist - Operational Support",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8352419",
    "location": "Amsterdam",
    "company": "Adyen",
    "details": {
@@ -13,19 +13,21 @@
     "work_mode": "remote",
     "dutch": "not mentioned",
     "dutch_evidence": "",
-    "years": [],
-    "sql": false,
-    "api": false,
+    "years": [
+     "nancial products Who you are At least 2 years of experience in acquiring or issuing d"
+    ],
+    "sql": true,
+    "api": true,
     "python": false,
     "seniority": "",
     "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n About the role \n As Commercial Enablement Program Manager, you make sure our Commercial Organization knows our products and verticals well enough to win deals [...] Who You Are \nProject management: you plan and deliver several online learning projects in parallel against product launch dates, with clear scope, milestones, regular status updates\nStakeholder management: you build trust and manage expectations with SMEs, Product Marketing, Academy Managers and commercial leaders across regions, cultures and time zones\nSME and review management: you run efficient review cycles, get timely feedback and keep projects on track\nArticulate expertise: proven hands-on experience building online learning in Storyline and Rise, from storyboard to published module\nInstructional design: a solid grounding in needs analysis, learning objectives and assessment design, and in models such as ADDIE, SAM or 70/20/10\nLMS experience: you have published and maintained online learning in an LMS, including SCORM or xAPI packages\nWorking with experts: you can turn expert knowledge into clear, learnable content\nSelf-driven learning: you are curious and dive into subjects yourself rather than relying solely on SMEs\nCommercial sense: you understand what Sales and Account Management need to win a deal\nExecution power: you are a self-starter who makes decisions, works independently and knows when to involve others\nAI fluency: hands-on experience with AI tools such as Claude, including creating AI artifacts, to structure source material and speed up content creation without compromising quality or data privacy\n Our Diversity, Equity and Inclusion commitments \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and w"
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n Disputes/chargeback Specialist \n The team consists of people from various backgrounds offering support to our merchants worldwide regarding our payment platfo [...] Who you are \nAt least 2 years of experience in acquiring or issuing disputes or chargebacks (for example at an acquirer, payment service provider or large merchant), with a good understanding of the Visa and Mastercard rulebooks (and ideally Amex), reason codes and the dispute lifecycle\nA background in customer or merchant support (experience with Salesforce or similar case management tools), and a strong merchant-centric mindset\nStrong analytical and problem-solving skills\nProactive in your ways of working: you spot patterns across cases, notice issues before they escalate, take ownership, and follow through\nAble to prioritize cases when volumes spike\nClear written and spoken English, with the ability to explain complex dispute topics simply to merchants and colleagues\nComfortable with data and reporting tools (for example spreadsheets, SQL or dashboards such as Looker)\nComfortable using AI tools in your day-to-day work to resolve cases faster and more accurately, and curious about new ways to apply them\nNice to have: understanding of how webhooks and APIs work, familiarity with Issuing disputes, payments concepts such as authorization, capture, refunds and settlement\n Our Diversity, Equity and Inclusion commitments \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. \n Studies show that women and members of underrepresented communities"
    }
   },
   {
-   "id": "8245953",
+   "id": "8471167",
    "title": "Senior Product Manager - Local Payment Methods EMEA",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8245953",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8471167",
    "location": "Amsterdam",
    "company": "Adyen",
    "details": {
@@ -46,51 +48,172 @@
    }
   },
   {
-   "id": "2859976",
-   "title": "Customer Success Manager France",
-   "url": "https://jobs.channable.com/o/customer-success-manager-france-5",
-   "location": "Utrecht, Utrecht, Netherlands",
-   "company": "Channable",
+   "id": "8360175",
+   "title": "Strategy and Program Manager, Global Operations",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8360175",
+   "location": "Amsterdam",
+   "company": "Adyen",
    "details": {
-    "location": "Utrecht, Utrecht, Netherlands",
+    "location": "Amsterdam",
+    "abroad": false,
+    "work_mode": "on-site",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "d the business. Who you are You have 6+ years in strategy consulting, business operat"
+    ],
+    "sql": true,
+    "api": false,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle uni que technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The role \n We're looking for a Strategy & Program Manager to help shape the future of Adyen's Global Operations. Our customers’ needs are changing quickly. T [...] Who you are \n You have 6+ years in strategy consulting, business operations, or program management, ideally including time in high-growth tech, payments, fintech or SaaS environments.\n You have a background in customer experience, commercial, or customer-facing operations. You know what it takes to serve customers well, and you understand where it breaks down.\n You've led complex, cross-functional initiatives from concept to execution, often without a playbook.\n You've changed a decision or roadmap you didn't own by bringing data and a clear point of view to senior leaders.\n You're technically fluent. You can work with engineers and product managers on trade-offs and explain what they mean for an operations team.\n You're comfortable when there's no playbook: you define the problem, create the structure, execute, and adapt as priorities change.\n Nice to have: Hands-on data and analytics experience. You're comfortable working in dashboards and SQL (or similar tools) and have used performance, sentiment, or pipeline analysis to decide what to do next. Experience with operations transformation, internal tooling, or AI-enabled workflows is also a strong plus.\n What success looks like: \n Customers feel the difference: Customers get faster answers, fewer handoffs, and service that already knows their context. Problems are solved before they have to ask.\n Complexity is simplified: Manual workarounds are replaced by simple, scalable workflows, so our teams spend their time on the work only people can do and the organization absorbs new products and growth without friction.\n Impact over activity: You're recognized as the person who unblocked the biggest hurdles, making our global t"
+   }
+  },
+  {
+   "id": "8416465",
+   "title": "Team Lead - Product Finance",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8416465",
+   "location": "Amsterdam",
+   "company": "Adyen",
+   "details": {
+    "location": "Amsterdam",
+    "abroad": false,
+    "work_mode": "remote",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "every number. What we're looking for 12+ years (including 2+ years leading teams) in f",
+     "we're looking for 12+ years (including 2+ years leading teams) in finance (FP&A, busine"
+    ],
+    "sql": true,
+    "api": false,
+    "python": false,
+    "seniority": "lead",
+    "page_says_filled": false,
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n About the role \n Payments is the core of Adyen and makes up the vast majority of our revenue. Alongside it, we are building new growth engines: Financial Prod [...] must-haves, involve the right experts early in the product lifecycle, and give product teams one consolidated Finance view from technical setup through to launch readiness.\n Bring a product lens to payments. Payments economics are already covered in parts by Pricing & Monetization, Commercial Strategy Finance and Group FP&A. Work with them to join their work up into a product view of the payments offering, such as unified commerce and terminals, focusing on cost to serve, contribution margin and product performance, without duplicating what they own.\n Bring a risk-adjusted view to Financial Products. Build the economics of issuing, capital and accounts, covering fees and interest, credit losses, funding cost, capital use and operating costs, together with Treasury and Risk.\n Own business cases at the product development gates. Own the business case template used across all products, validate sizing so opportunities can be compared, and give Finance's view on cost to build, cost to serve and expected return, including build vs. partner vs. buy.\n Connect products to verticals and markets. Work with Commercial Strategy Finance, Commercial Finance and the regions so product choices reflect where Adyen wants to win: which products we need to win in a given vertical and market.\n Build the foundations yourself. Agree a product list and cost definitions with Product, Accounting and Group FP&A, so product costs tie to how they are booked, and build the first product P&Ls and contribution margin views, even where cost data is still incomplete. Make sure product numbers are defined and used the same way across products, verticals and regions.\n Run the performance rhythm and scale-or"
+   }
+  },
+  {
+   "id": "30523",
+   "title": "Data Analyst",
+   "url": "https://jobs.booking.com/booking/jobs/30523",
+   "location": "Amsterdam, Netherlands",
+   "company": "Booking",
+   "details": {
+    "location": "Amsterdam, Netherlands",
     "abroad": false,
     "work_mode": "hybrid",
     "dutch": "not mentioned",
     "dutch_evidence": "",
-    "years": [],
-    "sql": false,
+    "years": [
+     "ytics community. What we’re looking for 2-3 years of professional experience in a similar",
+     "velop your technical skills. Minimum of 2 years of experience in a data or software adj"
+    ],
+    "sql": true,
     "api": false,
-    "python": false,
+    "python": true,
     "seniority": "",
     "page_says_filled": false,
-    "text": "Your challenge \n You'll be part of one of the fastest-growing markets within Channable. You'll work with digital marketing agencies, fast-growing webshops and the marketing teams behind well-known international brands, building a network across the French e-commerce landscape. Working with (senior) specialists, marketing leads, heads of e-commerce and decision-makers, you know what their business is trying to achieve this year and how their digital marketing team is measured against it, and you find where Channable can help move them closer. As their trusted and indispensable advisor, you make sure they succeed with Channable. When your clients win, and Channable is a part of that, we grow together, and that growth is yours to own. \n Here's what that looks like day to day: \n Business-goal  [...] You have an interest in online marketing and eCommerce. \n You love to build relationships across an organisation, from hands-on specialists to senior decision-makers, and you're willing to challenge a client when their plan won't get them where they say they want to go. \n You have at least a completed HBO education - for example in the direction of commercial economics, (international) business, marketing or hospitality. \n Your language skills include excellent written and spoken English and French at a C2 level. \n Some practical things we expect from you: \n You are living in The Netherlands with travel distance from our Utrecht office. \n You are willing to come to our Utrecht office for 2 days/week, preferably more. \n You are available to travel and visit clients. \n You are available for at least 32 hours per week (4 days). \n You have a valid work permit for the Netherlands or EU citizenship. \n Who are we? \n Being part of our team means working with diverse and fun people who trust and help you along the way. Channable was founded in 2014 in the heart of Utrecht. We are now a strong team of 320+ diverse individuals, more than +40 nationalities, and a brand new and vibrant HQ in Utrecht, serving customers all over the globe. We're also operating from other offices including New York City, Berlin, and Aarhus. \n Joining Channable means you’re looking for a bit more than just a job. We like spending time with each other. Be that in the office, our Channabar, or in one of our internal chats. We’re open-minded and down-to-earth people. We’re super proud that everyone adds their own special spice to Channable’s culture. Diverse as we are, we all share our love for growth, to he"
+    "text": "About the role The Partner Payments Analytics team is part of the FinTech Business Unit. As a Data Analyst I, you’ll use data to understand and improve Booking.com partners’ experience and help grow adoption of payment solutions. You’ll partner with FinTech teams to define business problems, establish the right metrics and turn findings into clear, actionable recommendations. We’re looking for a motivated and data-driven individual with strong attention to detail, who can translate business questions into practical analytical solutions and communicate insights clearly to diverse audiences. Key responsibilities Design and deliver parts of data analytics solutions based on business requirements. Work independently on consuming data, preparing it for analytical use and translating business pr [...] requirements. Work independently on consuming data, preparing it for analytical use and translating business problems to data stories. Driving the implementation of reliable and well trusted metrics defined by the business. Ensuring quality of their own work by validating it through peer review. Connecting with peers in related crafts (e.g. Data Engineering) as needed on specific projects to ensure successful outcomes. Contribute to knowledge sharing and the wider Data Analytics community. What we’re looking for 2-3 years of professional experience in a similar role Driven and results-oriented personality. Ability to translate business problems into analytical approaches. Open to feedback and always looking for ways to improve performance. Able to understand details while keeping an eye on the bigger picture. Ability to work independently while seeking guidance for complex tasks. A collaborative mindset and willingness to develop your technical skills. Minimum of 2 years of experience in a data or software adjacent field, working with systems and data infrastructure at scale. Proficiency in data analysis languages (e.g., SQL, Python) and visualization tools (e.g., Tableau). Benefits & Perks - Global Impact, Personal Relevance: Booking.com’s Total Rewards Philosophy is not only about compensation but also about benefits. We offer a competitive compensation and benefits package, as well unique-to-Booking.com benefits which include: Annual paid time off and generous paid leave scheme including: parent, grandparent, bereavement, and care leave Hybrid working including flexible working arrangements, and up to 20 days per year working from abroad (home country) Industry leading"
    }
   },
   {
-   "id": "a58c1ae6-c9b5-4365-8039-751d5cb206c8",
-   "title": "Merchant Risk Analyst",
-   "url": "https://jobs.ashbyhq.com/mollie/a58c1ae6-c9b5-4365-8039-751d5cb206c8",
-   "location": "Maastricht",
-   "company": "Mollie",
+   "id": "32203",
+   "title": "Credit Risk Analyst - Modeller",
+   "url": "https://jobs.booking.com/booking/jobs/32203",
+   "location": "Amsterdam, Netherlands",
+   "company": "Booking",
    "details": {
-    "location": "Maastricht",
+    "location": "Amsterdam, Netherlands",
     "abroad": false,
     "work_mode": "",
     "dutch": "not mentioned",
     "dutch_evidence": "",
-    "years": [],
-    "sql": false,
+    "years": [
+     "teams. Qualifications & Skills: Minimum 3 years of relevant experience gained in a quan"
+    ],
+    "sql": true,
     "api": false,
-    "python": false,
+    "python": true,
     "seniority": "",
     "page_says_filled": false,
-    "text": "Build with us\nSince 2004, we've had one clear goal: to make payments and money management effortless for every business in Europe.\nToday, more than 250,000 companies use Mollie to get paid, manage money and grow – with products designed to be simple, scalable, and dependable.\nWith 950+ Mollies across 14+ locations, we care deeply about autonomy and craft. So we work in small teams, with real ownership, and we trust you to make the right decisions.\nWe're building for the long term, so we provide the tools you need, processes you can rely on, and a balanced work environment to help you do work you're proud of.\nSound like your kind of place? Let's build together.\nYour impact\nThis is a high-impact role where you directly protect Mollie's financial stability and reputation. As an Merchant Risk  [...] requirements.\n - Proficiency with fraud monitoring tools, case management systems, or relevant dashboards.\n - Clear and effective communication skills to articulate complex scenarios and mitigation strategies to cross-functional and external teams.\n - A proactive, detail-oriented approach that thrives in a fast-paced, high-stakes environment.\nBase location for this role can be either Amsterdam or Maastricht.\nGrow your way\nAt Mollie, growth is personal. We believe everyone should have the chance to develop their skills, explore new challenges and shape their career on their own terms.\nYou'll get regular feedback and performance reviews to support your development, with fair and transparent salary reviews along the way. Many Mollies move into new roles or take on new projects to stretch themselves, and we actively hire from within to help you take the next step.\nNo matter if you're aiming for promotion, exploring a different career path or building new skills, you'll be supported with the tools, trust and opportunities to grow your way.\nUnlock your full potential and join us to eliminate financial bureaucracy\nIf you're excited by the idea of building what's next, for yourself and for thousands of businesses across Europe, we'd love to hear from you. Apply with your CV (in English) using the form below.\nWant a peek behind the scenes? Check out what life at Mollie https://jobs.mollie.com is really like.\nAI at Mollie\nWe believe in Always Be Shipping, and AI brings https://jobs.mollie.com/ai-manifesto that philosophy to life across every team, every role, every day\nAI is core to how we build. It helps us move faster, simplify work and make smarter decisions, creating real impac"
+    "text": "Credit Risk Analyst - Modeller About Booking.com At Booking.com, data drives our decisions. Technology is at our core. And innovation is everywhere. But our company is more than datasets, lines of code or A/B tests. We’re the thrill of the first night in a new place. The excitement of the next morning. The friends you make. The journeys you take. The sights you see. And the food you sample. Through our products, partners and people, we make it easier for everyone to experience the world. With over 1.6 million room nights booked every day, accommodation represents the largest share of our business to date. Our mission is to deliver the best customer experience and the most varied selection of properties. At Booking.com we combine the best traits of a start-up with the resources of planet Ea [...] requirements, bringing them from the initial idea-generation phase to implementation independently. Develop credit risk models using machine learning and statistical techniques; Support fundamental credit risk assessments for new and existing products and providing recommendations based on risk tolerance; Support the creation of risk policies and ensure these are operationalised to manage various aspects across business, including supporting the implementation, adherence and maintenance of Credit Risk Policies; Organize, process and analyze large data sets to produce clear, concise and meaningful credit risk reports for internal and external stakeholders; Leverage available technologies to automate reporting mechanisms for tracking risk profiles and monitoring exposure. Responsible for the ongoing operations and maintenance/monitoring of credit risk models while seeking continuous efficiency improvements; Partner with Data Engineering and product managers to ensure availability of the credit risk data. Continuously liaise with key stakeholders across the business to understand business priorities/requirements and requirements and identify associated risks to support with business decisions, to adjust credit risk models; Develop strong business relationships with key internal stakeholders across Finance, Legal, Tax, Product teams and other cross functional teams. Qualifications & Skills: Minimum 3 years of relevant experience gained in a quantitative role, preferably within finance, fintech, banking or related field; You have an academic degree (MSc or PhD), preferably in finance, econometrics, statistics or related degrees. Proven experience in developing and maintaining "
    }
   },
   {
-   "id": "https://www.backbase.com/careers/jobs/8418384-operations-manager",
-   "title": "8418384 operations manager",
-   "url": "https://www.backbase.com/careers/jobs/8418384-operations-manager",
+   "id": "30287",
+   "title": "Senior Product Manager - Flights - Finance Operations",
+   "url": "https://jobs.booking.com/booking/jobs/30287",
+   "location": "Amsterdam, Netherlands",
+   "company": "Booking",
+   "details": {
+    "location": "Amsterdam, Netherlands",
+    "abroad": false,
+    "work_mode": "hybrid",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "ons & Skills: Product Craft Experience: 3–5 years of dedicated product management experie"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "senior",
+    "page_says_filled": false,
+    "text": "About Us: At Booking.com, data drives our decisions. Technology is at our core. And innovation is everywhere. But our company is more than datasets, lines of code or A/B tests. We're the thrill of the first night in a new place. The excitement of the next morning. The friends you encounter. The journeys you take. The sights you see. And the memories you make. Through our products, partners and people, we make it easier for everyone to experience the world. Leadership/Team Quote \"We are building our new Flights platform from the ground up, bridging complex aviation-specific financial operations with Booking.com's massive global scale. This is a rare zero-to-one opportunity to architect the future-state finance engine for a key travel vertical while working alongside world-class engineering  [...] requirements with Booking.com's centralized finance infrastructure, shaping the target operating model and driving technical design for flows of funds. Operating in a highly collaborative and matrixed environment, you will unify legacy processes with scalable future-state systems to power our growing Flights platform. Key Job Responsibilities and Duties: Own the 18-month product strategy and team objectives, converting complex aviation finance workflows into a clear technical blueprint for engineering teams. Lead early-stage zero-to-one discovery and end-to-end design for global flight financial reconciliation, settlement, and fund-flow systems. Manage product delivery, team backlog prioritization, and risk mitigation while ensuring strict adherence to baseline non-functional requirements (financial, legal, regulatory, security, and privacy). Collaborate with enterprise Finance teams (Treasury, Tax, General Ledger) and key cross-functional stakeholders to align on strategic priorities and resolve dependencies. Establish product success metrics, design experimentations, and apply advanced data analytics to guide strategy and prioritization decisions. Drive customer and operational insight synthesis, transforming system usage data, logs, and feedback into clear problem statements and scalable solutions. Qualifications & Skills: Product Craft Experience: 3–5 years of dedicated product management experience with a proven track record of driving complex technical capabilities. Aviation FinTech Background: Hands-on product experience in financial operations within travel distribution (e.g., major global OTA, airline distribution finance, GDS like Amadeus/Sabre, or flight consol"
+   }
+  },
+  {
+   "id": "29606",
+   "title": "Senior Business Operations - Finance",
+   "url": "https://jobs.booking.com/booking/jobs/29606",
+   "location": "Amsterdam, Netherlands",
+   "company": "Booking",
+   "details": {
+    "location": "Amsterdam, Netherlands",
+    "abroad": false,
+    "work_mode": "",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "iatives and communities. What You Bring 7+ years of experience in roles such as Business"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "senior",
+    "page_says_filled": false,
+    "text": "Senior Business Operations – Finance Job Title: Senior Business Operations – Finance Team Location: Amsterdam, the Netherlands About Us: At Booking.com, data drives our decisions. Technology is at our core. And innovation is everywhere. But our company is more than datasets, lines of code or A/B tests. We’re the thrill of the first night in a new place. The excitement of the next morning. The friends you encounter. The journeys you take. The sights you see. And the memories you make. Through our products, partners and people, we make it easier for everyone to experience the world. But our company is more than datasets, lines of code or A/B tests. We're the thrill of the first night in a new place. The excitement of the next morning. The friends you make. The journeys you take. The sights y [...] What You Bring 7+ years of experience in roles such as Business Operations, foundational Agile practices, Lean Portfolio Management, PMO, Project/Program Management, Consulting, Chief of Staff or similar, ideally in fast-paced, technology-driven organisations. A track record of supporting or running portfolio and roadmap governance: demand intake, prioritisation, quarterly planning, portfolio roadmapping and/or portfolio metrics and reporting. Influencing and stakeholder management skills strong enough to balance the needs of Finance, Product, Tech, Operations and other partners at the same time. Standout problem-solving and interpersonal skills: you break complex challenges into clear, actionable steps and bring people along with you. A positive, growth-minded and collaborative spirit: you meet change with curiosity, treat feedback as fuel, share credit freely and build trust across towers, teams and time zones. Communication that cuts through the noise: crisp, business-minded, written and spoken, and tuned to everyone from individual contributors to Directors. A service-minded, customer-first outlook, with a knack for solving for the whole system rather than a single function. Strong hands-on experience with Jira and Confluence. Experience with plugins such as OBoard, Structure or similar dashboarding tools is a plus. Analytical muscle: you are at ease with data and love turning it into portfolio dashboards, KPIs and insights that change decisions. Real affinity for AI tooling and a hunger to find new ways to use it. Experience in Tech/Product-driven companies is preferred. People management experience is a plus but not required. Total Reward Philosophy: The benefits an"
+   }
+  },
+  {
+   "id": "2504366",
+   "title": "Operations Analyst",
+   "url": "https://silverflow.jobs.personio.com/job/2504366",
+   "location": "NL",
+   "company": "Silverflow",
+   "details": {
+    "location": "NL",
+    "abroad": null,
+    "work_mode": "hybrid",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "djacent analytical field. Experience: 1–3 years of experience in Finance, Consulting, T"
+    ],
+    "sql": true,
+    "api": true,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "Who is Silverflow?\n Silverflow is a cloud-native payment processing platform replacing rigid legacy systems with a single, data-rich API directly integrated with the card networks.\nThe company was founded in 2019 by payments industry leaders and entrepreneurs Robert Kraal, Paul Buying, and Anne-Willem de Vries, drawing on their combined experience at Bibit, Google, and Adyen.\nWe are an international team of 100+ colleagues representing over 30 nationalities. We partner with leading fintechs, banks, and merchants like Deutsche Bank and Bolt, and recently raised a $40M Series B led by Picus Capital.\nIf you want to shape global financial infrastructure, we are building the future of payments. Join our team to make a real impact and grow your career in a fast-moving, diverse environment!\nWhat  [...] Who you are\n You are eager to grow your career in a role where you can learn, take initiative, and make an impact. You don't need to be a payments expert yet, but you do need to be a logical thinker who loves solving puzzles and taking full responsibility for your work from start to finish. You’ll be a great fit if you resonate with the following profile: \n Education: Degree in Finance, Economics, Operations, STEM, or an adjacent analytical field. \n Experience: 1–3 years of experience in Finance, Consulting, Tech, or a fast-paced startup/scale-up environment. \n Analytical Mindset: Comfortable working with large datasets, digging into root causes, and applying conceptual thinking to novel challenges. \n Action-Oriented: Hands-on, proactive, and capable of driving investigations and solution implementation end-to-end. \n Detail & Precision: Highly organized with an ability to maintain accuracy while managing competing priorities in a fast-paced environment. \n Growth Mindset: Curious, open to feedback, and eager to master financial technology and the global payments ecosystem. \n Tech-Savvy: Skilled in using modern AI tools to accelerate work. Proficient in querying and analyzing datasets using SQL, Excel, and BI dashboards, with a strong interest in automating manual tasks. \n Language: Professional fluency in English. \n Location & Work Authorization: Based in the Netherlands (or willing to relocate) with full right to work. You thrive in an office-first culture with hybrid flexibility. \nWhy join us?\n A fun and people-first culture: Be part of a diverse team representing 30+ nationalities. Enjoy a daily team lunch, regular padel tournaments, and memorable annual events like our"
+   }
+  },
+  {
+   "id": "https://www.backbase.com/careers/jobs/8418384-product-operations-manager",
+   "title": "8418384 product operations manager",
+   "url": "https://www.backbase.com/careers/jobs/8418384-product-operations-manager",
    "location": "",
    "company": "Backbase",
    "details": {
@@ -107,95 +230,44 @@
     "python": false,
     "seniority": "",
     "page_says_filled": false,
-    "text": "Backbase introduces Delivery Factory\nSkip to main content\nSolutions\nSegments\nBanking OS\nMarketplace\nCustomers\nInsights\nSearch\nBook a strategy call\nBOOK A STRATEGY CALL\nCareers\nOverview\nJobs\nStories\nLocations\nBackbase\n/\nCareers\n/\nJobs\n/\nOperations Manager\nAMSTERDAM - AGENTIC PLATFORM\nOperations Manager\nJoin our Agentic Platform team in Amsterdam\nApply now\nApply now\nThe job in Short\nYou will partner directly with the Director of Product Operations to build and run the operational backbone of Agentic Banking. Agentic Banking is brand new—there are no legacy processes and no playbooks. You own the department's operating rhythm, single sources of truth, and operational data integrity. You combine extraordinary attention to detail and hands-on AI-harness automation with strong analytical and fac [...] about you\n● 5+ years in product operations, program/project management, or operational roles in a software environment.\n● Hands-on experience building operations on an AI harness: Proven ability to wire AI tools, agents, or automations into repositories and business systems (e.g., automated decision logs, status roll-ups, or data-hygiene checks) rather than relying on ad-hoc chat copy-pasting.\n● Extraordinary attention to detail & data discipline: You spot the missing field, mismatched date, AI hallucination, or stale ticket immediately—and proactively fix both the record and the underlying template.\n● Analytical & capacity-planning fluency: Comfortable defining KPIs, building clean dashboards/trackers, modeling team capacity vs. demand, and turning raw operational data into clear recommendations.\n● Strong facilitator & persistent stakeholder partner: Able to run tight leadership/working sessions that end in decisions, manage cross-team dependencies, and politely but firmly chase senior leads to follow guidelines and close actions.\n● Lean, pragmatic, and discreet: Thrives without a playbook, ships v0 fast and iterates from real usage, speaks up early when a process won't work, and handles sensitive organizational discussions with complete discretion.\nNice to have\n● Fintech or financial services background\nHow You Work\n● A true partner to the Director. You move fast, say early when something won't work, and commit once we decide.\n● Reliable on the unglamorous work: the prep, the notes, the follow-up, the clean-up.\n● Lean and pragmatic. You ship v0, learn from real use, and don't polish forever.\n● Discreet. You will see strategy and organizational discussions early.\nApply n"
+    "text": "Backbase introduces Delivery Factory\nSkip to main content\nSolutions\nSegments\nBanking OS\nMarketplace\nCustomers\nInsights\nSearch\nBook a strategy call\nBOOK A STRATEGY CALL\nCareers\nOverview\nJobs\nStories\nLocations\nBackbase\n/\nCareers\n/\nJobs\n/\nProduct Operations Manager\nAMSTERDAM - AGENTIC PLATFORM\nProduct Operations Manager\nLocated in Amsterdam, our EMEA HQ offices are a stone’s throw away from the beautiful NEMO Science Museum, and the Amsterdam Central train station. Famous for its breathtaking architecture, canals, and over 881,000 bikes, Amsterdam is a city that’s easy to fall in love with.\nApply now\nApply now\nThe job in Short\nYou will partner directly with the Director of Product Operations to build and run the operational backbone of Agentic Banking. Agentic Banking is brand new—there are n [...] about you\n● 5+ years in product operations, program/project management, or operational roles in a software environment.\n● Hands-on experience building operations on an AI harness: Proven ability to wire AI tools, agents, or automations into repositories and business systems (e.g., automated decision logs, status roll-ups, or data-hygiene checks) rather than relying on ad-hoc chat copy-pasting.\n● Extraordinary attention to detail & data discipline: You spot the missing field, mismatched date, AI hallucination, or stale ticket immediately—and proactively fix both the record and the underlying template.\n● Analytical & capacity-planning fluency: Comfortable defining KPIs, building clean dashboards/trackers, modeling team capacity vs. demand, and turning raw operational data into clear recommendations.\n● Strong facilitator & persistent stakeholder partner: Able to run tight leadership/working sessions that end in decisions, manage cross-team dependencies, and politely but firmly chase senior leads to follow guidelines and close actions.\n● Lean, pragmatic, and discreet: Thrives without a playbook, ships v0 fast and iterates from real usage, speaks up early when a process won't work, and handles sensitive organizational discussions with complete discretion.\nNice to have\n● Fintech or financial services background\nHow You Work\n● A true partner to the Director. You move fast, say early when something won't work, and commit once we decide.\n● Reliable on the unglamorous work: the prep, the notes, the follow-up, the clean-up.\n● Lean and pragmatic. You ship v0, learn from real use, and don't polish forever.\n● Discreet. You will see strategy and organizational discussions early.\nApply n"
    }
   },
   {
-   "id": "https://www.backbase.com/careers/jobs/8305324-project-manager",
-   "title": "8305324 project manager",
-   "url": "https://www.backbase.com/careers/jobs/8305324-project-manager",
+   "id": "https://careers.bunq.com/positions/finance-ai-automation-analyst",
+   "title": "Finance AI & Automation AnalystFinance & TreasuryAmsterdamfinance-ai-automation-analyst",
+   "url": "https://careers.bunq.com/positions/finance-ai-automation-analyst",
    "location": "",
-   "company": "Backbase",
+   "company": "bunq",
    "details": {
-    "location": "",
-    "abroad": null,
-    "work_mode": "hybrid",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "n to its full potential. Fundamentals: ●5-8 years experience; ●Can demonstrate experience"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Backbase introduces Delivery Factory\nSkip to main content\nSolutions\nSegments\nBanking OS\nMarketplace\nCustomers\nInsights\nSearch\nBook a strategy call\nBOOK A STRATEGY CALL\nCareers\nOverview\nJobs\nStories\nLocations\nBackbase\n/\nCareers\n/\nJobs\n/\nProject Manager\nHYDERABAD - SERVICES\nProject Manager\nWe opened the doors of our Business Development Centre (BDC) in the heart of Hyderabad in December 2020. Young at heart, the BDC is a wonderful space that strengthens Backbase’s presence in the APAC region. The physical presence of great talent and support also makes way for long-term relationships with customers.\nNestled in the middle of Hyderabad, the state-of-the-art building sits amidst other global brands. The location offers stunning views of hills and lakes, while nearby there is a selection of restaurants, traditional bazaars, and other cultural hotspots.\nApply now\nApply now\nAs a Project Manager you will be part of the Services department. We undertake exciting projects at top-tier banks all over the world to implement our online banking solutions.\nYour task is to manage projects all around the world and be a bridge between Backbase internal teams and our clients.\nBackbase is a fast growing and dynamic environment. Taking upon this position means that you will be a key person in providing effective coordination and communication among all the project stakeholders.\nYou will be expected to support customers/partners and advise clients on implementing their online applications using Backbase Solution to its full potential.\nFundamentals:\n●5-8 years experience;\n●Can demonstrate experience in financial sector;\n●Can demonstrate experience in startup/scaleup environment;\n●Managed a programme;\n●Agile coach experience is beneficial.\nUse of Tools and Methods:\n●Superior knowledge of standard software tools related to daily position responsibilities, answers questions for colleagues related to those tools, and leads tutorials on best practices for using software tools;\n●Provides teams and colleagues and customers with context for how software tools enhance their ability to perform their duties more efficiently and effectively- strongly promotes agile philosophy and ways of working.\nFinancial Management:\n●Able to create tools and processes around internal and external reporting;\n●Able to support strategy discussions based on reported data;\n●Able to address issues based on data;\n●Ensures effectiveness of the project (productivity/billability for company).\nClient Management:\n●Able"
-   }
-  },
-  {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_054308/Technical-Operations-Specialist",
-   "title": "Technical Operations Specialist",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_054308/Technical-Operations-Specialist",
-   "location": "",
-   "company": "Just Eat Takeaway",
-   "details": {
-    "location": "Sunderland, United Kingdom",
-    "abroad": true,
-    "work_mode": "",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [],
-    "sql": false,
-    "api": true,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Ready for a challenge? \n We’re a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it’s a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe.\n About this role \n Join our Workplace Technology team as a Technical Operations Specialist (TechOps)! In this key operational role, you will lead high-tier IT support, drive incident resolution, and power seamless operations for JETers worldwide. Working closely with IT Service Management (ITSM), you will deliver excellence, embody our \"Lead, Deliver, Care\" values, and care for our internal community by collaborating across multi-discip [...] you bring to the team? \n Enterprise IT experience supporting large, distributed operational environments with a proactive problem-solving mindset. \n Expertise in device management across multiple platforms (Jamf, Intune, Google, Terraform ) across macOS, Windows, iOS, and Android. \n Strong foundational knowledge of networking concepts, access controls, identity management (Okta), and IT infrastructure. \n Capability to automate repetitive administrative tasks using scripting tools and APIs to enhance efficiency. \n Clear communication skills with the ability to present technical concepts to non-technical partners and lead training. \n Collaborative mindset with a commitment to sharing knowledge, helping colleagues grow, and maintaining strong team relationships. \n Initiative to independently identify operational gaps, drive improvements, and professionally manage stakeholder conversations.\n At JET, this is how we play \n Our teams forge connections internally and work with some of the best-known brands on the planet, giving us truly international impact in a dynamic environment.\n Being the best at what we do isn’t just about delivering on our strategy. It's a competition for something incredibly valuable – our customers' choice. Every time a customer decides where to order, they're picking a side.\n At the heart of the JET Customer League are our values and behaviours. They guide every interaction, every decision, every innovation. These are the actions we need to perform consistently and brilliantly, to surpass the competition and earn our customers’ loyalty, again and again.\n Fun, fast-paced and supportive, th e JET culture is about movement, growth, helping one another to s"
-   }
-  },
-  {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_054309/Technical-Operations-Specialist",
-   "title": "Technical Operations Specialist",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_054309/Technical-Operations-Specialist",
-   "location": "",
-   "company": "Just Eat Takeaway",
-   "details": {
-    "location": "Toronto, Canada",
-    "abroad": true,
-    "work_mode": "remote",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "d. What Will You Bring to the Team? 3+ years of solid enterprise IT experience, idea"
-    ],
-    "sql": false,
-    "api": true,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Ready for a challenge? Born in the Prairies, now part of a worldwide network, Skip is a tech company with an entrepreneurial spirit and the drive to be the best. We're a people-first, collaborative company with a fun, dynamic and innovative environment. Our vision is to empower everyday convenience. Whether it’s a Friday-night feast, a post-gym poke bowl, grabbing some groceries or sunscreen, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe. \n About This Role TechOps is the operational arm of Workplace Technology, providing L3-based technical operational support to the business and to the IT Operations team. This role works closely with both our Workplace Technology and ITSM departments to e [...] You Bring to the Team? \n 3+ years of solid enterprise IT experience, ideally supporting a large, distributed environment. \n You are comfortable working in a technical team that deals with a wide range of technical issues every day. \n You are comfortable presenting technical information to groups of people. \n You are passionate about helping people and creating an inclusive, educational support environment. \n You can communicate technical solutions clearly to people with wide-ranging levels of technical expertise. \n You are experienced in troubleshooting issues in a large, distributed environment. \n You have a good understanding of networking, access management, and infrastructure. \n You take initiative and look for ways to improve how the team operates, without waiting to be asked. \n You are a strong collaborator who actively builds relationships across teams and departments. \n You handle difficult conversations professionally and constructively, with both colleagues and stakeholders. \n You love learning on the fly and sharing your knowledge with others. \n You have experience automating common tasks using scripting and APIs. \n You have experience managing devices across multiple platforms including Jamf, Intune, and Google (macOS, Windows, iOS and Android, and Terraform ideally at scale) \n Why work at SKIP? \n SKIP is the kind of workplace that garnered a “Top Places to Work in Manitoba” and it was no small coincidence. We set out to make this a place our employees are proud to tell their Mothers, Fathers, friends and anyone who will listen that they work here. SKIP team members feel pride knowing their input and uniqueness are not only embraced but make an impact on a maj"
-   }
-  },
-  {
-   "id": "list-21e0002a952b",
-   "title": "Job list changed (Total: 7 openings) - read snippet",
-   "url": "https://otrium.careers.hibob.com/jobs",
-   "location": "",
-   "snippet": "Total: 7 Sort by CX Intern Hybrid · Netherlands Posted on Oct 28, 2026 Engineering Working Student Hybrid · Netherlands Posted on Nov 6, 2026 Team Lead - Enterprise South Remote · EOR - all Posted on Nov 6, 2026 Merchandising Intern Hybrid · Netherlands Posted on Nov 10, 2026 People & Culture Intern Hybrid · Netherlands Posted on Oct 30, 2026 International CRM & Retention lead Hybrid · Netherlands Posted on Nov 17, 2026 Paid Digital Marketing Intern Hybrid · Netherlands Posted on Oct 28, 2026 CX Intern Hybrid · Netherlands Share job Apply Department CX Employment type Temporary contract Job description Our purpose Every year, billions of clothing items are produced but never sold. Much of this unworn fashion ends up in landfills – a massive waste of creativity, craftsmanship, resources, and investment. We're here to change that. As a purpose-led company, we use technology to help fashion brands give every item a chance to be worn. And we’re proud to be a certified B Corp – recognised for meeting high standards of social and environmental impact, transparency, and accountability. How we work We’re a purpose-driven scale-up, based in Amsterdam and active across Europe, with a diverse and international team. Our mission is simple: sell unsold inventory. Otrium values a healthy work-life balance. We have adopted a flexible hybrid way of working, encouraging our team members to come to our open, spacious, plant-filled Amsterdam HQ at the waterside of Houthavens at least twice a we",
-   "company": "Otrium"
-  },
-  {
-   "id": "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands",
-   "title": "Analytics - Future Leaders Graduate Program",
-   "url": "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands",
-   "location": "Graduate Programs | Amsterdam",
-   "company": "Picnic",
-   "details": {
-    "location": "Amsterdam, Netherlands",
+    "location": "Amsterdam, NL",
     "abroad": false,
-    "work_mode": "",
-    "dutch": "Dutch-language posting",
+    "work_mode": "remote",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "a dedicated travel budget: €1.5k after 2 years and €3k after 4 years to visit another",
+     "dget: €1.5k after 2 years and €3k after 4 years to visit another core office. 📚 We supp"
+    ],
+    "sql": true,
+    "api": true,
+    "python": true,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "At bunq, we're on a mission to Make Life Easy for our users by creating the most user-centric banking experience out there. The savings rates our users see depend on getting our numbers right, and on getting them fast. That's why our Finance team runs AI-first.\n That's where you come in. As our Finance AI & Automation Analyst specialist, you'll own the model behind our net interest income (NII), turn rate decisions into clear numbers for Product and management, and automate how Finance works. AI does a lot of the work here, but setting the assumptions and making sure it never uses the wrong numbers is your job.\n Take Ownership 🚀 \n You'll own the numbers behind our savings rates, and the automation that produces them. Here's how you'll do it:\n Own our NII model, deliver the weekly budget vs [...] You have a strong grasp of finance, and can judge the commercial trade-offs behind rate decisions.\n You build models and automations in code yourself (e.g. Python, SQL, Claude Code), and you never take AI output at face value.\n You pick up new concepts fast, from new AI tools to new treasury topics.\n You explain numbers and model logic in plain words to colleagues outside Finance.\n You're based in Amsterdam, with the rest of the FP&A team.\n Bonus: SQL and Looker, econometrics or regression, or knowledge of bank regulation such as the leverage ratio or IRRBB.\n Curious to see how we make life easy? - try the bunq app , it only takes 5 minutes to sign up. \n Your space to perform \n We give you the space and the tools you need to succeed 💪\n🤟 Great, international colleagues who share your mindset\n👩‍💻 Hybrid setup: after 3 months in-office, work 2 days remote, 3 days in-office weekly.\n🧳 Digital Nomad Program: After your first year, enjoy up to 20 days per year to work while traveling, combining flexibility with strong team collaboration\n🚀 We reward tenure with a dedicated travel budget: €1.5k after 2 years and €3k after 4 years to visit another core office.\n📚 We support growth with bunq Academy and €1500 annual learning budget\n🚌 Travel expenses are covered whether you come walking or by bike, bus or car (though we prefer green choices 🌳)\n💻 A MacBook so you can Get Shit Done with us\n🥦 Delicious lunches from our fabulous in-house chefs with vegan and vegetarian options\n💰 An optional pension plan with monthly contribution from bunq\n🧘 €60 monthly allowance via Alleo by Epassi, rolling over monthly and resetting annually\n🍻 Friday drinks and other celebrations - bunq style﻿\n All new h"
+   }
+  },
+  {
+   "id": "https://careers.justeattakeaway.com/global/en/job/R_054380/Project-Program-Manager-Delivery-Operations-Austria",
+   "title": "Project/Program Manager - Delivery Operations Austria",
+   "url": "https://careers.justeattakeaway.com/global/en/job/R_054380/Project-Program-Manager-Delivery-Operations-Austria",
+   "location": "",
+   "company": "Just Eat Takeaway",
+   "details": {
+    "location": "Vienna, Austria",
+    "abroad": true,
+    "work_mode": "hybrid",
+    "dutch": "not mentioned",
     "dutch_evidence": "",
     "years": [],
     "sql": false,
@@ -203,269 +275,182 @@
     "python": false,
     "seniority": "",
     "page_says_filled": false,
-    "text": "At Picnic, we’re revolutionizing the way people buy groceries with our innovative and sustainable app-only service. We do almost everything in-h..."
+    "text": "Hungry for a challenge? \n That's good, because at Lieferando / Just Eat Takeaway.com we have abundant opportunity — or, as we say, everything is on the table. We are a leading global online food delivery marketplace: our tech ecosystem connects millions of active customers with hundreds of thousands of connected partners in countries across the globe. With over 94 million active users across 17 countries, we're a global food tech company, connecting our customers across two continents with the food they love. \n And in Austria we're going further: we are building out our intra-city delivery network — and that's where you come in. \n All about the role \n As Operations Program Manager in the Austrian Delivery Operations team, you will proactively identify, plan and execute new initiatives that [...] What you bring to the table \n A structured, analytical approach and strong financial acumen: you estimate investment returns, compare options, develop recommendations and prioritize with rigor. \n A background in commercial management — e.g. strategy, P&L ownership or finance — ideally combined with program leadership or management consulting experience. \n Experience managing complex projects with multiple stakeholders across business groups and global locations. \n The ability to translate high-level visions into tactical plans — and the willingness to roll up your sleeves to understand the technical aspects of our network. \n Outstanding verbal and written communication: you can articulate complex concepts and strategies to diverse stakeholders, and motivate partners and teams to deliver on time and to a high standard. \n Proven ability to collaborate and influence cross-functional teams and stakeholders at all levels of the organization. \n Creativity: you navigate new challenges with out-of-the-box thinking, juggle multiple priorities while remaining focused and clear-headed, and balance precision with intuition to move forward at pace. \n Experience with independent contractor / courier models is a strong plus; on-demand delivery or supply chain experience is an advantage, as is experience in a logistics environment. \n Fluent in English and German (min. C1), written and spoken. \n Here is our offer \n Like a delicious meal delivered on time, your skills and our offer belong together: \n Real ownership and visibility: you present your recommendations to the management team and shape how Austria's delivery network runs. \n Lieferando Pay credit of €90 per month to have delicious"
    }
   },
   {
-   "id": "https://jobs.swapfiets.com/jobs/35442641488235",
-   "title": "Health, Safety & Environment (HSE) Specialist (German Market Focus)",
-   "url": "https://jobs.swapfiets.com/jobs/35442641488235",
-   "location": "SwapServices | Dec 8, 2026 | View job",
-   "company": "Swapfiets",
+   "id": "https://careers.justeattakeaway.com/global/en/job/R_054025/Customer-Operations-Backoffice-Specialist-Enschede-32-uur-per-week",
+   "title": "Customer Operations & Backoffice Specialist – Enschede(32 uur per week)",
+   "url": "https://careers.justeattakeaway.com/global/en/job/R_054025/Customer-Operations-Backoffice-Specialist-Enschede-32-uur-per-week",
+   "location": "",
+   "company": "Just Eat Takeaway",
    "details": {
-    "location": "SwapServices | Dec 8, 2026 | View job",
-    "abroad": null,
-    "work_mode": "on-site",
-    "dutch": "mentioned - check",
-    "dutch_evidence": "Nederlands",
+    "location": "Enschede, Netherlands",
+    "abroad": false,
+    "work_mode": "hybrid",
+    "dutch": "required",
+    "dutch_evidence": "Je spreekt en schrijft vloeiend Nederlands en hebt een goede beheersing van het Engels.",
     "years": [
-     "handling are a strong plus. Experience: 3–5 years of proven work experience in Health, Sa"
+     "procesverbeteringen. Je bent minimaal 18 jaar, woont in (de regio) Enschede. Je ben"
     ],
     "sql": false,
     "api": false,
     "python": false,
     "seniority": "",
     "page_says_filled": false,
-    "text": "Consent\nDetails\nAbout\nThis website uses cookies\nAt Swapfiets, we use cookies to make our website work properly, improve your experience, and show you relevant content. Functional cookies are necessary for the site to run smoothly. Analytical cookies help us improve our website, and marketing cookies enable personalized ads. In the cookie settings, you can adjust your preferences. If you refuse, we’ll only use functional and analytical cookies.\nDeny\nCustomize\nAllow all\nDepartments\nAbout Swapfiets\nHow we hire\nEmployee stories\nSelect Language\nEnglish\nNederlands\nDeutsch\nFrancais\nDansk\nEspañol\nApply now\nHQ & Customer Service\nHealth, Safety & Environment (HSE) Specialist (German Market Focus)\nSwapServices\n|\nDec 8, 2026\nApply now\nHow we hire\nHealth, Safety & Environment (HSE) Specialist (German M [...] qualifications to safeguard our people, elevate our safety culture, and ensure full compliance across our operations with a primary focus on our German locations, while also offering support to all other locations and HQ initiatives depending on workload.\nThis opportunity is full-time (40 hours a week). The position is primarily based at our HQ in Amsterdam with regular travel to Germany and other European locations. However, we are also open to candidates based locally in Berlin or Hamburg (under local German employment terms) with regular travel across our German sites and visits to our Amsterdam HQ. 🚲 🚀\nDo you recognise yourself in this?Reporting to the Global HSE Manager, you will be the driving force behind safe, compliant, and healthy workplaces across our stores, warehouses, and offices. You will translate our Global HSE strategy into practical, site-specific action plans and procedures. Acting as a vital bridge between HQ and our local operational teams, you will advise warehouse and store leads, conduct risk assessments and audits, and serve as our primary representative for German regulatory authorities and safety matters while also supporting our other locations.\nHow you pedal us forward:\nTranslate strategy into local execution: Align local safety operations with Global HSE objectives by developing tailored implementation frameworks, updating policies, and rolling out site-specific action plans.\nLead risk assessments, audits & inspections: Regularly travel to Swapfiets locations to carry out safety walks, audits, and hazard assessments, ensuring compliance with local and national HSE regulations.\nAct as the German regulatory authority link: Enforce German occup"
+    "text": "Customer Operations & Backoffice Specialist – Enschede (32 uur per week) \n Ready for a challenge? \n Wil jij jezelf ontwikkelen binnen een internationaal topmerk en meebouwen aan een platform dat miljoenen mensen dagelijks gebruiken? Bij Just Eat Takeaway.com (JET) in Enschede bieden we jou niet zomaar een baan, maar een veelzijdige rol met échte doorgroeikansen en een werkomgeving waarin jouw ontwikkeling centraal staat. Je bent bij ons geen standaard contactcenter-medewerker, maar een allround binnendienst professional die schakelt tussen klantvraagstukken, partnerprocessen en interne administratie.\n Wat ga je écht doen? Je start met een uitgebreide training in Front Office-activiteiten, waarna je wordt opgeleid voor specialistische binnendienst-werkzaamheden. Jij bent de drijvende kracht [...] Wie ben jij?\n Je bent gedreven, werkt accuraat (ook onder tijdsdruk) en hebt oog voor detail. \n Je spreekt en schrijft vloeiend Nederlands en hebt een goede beheersing van het Engels. \n Je bent digitaal vaardig, schakelt soepel tussen meerdere systemen en denkt graag mee over procesverbeteringen. \n Je bent minimaal 18 jaar, woont in (de regio) Enschede. \n Je bent beschikbaar voor 32 uur per week (4 x 8 uur). De werktijden liggen tussen 08:00 uur en 01:00 uur, waarbij je wekelijks een ander rooster krijgt. Onze piekmomenten liggen overdag, maar je bent ook in de avonden en weekenden (gemiddeld 2 per maand) inzetbaar. \n De training vindt de eerste 3 weken fulltime plaats op doordeweekse dagen van 09:00 tot 17:30 uur.\n Wat krijg je van ons? Bij ons passen jouw vaardigheden en ons aanbod perfect bij elkaar. Naast een fantastische werk-privébalans bieden we het volgende:\n Aantrekkelijk salaris & pensioen : Een jaarsalaris tussen de €36.000 en €38.000 op basis van 40 uur per week, aangevuld met een pensioenregeling met een werkgeversbijdrage van 60%. \n JET Pay allowance: Een tegoed van €90,- per maand op basis van 40 uur per week (maximaal €9,- per dag) om de lekkerste gerechten te bestellen via ons platform. \n Vakantie: 25 vakantiedagen (op basis van een fulltime contract), met de optie om extra dagen te kopen of te verkopen. \n Hybride werken & reiskosten: Na je eerste 3 inwerkmaanden op kantoor mag je deels vanuit huis werken. Woon je verder dan 5 km van werk, dan ontvang je een reiskostenvergoeding of een NS Business Card. \n Rijkelijk gevulde kantine: Elke dag toegang tot een gevarieerd aanbod van verse broodjes, salades, maaltijden en gratis fruit om jou van energie te voor"
    }
   },
   {
-   "id": "https://careers.vinted.com/jobs/j/5027453101",
-   "title": "Senior Technical Program Manager, 10x Scale Infrastructure Program",
-   "url": "https://careers.vinted.com/jobs/j/5027453101",
+   "id": "https://careers.justeattakeaway.com/global/en/job/R_054009/Strategy-Planning-Analyst-Retail-Media-1-year-contract",
+   "title": "Strategy & Planning Analyst Retail Media - 1 year contract",
+   "url": "https://careers.justeattakeaway.com/global/en/job/R_054009/Strategy-Planning-Analyst-Retail-Media-1-year-contract",
    "location": "",
-   "company": "Vinted",
+   "company": "Just Eat Takeaway",
    "details": {
-    "location": "",
-    "abroad": null,
-    "work_mode": "hybrid",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "ng some of your personal data for up to 2 years – this includes your CV, email address,"
-    ],
-    "sql": false,
-    "api": true,
-    "python": false,
-    "seniority": "senior",
-    "page_says_filled": false,
-    "text": "Vinted\nRelocation\nHow We Hire\nEarly Careers\nBlog\nAbout\nEn\nJobs\nSenior Technical Program Manager, 10x Scale Infrastructure Program\nEngineering\nAmsterdam, Netherlands\nVinted Group\nBrief info about Vinted \nOur mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life – or even a third.\nThe Vinted Group is made up of three business units that support this mission:\nVinted Marketplace is Europe’s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a [...] About you \nExtensive experience in technical program management, with a proven track record of leading large-scale, cross-functional infrastructure programs end to end\nA background in SRE, infrastructure, or platform engineering, or engineering management in those areas, that gives you real technical credibility with the teams you'll work with\nBachelor's degree in computer science, engineering, or a similar discipline\nWorking knowledge of compute, network infrastructure, data center and public cloud\nA genuine bias for outcomes over outputs: you set success metrics before you start and measure consistently\nExperience running programs that mix software delivery with infrastructure and physical-world lead times: hardware procurement, vendor contracts, data center buildout\nStrong ability to drive accountability across teams and domains without direct authority, including at director and engineering leadership level\nComfortable leading in ambiguity and building the playbook as scope grows\nClear communication for both engineers and executives\nWork perks \nThe opportunity to benefit from our share options programme\n25 days of paid annual leave\nNewest MacBook models\nConfidential Employee Assistance Program (EAP) for you and your family\nFrequent team-building events\nHome office support: we provide IT workstation equipment and a personal budget of up to €540 for home workplace furniture\nCompany bike leasing scheme\nMonthly budget for a flexible benefits platform\nWork from Home allowance \nCollective Defined Contribution Pension plan\nContribution towards a Collective Health insurance plan\nA personal monthly budget for shopping on Vinted\nAn NS mobility card\nA dog-friendly office\nWorking"
-   }
-  },
-  {
-   "id": "page-5ce6300482dd",
-   "title": "Careers page content changed - check it",
-   "url": "https://www.zenchef.com/join-us",
-   "location": "",
-   "company": "Zenchef"
-  },
-  {
-   "id": "https://careers.epicompany.eu/jobs/8791165-test-project-manager-in-person-payement-remote-first",
-   "title": "Test Project Manager (In-person payement) – Remote-First",
-   "url": "https://careers.epicompany.eu/jobs/8791165-test-project-manager-in-person-payement-remote-first",
-   "location": "",
-   "company": "EPI Company",
-   "details": {
-    "location": "Brussels, BE / Paris, FR / Berlin, DE / Madrid, ES (remote)",
+    "location": "London, United Kingdom",
     "abroad": true,
-    "work_mode": "remote",
+    "work_mode": "",
     "dutch": "not mentioned",
     "dutch_evidence": "",
-    "years": [
-     "et at least 70% of these requirements 5+ years of experience in Test Management, Quali"
-    ],
-    "sql": false,
-    "api": true,
-    "python": false,
+    "years": [],
+    "sql": true,
+    "api": false,
+    "python": true,
     "seniority": "",
     "page_says_filled": false,
-    "text": "🚀 Be part of a movement to change the way Europe pays \n In today’s digital Europe, payments still feel too complicated. Random delays, confusing rules, extra apps and accounts make it harder than it should be to pay and get paid.\n The European Payments Initiative is changing that with Wero, a proudly European digital wallet to make payments easier, clearer and more secure. Online, in store, at home and across borders, with your money and data protected under European laws and regulations.\n Wero is live in Belgium, France, Germany and the Netherlands and launching very soon in Luxembourg and Austria. Backed by 17 major banks and the two largest European acquirers, we’re building a brand new, proudly European payment system.\n 🔎 What's in it for you \n At EPI, we embrace a remote-first culture [...] requirements.\n Coordinate the definition and consolidation of functional test scenarios with relevant stakeholders, ensuring comprehensive coverage of POS & Wallet product capabilities and EPI Scheme requirements.\n Ensure the readiness and availability of all required certification assets, including test tools, environments, and internal/external documentation.\n Drive resolution of gaps and dependencies to ensure full operational readiness ahead of certification launch.\n Establish knowledge-sharing practices within the Member Quality Assurance team, ensuring effective knowledge transfer and sufficient team capability to support ongoing certification activities.\n Member Certification & Pilot Coordination \n Build and manage the end-to-end member certification pipeline, from initial onboarding and readiness assessment through test execution, issue resolution and successful certification.\n Coordinate certification activities across multiple EPI Members, ensuring alignment on scope, responsibilities, timelines and expectations.\n Plan and coordinate POS pilot projects, ensuring participant readiness, structured execution and successful completion.\n Act as the central coordination point between Members and internal teams, facilitating issue resolution and ensuring smooth certification progress.\n Monitor certification progress, identify risks and blockers, and provide regular status updates and readiness reporting to relevant stakeholders.\n Ensure consistent application of certification criteria and quality standards across Members, maintaining transparency and traceability of test results and certification outcomes.\n Continuous Improvement & Framework Enhancement \n Consolidate f"
+    "text": "Ready for a challenge?\n Then Just Eat Takeaway.com might be the place for you. We're a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it's a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe.\n About this role\n Join our Data & Analytics department as an Analyst in the Retail Media Data team, helping shape how brands reach millions of customers across our platform. In this full-time, 1-year contract role based in London (3 days from the London office) and reporting to the Head of Data, BI & Analytics , you will turn complex retail media data into clear, reliable insights th [...] you bring to the team? \n Expert-level SQL skills, writing complex, structured queries that others can easily read, reuse, and trust. \n Solid Python skills for data transformations, automation, and analysis, with Git (pull requests and code reviews) in your daily workflow. \n Hands-on experience building, scheduling, and maintaining data pipelines with orchestrators such as dbt and/or Airflow. \n Practical understanding of semantic layers (such as dbt Semantic Layer, LookML, or Cube) to create governed, reusable assets. \n Experience with data quality testing (dbt tests, Great Expectations) and consistent naming, definitions, and documentation. \n Advanced data visualisation skills preferably in Tableau, to simplify complex data into clear, actionable stories. \n Background as a data analyst or analytics engineer, ideally within FMCG or Retail Media environments. \n Ability to understand internal and external partners' needs, turning analysis into compelling insights that drive excellence. \n Strong communication skills and a commitment to achieving goals collaboratively with diverse stakeholders. \n A drive to aim higher, act responsibly with data, and make a lasting impact on our business strategy. \n At JET, this is how we play\n Our teams forge connections internally and work with some of the best-known brands on the planet, giving us truly international impact in a dynamic environment. Being the best at what we do isn't just about delivering on our strategy. It's a competition for something incredibly valuable – our customers' choice. Every time a customer decides where to order, they're picking a side. At the heart of the JET Customer League are our values and behaviours. They"
+   }
+  },
+  {
+   "id": "https://careers.justeattakeaway.com/global/en/job/R_054402/Partner-Growth-Lead-%E2%80%94-Germany",
+   "title": "Partner Growth Lead — Germany",
+   "url": "https://careers.justeattakeaway.com/global/en/job/R_054402/Partner-Growth-Lead-%E2%80%94-Germany",
+   "location": "",
+   "company": "Just Eat Takeaway",
+   "details": {
+    "location": "Berlin, Germany",
+    "abroad": true,
+    "work_mode": "",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "lead",
+    "page_says_filled": false,
+    "text": "Ready for a challenge?\n Then Just Eat Takeaway.com might be the place for you. We're a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it's a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe.\n About this role\n We are looking for a Partner Growth Lead — Germany to own partner-level growth investment and strategy across our most important partner portfolios in the German market. Based in our Berlin office and reporting to the Director of Growth Germany (with functional leadership from the Head of Customer Value), you will deploy Price & Value (P&V) investment across Strateg [...] requirements with the Merchant Investment Platform (MIP), and ensure every campaign drives true incrementality without cannibalizing broader portfolio demand.\n These are some of the key components to the position:\n Own partner growth investment: Deploy P&V budgets (vouchers, offers, and promotional pricing) across Strategic Accounts, SMBs, and Grocery & Retail within the financial envelope agreed with the Head of Customer Value.\n Drive functional alignment: Operate under the functional leadership of the Head of Customer Value to align partner spending with broader P&V priorities and grocery investments across the German market.\n Structure co-investment opportunities: Partner with merchants on value commitments, Joint Business Plans (JBPs), and co-funded promotional campaigns grounded in ROI and incremental order growth.\n Collaborate across Sales and Marketing: Partner with local Sales on commercial terms and Growth investment allocations while briefing Country Marketing and Optimisation & Activation on creative execution.\n Own campaign ROI accountability: Track promotional performance by partner type and campaign mechanic across your portfolio, reporting insights and recommendations to the Head of Customer Value.\n Sequence campaigns in the trade calendar: Work with the Growth Planning & Operations Principal to schedule partner campaigns alongside JET-funded activity without cannibalization.\n Adapt to city-cluster priorities: Flex partner investments across German city clusters based on supply readiness, competitive intensity, and local customer demand signals.\n Shape MIP capabilities and playbooks: Align with the Merchant Investment Platform (MIP) on required supply featu"
    }
   }
  ],
  "closed": [
   {
-   "id": "8137746",
+   "id": "8060230",
    "location": "Amsterdam",
-   "title": "Senior Product Manager - FX",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8137746",
+   "title": "Senior Product Manager - Banking Networks Global",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8060230",
    "company": "Adyen"
   },
   {
-   "id": "8276792",
-   "location": "Amsterdam; Chicago",
-   "title": "Strategy & Ops Manager",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8276792",
-   "company": "Adyen"
-  },
-  {
-   "id": "8334748",
+   "id": "8227082",
    "location": "Amsterdam",
-   "title": "Strategy and Program Manager",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8334748",
+   "title": "Product Design Manager, Unified Financial Platform",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8227082",
    "company": "Adyen"
   },
   {
-   "id": "8964926002",
-   "location": "Utrecht",
-   "title": "Campaign Specialist Advertising - Onboarding",
-   "url": "https://banen.bol.com/vacature/8964926002/?gh_jid=8964926002",
-   "company": "Bol"
+   "id": "8245953",
+   "location": "Amsterdam",
+   "title": "Senior Product Manager - Local Payment Methods EMEA",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8245953",
+   "company": "Adyen"
   },
   {
-   "id": "30287",
+   "id": "8379087",
+   "location": "Amsterdam",
+   "title": "Commercial Enablement Program Manager",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8379087",
+   "company": "Adyen"
+  },
+  {
+   "id": "30322",
    "location": "Amsterdam, Netherlands",
-   "title": "Senior Product Manager - Flights - Finance Operations",
-   "url": "https://jobs.booking.com/booking/jobs/30287",
+   "title": "Technical Program Manager - ServiceNow",
+   "url": "https://jobs.booking.com/booking/jobs/30322",
    "company": "Booking"
   },
   {
-   "id": "30511",
+   "id": "32214",
    "location": "Amsterdam, Netherlands",
-   "title": "Project Manager Finance and Procurement Systems",
-   "url": "https://jobs.booking.com/booking/jobs/30511",
+   "title": "Lead, Partner Marketing - Acquisition",
+   "url": "https://jobs.booking.com/booking/jobs/32214",
    "company": "Booking"
   },
   {
-   "id": "30577",
-   "location": "Amsterdam, Netherlands",
-   "title": "Service Delivery Manager - Flights Customer Service",
-   "url": "https://jobs.booking.com/booking/jobs/30577",
-   "company": "Booking"
-  },
-  {
-   "id": "30678",
-   "location": "Amsterdam, Netherlands",
-   "title": "Product Marketing Manager",
-   "url": "https://jobs.booking.com/booking/jobs/30678",
-   "company": "Booking"
-  },
-  {
-   "id": "30760",
-   "location": "Amsterdam, Netherlands",
-   "title": "Product Fellow - Product Strategy, Portfolio Management & Go-to-Market",
-   "url": "https://jobs.booking.com/booking/jobs/30760",
-   "company": "Booking"
-  },
-  {
-   "id": "32168",
-   "location": "Amsterdam, Netherlands",
-   "title": "Program Manager",
-   "url": "https://jobs.booking.com/booking/jobs/32168",
-   "company": "Booking"
-  },
-  {
-   "id": "42a4225c-645a-4dbf-b80f-d2025feafd68",
-   "location": "Maastricht (remote)",
-   "title": "Onboarding & Risk Specialist",
-   "url": "https://jobs.ashbyhq.com/mollie/42a4225c-645a-4dbf-b80f-d2025feafd68",
-   "company": "Mollie"
-  },
-  {
-   "id": "https://www.backbase.com/careers/jobs/8418646-senior-product-manager",
+   "id": "https://www.backbase.com/careers/jobs/8305310-solution-architect",
    "location": "",
-   "title": "8418646 senior product manager",
-   "url": "https://www.backbase.com/careers/jobs/8418646-senior-product-manager",
+   "title": "8305310 solution architect",
+   "url": "https://www.backbase.com/careers/jobs/8305310-solution-architect",
    "company": "Backbase"
   },
   {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_053753/AI-Agent-Ops-Lead",
+   "id": "https://www.backbase.com/careers/jobs/8418384-operations-manager",
    "location": "",
-   "title": "AI Agent Ops Lead",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_053753/AI-Agent-Ops-Lead",
+   "title": "8418384 operations manager",
+   "url": "https://www.backbase.com/careers/jobs/8418384-operations-manager",
+   "company": "Backbase"
+  },
+  {
+   "id": "https://careers.justeattakeaway.com/global/en/job/R_052593/Senior-Group-Product-Manager",
+   "location": "",
+   "title": "Senior Group Product Manager",
+   "url": "https://careers.justeattakeaway.com/global/en/job/R_052593/Senior-Group-Product-Manager",
    "company": "Just Eat Takeaway"
   },
   {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_054009/Strategy-Planning-Analyst-Retail-Media-1-year-contract",
+   "id": "https://careers.justeattakeaway.com/global/en/job/R_053227/Technical-Operations-Specialist",
    "location": "",
-   "title": "Strategy & Planning Analyst Retail Media - 1 year contract",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_054009/Strategy-Planning-Analyst-Retail-Media-1-year-contract",
+   "title": "Technical Operations Specialist",
+   "url": "https://careers.justeattakeaway.com/global/en/job/R_053227/Technical-Operations-Specialist",
    "company": "Just Eat Takeaway"
   },
   {
-   "id": "list-11afc9fa4966",
+   "id": "https://careers.justeattakeaway.com/global/en/job/R_054066/Logistics-Data-Analyst",
    "location": "",
-   "snippet": "Total: 12 Sort by E-commerce Intern Branding · Netherlands · Temporary contract · Hybrid Posted on Oct 28, 2026 International E-commerce Trading Manager Branding · Netherlands · Temporary contract · Hybrid Posted on Nov 18, 2026 CX Intern CX · Netherlands · Temporary contract · Hybrid Posted on Oct 28, 2026 Data & Analytics Intern Data & Analytics · Netherlands · Temporary contract · Hybrid Posted on Nov 5, 2026 Engineering Working Student Engineering · Netherlands · Temporary contract · Hybrid Posted on Nov 6, 2026 Financial Accounting Intern Financial Accounting & Reporting · Netherlands · Temporary contract · Hybrid Posted on Oct 29, 2026 Inbound Logistics Intern Logistics · Netherlands · Temporary contract · Hybrid Posted on Oct 29, 2026 E-commerce Intern Branding · Temporary contract · Hybrid · Netherlands Share job Apply Job description Our purpose Every year, billions of clothing items are produced but never sold. Much of this unworn fashion ends up in landfills – a massive waste of creativity, craftsmanship, resources, and investment. We’re here to change that. As a purpose-led company, we use technology to help fashion brands give every item a chance to be worn. And we’re proud to be a certified B Corp – recognised for meeting high standards of social and environmental impact, transparency, and accountability. How we work We’re a purpose-driven scale-up, based in Amsterdam and active across Europe, with a diverse and international team. Our mission is simple: sell un",
-   "title": "Job list changed (Total: 12 openings) - read snippet",
-   "url": "https://otrium.careers.hibob.com/jobs",
-   "company": "Otrium"
+   "title": "Logistics Data Analyst",
+   "url": "https://careers.justeattakeaway.com/global/en/job/R_054066/Logistics-Data-Analyst",
+   "company": "Just Eat Takeaway"
   },
   {
-   "id": "https://jobs.picnic.app/en/vacancies/JSKWCNZQ/people/people-partner/amsterdam/north-holland/netherlands",
-   "location": "People | Amsterdam",
-   "title": "People Partner",
-   "url": "https://jobs.picnic.app/en/vacancies/JSKWCNZQ/people/people-partner/amsterdam/north-holland/netherlands",
-   "company": "Picnic"
-  },
-  {
-   "id": "https://careers.vinted.com/jobs/j/5048321101",
+   "id": "https://careers.vinted.com/jobs/j/4429199101",
    "location": "",
-   "title": "Senior Technical Program Manager, 10x Scale Infrastructure Program",
-   "url": "https://careers.vinted.com/jobs/j/5048321101",
+   "title": "Senior Product Manager, Vinted Go",
+   "url": "https://careers.vinted.com/jobs/j/4429199101",
    "company": "Vinted"
   },
   {
-   "id": "page-9a8ec173111d",
+   "id": "https://careers.vinted.com/jobs/j/5034631101",
    "location": "",
-   "title": "Careers page content changed - check it",
-   "url": "https://www.zenchef.com/join-us",
-   "company": "Zenchef"
-  },
-  {
-   "id": "https://careers.rituals.com/en-NL/jobs/head-of-operations-and-hr-control/R28811",
-   "location": "",
-   "title": "Head of operations and hr control",
-   "url": "https://careers.rituals.com/en-NL/jobs/head-of-operations-and-hr-control/R28811",
-   "company": "Rituals"
-  },
-  {
-   "id": "https://careers.rituals.com/en-NL/jobs/product-analyst-commerce-platform/R31137",
-   "location": "",
-   "title": "Product analyst commerce platform",
-   "url": "https://careers.rituals.com/en-NL/jobs/product-analyst-commerce-platform/R31137",
-   "company": "Rituals"
+   "title": "Director of Product, Order",
+   "url": "https://careers.vinted.com/jobs/j/5034631101",
+   "company": "Vinted"
   }
  ],
  "errors": {
   "JD.com / JD Logistics": "HTTPError: HTTP Error 404: Not Found"
  },
  "warnings": {},
- "baseline_sources": [
-  "Capisoft"
- ],
- "baseline_items": [
-  {
-   "id": "https://capisoft.nl/careers/projectmanager-marketing",
-   "title": "Projectmanager marketing",
-   "url": "https://capisoft.nl/careers/projectmanager-marketing",
-   "location": "Amsterdam",
-   "company": "Capisoft",
-   "details": {
-    "location": "Amsterdam, NL",
-    "abroad": false,
-    "work_mode": "",
-    "dutch": "required",
-    "dutch_evidence": "Je spreekt en schrijft vloeiend Nederlands en Engels",
-    "years": [
-     "tegelijk Wie je bent Je hebt minimaal 1-3 jaar ervaring als project manager, bij voork"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Je houdt overzicht over alles wat er voor een merk gemaakt en gelanceerd wordt: content, campagnes, shoots en de mensen die het doen. Bij Capisoft word je verantwoordelijk voor een van de merken die we nu opbouwen.\n Over Capisoft\n Capisoft is ontstaan aan de Vrije Universiteit Amsterdam en is uitgegroeid tot een team van ruim 120 mensen. We bouwen AI-software voor organisaties als Philips, ChipSoft en Ayvens, en ontwikkelen eigen platformen en consumentenproducten zoals LegalPal en Bonnetje. In 2026 stonden we op nummer 1 in de categorie AI & Automation van de Emerce 100. Ons marketingteam werkt voor meerdere merken tegelijk, van eigen producten tot partners.\n Wat je gaat doen\nHet eerste aanspreekpunt zijn voor het merk en de afspraken met de klant bewaken\nPlanning, scope en budget van alle marketingactiviteiten beheren\nHet team aansturen: performance marketeers, social media, creative, videograaf en editors\nShoots, campagnes en lanceringen van begin tot eind coördineren\nWekelijks rapporteren over voortgang, resultaten en kosten\nProcessen opzetten die werken voor meerdere merken tegelijk\n Wie je bent\nJe hebt minimaal 1-3 jaar ervaring als project manager, bij voorkeur bij een bureau of in marketing\nJe hebt eerder een team van verschillende disciplines aangestuurd\nJe bent stevig in klantcontact en durft prioriteiten te stellen\nJe houdt van structuur en weet die ook in een snelle omgeving te bewaken\nJe spreekt en schrijft vloeiend Nederlands en Engels\n Wat we bieden\nEen vaste baan van 40 uur in een team van ruim 120 mensen\nKantoor aan het Rokin in hartje Amsterdam\nEen sleutelrol bij de opbouw van nieuwe consumentenmerken\nKorte lijnen met de oprichters\n Solliciteren\n Stuur je cv en een korte motivatie naar maxime@capisoft.nl met als onderwerp “Project Manager Marketing”."
-   }
-  }
- ],
+ "baseline_sources": [],
+ "baseline_items": [],
  "details_coverage": {
-  "with_text": 13,
+  "with_text": 15,
   "without_text": 0
  },
  "counts": {
   "Adyen": 24,
   "Bol": 5,
-  "Booking": 17,
+  "Booking": 19,
   "Channable": 2,
   "Miro": 0,
   "Mollie": 4,
@@ -474,21 +459,21 @@
   "Tiqets": 2,
   "Woolsocks": 3,
   "Notion": 0,
-  "Silverflow": 0,
+  "Silverflow": 1,
   "Growy": 0,
   "Capisoft": 1,
-  "Backbase": 7,
+  "Backbase": 6,
   "Bird": 0,
   "Bolt": 2,
-  "bunq": 1,
+  "bunq": 2,
   "Catawiki": 2,
-  "Just Eat Takeaway": 29,
+  "Just Eat Takeaway": 30,
   "Lightspeed": 1,
   "Otrium": 1,
   "Picnic": 1,
   "Sendcloud": 0,
   "Swapfiets": 1,
-  "Vinted": 3,
+  "Vinted": 1,
   "Zenchef": 1,
   "Rituals": 6,
   "EPI Company": 2,
