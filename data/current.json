@@ -1,6 +1,6 @@
 {
  "Bleep": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "page-f7dba9f468c5": {
     "id": "page-f7dba9f468c5",
@@ -10,10 +10,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 3
+  "zero_runs": 4
  },
  "CM.com": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "2697688": {
     "id": "2697688",
@@ -105,6 +105,12 @@
     "title": "HR Payroll Specialist",
     "url": "https://jobs.cm.com/o/hr-payroll-specialist"
    },
+   "2855978": {
+    "id": "2855978",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "Business Controller",
+    "url": "https://jobs.cm.com/o/business-controller-4"
+   },
    "748554": {
     "id": "748554",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -112,11 +118,11 @@
     "url": "https://jobs.cm.com/o/the-cmcom-talent-pool"
    }
   },
-  "raw_count": 16,
+  "raw_count": 17,
   "zero_runs": 0
  },
  "Celebratix": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "page-38f9c1cb8948": {
     "id": "page-38f9c1cb8948",
@@ -126,10 +132,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 3
+  "zero_runs": 4
  },
  "Eventim": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "https://careers.eventim.nl/o/b2b-marketing-intern": {
     "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
@@ -149,6 +155,18 @@
     "title": "OPEN APPLICATION FOR OUR TALENT POOL",
     "url": "https://careers.eventim.nl/o/open-application-for-our-talent-pool"
    },
+   "https://careers.eventim.nl/o/stage-accountmanagement-ticketing": {
+    "id": "https://careers.eventim.nl/o/stage-accountmanagement-ticketing",
+    "location": "",
+    "title": "STAGE ACCOUNTMANAGEMENT & TICKETING",
+    "url": "https://careers.eventim.nl/o/stage-accountmanagement-ticketing"
+   },
+   "https://careers.eventim.nl/o/stage-event-operations": {
+    "id": "https://careers.eventim.nl/o/stage-event-operations",
+    "location": "",
+    "title": "STAGE EVENT OPERATIONS",
+    "url": "https://careers.eventim.nl/o/stage-event-operations"
+   },
    "https://careers.eventim.nl/o/team-lead-accounting": {
     "id": "https://careers.eventim.nl/o/team-lead-accounting",
     "location": "",
@@ -156,48 +174,24 @@
     "url": "https://careers.eventim.nl/o/team-lead-accounting"
    }
   },
-  "raw_count": 4,
+  "raw_count": 6,
   "zero_runs": 0
  },
  "Fastlane": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
-   "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager": {
-    "id": "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager",
-    "location": "Jij bent het gezicht én het brein achter de relatie met onze key-accounts. Adviseer festivalorganisatoren over ticketing, cashless en apps en sta met je voeten in de modder als de productie erom vraagt. | Production | Regio Amsterdam / Hybride / On-site",
-    "title": "Customer Success Manager / Accountmanager",
-    "url": "https://www.fastlane.events/en/vacatures/Vacature-customer-success-manager-accountmanager"
-   },
-   "https://www.fastlane.events/en/vacatures/customer-success-manager-ticketing-marketing-automation": {
-    "id": "https://www.fastlane.events/en/vacatures/customer-success-manager-ticketing-marketing-automation",
-    "location": "Help festivalorganisatoren hun events uit te verkopen met slimme ticketing en marketing automation. Je bent het vaste aanspreekpunt voor je klanten en bouwt direct mee aan ons product. | Production | Regio Haarlem / Amsterdam / Hybride / On-site",
-    "title": "Customer Success Manager Ticketing & Marketing Automation",
-    "url": "https://www.fastlane.events/en/vacatures/customer-success-manager-ticketing-marketing-automation"
-   },
    "https://www.fastlane.events/en/vacatures/freelance-on-site-site-manager": {
     "id": "https://www.fastlane.events/en/vacatures/freelance-on-site-site-manager",
     "location": "Tijdens showdagen ben jij het visitekaartje van Fastlane. Als freelance Site Manager ben je technisch en operationeel eindverantwoordelijk voor onze kassasystemen op de mooiste festivals van Nederland. | Production | Haarlem",
     "title": "Freelance On-site Site Manager",
     "url": "https://www.fastlane.events/en/vacatures/freelance-on-site-site-manager"
-   },
-   "https://www.fastlane.events/en/vacatures/stagiaire-marketing-communicatie": {
-    "id": "https://www.fastlane.events/en/vacatures/stagiaire-marketing-communicatie",
-    "location": "Geen koffie halen. Bij Fastlane draai je mee in een snelgroeiend tech-bedrijf dat de backbone vormt van de grootste festivals van Nederland. Stage van september 2026 – februari 2027. | Marketing | Haarlem",
-    "title": "Stagiair(e) Marketing & Communicatie",
-    "url": "https://www.fastlane.events/en/vacatures/stagiaire-marketing-communicatie"
-   },
-   "https://www.fastlane.events/en/vacatures/stagiaire-productie-evenementen": {
-    "id": "https://www.fastlane.events/en/vacatures/stagiaire-productie-evenementen",
-    "location": "Sta jij liever backstage dan in de collegebanken? Als productiestagiair draai je mee in de productie en het projectmanagement van festivals zoals Dekmantel, Bevrijdingspop, Landjuweel en Bosburcht. Vanaf 16 februari 2026. | Production | Haarlem",
-    "title": "Productie stagiair(e)",
-    "url": "https://www.fastlane.events/en/vacatures/stagiaire-productie-evenementen"
    }
   },
-  "raw_count": 5,
+  "raw_count": 1,
   "zero_runs": 0
  },
  "Fever": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "4940985101": {
     "id": "4940985101",
@@ -270,7 +264,7 @@
   "zero_runs": 0
  },
  "Stage Entertainment": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring": {
     "id": "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring",
@@ -343,7 +337,7 @@
   "zero_runs": 0
  },
  "Stager": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "internship-business-development-marketing-3": {
     "id": "internship-business-development-marketing-3",
@@ -362,7 +356,7 @@
   "zero_runs": 0
  },
  "Tixly": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "list-d13bb18cf207": {
     "id": "list-d13bb18cf207",
@@ -373,23 +367,23 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 3
+  "zero_runs": 4
  },
  "WeTicket": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
-   "page-668160f50bec": {
-    "id": "page-668160f50bec",
+   "page-9ad05b428eb5": {
+    "id": "page-9ad05b428eb5",
     "location": "",
     "title": "Careers page content changed - check it",
     "url": "https://www.weticket.com/jobs"
    }
   },
   "raw_count": 1,
-  "zero_runs": 3
+  "zero_runs": 4
  },
  "Weeztix": {
-  "checked_at": "2026-12-09T07:10:03+00:00",
+  "checked_at": "2026-12-11T07:08:07+00:00",
   "items": {
    "2220560": {
     "id": "2220560",
@@ -402,6 +396,18 @@
     "location": "Amsterdam, Noord-Holland, Nederland",
     "title": "Sales Operations Stagiair Event Industry",
     "url": "https://weeztix.recruitee.com/o/sales-operations-stagiair-event-industry"
+   },
+   "2342422": {
+    "id": "2342422",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "title": "Stage Projectmanagement",
+    "url": "https://weeztix.recruitee.com/o/stage-projectmanagement"
+   },
+   "2374460": {
+    "id": "2374460",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "title": "Stage Warehouse & Logistics",
+    "url": "https://weeztix.recruitee.com/o/stage-warehouse-logistics"
    },
    "2557765": {
     "id": "2557765",
@@ -428,7 +434,7 @@
     "url": "https://weeztix.recruitee.com/o/backend-developer"
    }
   },
-  "raw_count": 6,
+  "raw_count": 8,
   "zero_runs": 0
  }
 }
