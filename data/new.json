@@ -1,13 +1,43 @@
 {
- "run_at": "2026-12-14T07:30:12+00:00",
- "new": [],
- "closed": [],
+ "run_at": "2026-12-16T06:06:09+00:00",
+ "new": [
+  {
+   "id": "https://www.stage-entertainment.nl/en/vacancy/medewerker-licht/volgspotter-juliet",
+   "title": "Volgspotter juliet",
+   "url": "https://www.stage-entertainment.nl/en/vacancy/medewerker-licht/volgspotter-juliet",
+   "location": "",
+   "company": "Stage Entertainment",
+   "details": {
+    "location": "",
+    "abroad": null,
+    "work_mode": "",
+    "dutch": "required",
+    "dutch_evidence": "• goede mondelinge en schriftelijke vaardigheden in zowel Nederlandse als Engelse taal;",
+    "years": [],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "Overslaan en naar de inhoud gaan\nMain navigation\nShows en meer\nTheaters\nMusical Cadeaukaart\nGroepen & Zakelijk\nNieuws\nService\nMijn account\nMedewerker Licht / Volgspotter &Juliet\nUtrecht Beatrixtheater\nFull time\nLighting Technician\nVoor de productie &Juliet in het Beatrix theater Utrecht zijn wij op zoek naar een:\n Medewerker Licht / Volgspotter \nAls Medewerker Licht ben je onderdeel van een specialistisch team dat verantwoordelijk is voor een fantastisch uitziende voorstelling!\nJouw werkzaamheden als Medewerker Licht zijn:\n• het helpen onderhouden en oplossen van storingen in de lichtinstallatie;\n• het bedienen van lichtinstallatie met name volgspot tijdens de show.\nVan een Medewerker Licht verwachten wij:\n• relevante werkervaring in soortgelijke functie;\n• affiniteit met theater;\n• enthousiast, flexibel en stressbestendig;\n• goede sociale en probleemoplossende vaardigheden;\n• goede mondelinge en schriftelijke vaardigheden in zowel Nederlandse als Engelse taal;\n• bereid om in de avonduren en weekenden te werken.\nDe dynamiek en diversiteit van de organisatie zorgen voor een inspirerende, afwisselende en levendige werkomgeving. Hierin wordt een beroep gedaan op je vermogen om goed om te kunnen gaan met een hoge werkdruk, zelfstandigheid, teamspirit en oog voor detail.\nWie zijn wij?\nStage Entertainment Nederland, Nederlands grootste theaterproducent, creëert en produceert hoogwaardige musicals en theatershows voor de Nederlandstalige markt.\nOns aanbod\nWij bieden je een veelzijdige en uitdagende functie in een succesvol en dynamisch bedrijf. Daarnaast bieden wij je een marktconform primair en secundair arbeidsvoorwaardenpakket en een divers pakket aan personal benefits.\nInteresse?\nBen jij een Medewerker Licht met ambitie? Reageer dan direct en stuur een motivatiebrief + CV mee!\nApply now\nFooter doormat navigation\nSTAGE ENTERTAINMENT\nCasting\nWerken bij\nMusicals overzicht 2026\nArchief musicals & shows\nStage Entertainment Internationaal\nAlgemene voorwaarden\nPRAKTISCHE INFORMATIE\nRoute & Parkeren AFAS Circustheater Scheveningen\nRoute & Parkeren Beatrix Theater Utrecht\nBereikbaarheid\nHotelovernachtingen\nMusical tickets\nCadeaukaarten\nCONTACT\nContact\nVeelgestelde vragen\nPers\nMUSICAL & SHOW SCHEVENINGEN\nHarry Potter en het Vervloekte Kind\nMUSICAL UTRECHT\n& JULIET\nGROEPEN & ZAKELIJK\nGroepen & Zakelijk\nPartnerships\nInformatie voor scholen\nStage Events\nTheaterverhuur\nNIEUWS\nAanmelden nieuwsbrief\nNieuws\nTHEATERS\nAFAS Circustheater Scheveningen\nBeatrix Theater Utrecht\nCopy"
+   }
+  }
+ ],
+ "closed": [
+  {
+   "id": "https://www.stage-entertainment.nl/vacancy/medewerker-licht/volgspotter-juliet-0",
+   "location": "",
+   "title": "Medewerker Licht / Volgspotter &Juliet",
+   "url": "https://www.stage-entertainment.nl/vacancy/medewerker-licht/volgspotter-juliet-0",
+   "company": "Stage Entertainment"
+  }
+ ],
  "errors": {},
  "warnings": {},
  "baseline_sources": [],
  "baseline_items": [],
  "details_coverage": {
-  "with_text": 0,
+  "with_text": 1,
   "without_text": 0
  },
  "counts": {
