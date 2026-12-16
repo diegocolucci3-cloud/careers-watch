@@ -1,6 +1,6 @@
 {
  "ticketing": {
-  "run_at": "2026-12-16T10:18:38+00:00",
+  "run_at": "2026-12-16T10:51:57+00:00",
   "sources": {
    "CM.com": 17,
    "Fever": 11,
@@ -26,12 +26,12 @@
   "sample": []
  },
  "tech": {
-  "run_at": "2026-12-16T10:29:22+00:00",
+  "run_at": "2026-12-16T11:03:06+00:00",
   "sources": {
-   "Adyen": 27,
+   "Adyen": 28,
    "Bol": 5,
-   "Booking": 22,
-   "Channable": 2,
+   "Booking": 24,
+   "Channable": 3,
    "Miro": 0,
    "Mollie": 4,
    "Netflix": 0,
@@ -48,7 +48,7 @@
    "bunq": 2,
    "Catawiki": 2,
    "Just Eat Takeaway": 32,
-   "Lightspeed": 0,
+   "Lightspeed": 1,
    "Otrium": 1,
    "Picnic": 1,
    "Sendcloud": 3,
@@ -66,15 +66,36 @@
   "errors": {},
   "warnings": {},
   "details_coverage": {
-   "with_text": 17,
+   "with_text": 23,
    "without_text": 0
   },
-  "new": 9,
-  "closed": 4,
+  "new": 15,
+  "closed": 5,
   "baseline": [
    "ING"
   ],
   "sample": [
+   {
+    "company": "Adyen",
+    "title": "Head of Tech Support EMEA",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8138721",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "allenge legacy processes. Who You Are 15+ years of experience in enterprise-level custo"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "head",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Facebook, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment w"
+    }
+   },
    {
     "company": "Adyen",
     "title": "HR Business Partner - Operations",
@@ -198,6 +219,65 @@
     }
    },
    {
+    "company": "Booking",
+    "title": "Technical Product Manager - Engineering Insights",
+    "url": "https://jobs.booking.com/booking/jobs/32204",
+    "details": {
+     "location": "Amsterdam, Netherlands",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "About Booking.com At Booking.com, we empower millions of travelers with seamless and memorable experiences. With hundreds of millions of monthly active users, thousands of partners, and a massive global engineering footprint, we rely on world-class developer platforms, tooling, and engineering pract"
+    }
+   },
+   {
+    "company": "Booking",
+    "title": "Finance Process Lead",
+    "url": "https://jobs.booking.com/booking/jobs/30386",
+    "details": {
+     "location": "Amsterdam, Netherlands",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "mentioned - check",
+     "dutch_evidence": "Finance Process Lead Founded in 1996 in Amsterdam, Booking.com has grown from a small Dutch start-up to one of the world’s leading digital travel companies.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "lead",
+     "page_says_filled": false,
+     "text": "Finance Process Lead Founded in 1996 in Amsterdam, Booking.com has grown from a small Dutch start-up to one of the world’s leading digital travel companies. Part of Booking Holdings Inc. (NASDAQ: BKNG), Booking.com’s mission is to make it easier for everyone to experience the world. Booking.com inve"
+    }
+   },
+   {
+    "company": "Channable",
+    "title": "Technical Customer Support - French Speaking",
+    "url": "https://jobs.channable.com/o/technical-customer-support-french-speaking-1",
+    "details": {
+     "location": "Utrecht, Utrecht, Netherlands",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "ou along the way. Channable was founded 10 years ago in the heart of Utrecht. We are now"
+     ],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Do you speak French fluently and are you passionate about solving complex problems for a diverse range of customers? Do you want to help ecommerce businesses grow by delivering high-quality technical support? Then this role might be for you!\nYou’ll be joining our international Support department, wh"
+    }
+   },
+   {
     "company": "Growy",
     "title": "People Operations Lead",
     "url": "https://growy.recruitee.com/o/people-operations-lead",
@@ -216,6 +296,46 @@
      "seniority": "lead",
      "page_says_filled": false,
      "text": "At Growy we are building the farms of the future. Indoors, vertically and pesticide-free. Our farm in Amsterdam is the first large-scale commercial vertical farm in the Netherlands. We grow salads, herbs and microgreens that we deliver to both supermarkets and restaurants across the Netherlands and "
+    }
+   },
+   {
+    "company": "Just Eat Takeaway",
+    "title": "Global CS Process & Policy Manager",
+    "url": "https://careers.justeattakeaway.com/global/en/job/R_054206/Global-CS-Process-Policy-Manager",
+    "details": {
+     "location": "Amsterdam, Netherlands",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Ready for a challenge? Then Just Eat Takeaway.com might be the place for you. We’re a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it’s a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of mi"
+    }
+   },
+   {
+    "company": "Lightspeed",
+    "title": "Staff Technical Program Manager, Agentic Engineering",
+    "url": "https://www.lightspeedhq.com/careers/job/staff-technical-program-manager-agentic-engineering/6c7cf579-0f21-4893-a6d0-aba68eee0f83",
+    "details": {
+     "location": "Product | Remote in Canada",
+     "abroad": true,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "tform delivery. What you need to bring: 8+ years of technical program management at the"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "staff",
+     "page_says_filled": false,
+     "text": "Business types\nProducts\nPartners\nLogin\nMore\n866-932-1801\nFree trial\nCareers\nCulture\nHow we hire\nOpenings\nStaff Technical Program Manager, Agentic Engineering\nApply\nHi there! Thanks for stopping by 👋\nWe're looking for a Staff Technical Program Manager to join our new Agentic Engineering team and own "
     }
    },
    {
