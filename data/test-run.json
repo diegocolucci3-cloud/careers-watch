@@ -1,6 +1,6 @@
 {
  "ticketing": {
-  "run_at": "2026-12-16T09:59:54+00:00",
+  "run_at": "2026-12-16T10:18:38+00:00",
   "sources": {
    "CM.com": 17,
    "Fever": 11,
@@ -26,7 +26,7 @@
   "sample": []
  },
  "tech": {
-  "run_at": "2026-12-16T10:10:37+00:00",
+  "run_at": "2026-12-16T10:29:22+00:00",
   "sources": {
    "Adyen": 27,
    "Bol": 5,
@@ -60,19 +60,17 @@
    "Klarna": 0,
    "Chainels": 2,
    "Polarsteps": 0,
-   "Holie's": 0,
+   "Holie's": 3,
    "ING": 6
   },
-  "errors": {
-   "JD.com / JD Logistics": "HTTPError: HTTP Error 404: Not Found"
-  },
+  "errors": {},
   "warnings": {},
   "details_coverage": {
-   "with_text": 13,
+   "with_text": 17,
    "without_text": 0
   },
-  "new": 8,
-  "closed": 3,
+  "new": 9,
+  "closed": 4,
   "baseline": [
    "ING"
   ],
@@ -94,6 +92,27 @@
      "api": false,
      "python": false,
      "seniority": "",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior Internal Communications Business Partner, Tech",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8305612",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "looking for Proven expertise: at least 10+ years of experience in internal communication"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
      "page_says_filled": false,
      "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
     }
