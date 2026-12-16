@@ -13,7 +13,7 @@ import hashlib
 import urllib.request
 import xml.etree.ElementTree as ET
 
-from watch import http_get, item, FeedItems, NL_CODE, recruitee_api, homerun_sitemap, page_text_hash, NL_PLACES, REMOTE_EU, UA, bad_title, slug_title
+from watch import http_get, item, FeedItems, NL_CODE, recruitee_api, homerun_sitemap, page_text_hash, NL_PLACES, REMOTE_EU, UA, bad_title, is_label, slug_title
 
 DEBUG = pathlib.Path(__file__).parent / "data" / "tech" / "debug"
 
@@ -195,9 +195,9 @@ def jobs_on_page(page, name, url, pattern=JOBLIKE, exclude=None, min_expected=1,
     out = {}
     for href, text in links:
         href = urljoin(url, href).split("#")[0].split("?")[0].rstrip("/")
-        if href == base or not pattern.search(href) or (exc and exc.search(href)):
+        if href == base or not pattern.search(href) or (exc and exc.search(href)) or href.endswith("/favorites"):
             continue
-        lines = [l.strip() for l in (text or "").splitlines() if l.strip()]
+        lines = [l.strip() for l in (text or "").splitlines() if l.strip() and not is_label(l)]
         title = lines[0] if lines and not bad_title(lines[0]) else slug_title(href)
         prev = out.get(href)
         if prev and len(prev["title"]) >= len(title):

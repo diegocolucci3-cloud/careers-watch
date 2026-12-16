@@ -24,6 +24,8 @@ from urllib.parse import urljoin, urlparse
 DATA = pathlib.Path(__file__).parent / "data"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
 
+PAGE_TEXT = 6000        # characters of page text kept for page-change sources
+
 NL_PLACES = [
     "netherlands", "nederland", "amsterdam", "rotterdam", "the hague", "den haag", "utrecht",
     "haarlem", "leiden", "delft", "almere", "amersfoort", "hilversum", "zoetermeer", "dordrecht",
@@ -66,6 +68,14 @@ def slug_title(href):
     slug = segs[-1] if segs else href.rsplit("/", 1)[-1]
     slug = re.sub(r"[-_]\d{4,}$", "", slug)
     return slug.replace("-", " ").replace("_", " ").strip().capitalize()
+
+
+# card labels and bare URL words that are not a job title (e.g. Catawiki "Spotlight", Holie's "Job")
+LABEL = re.compile(r"(?i)^(jobs?|vacanc(y|ies)|vacatures?|careers?|positions?|openings?|spotlight|featured|new|nieuw)$")
+
+
+def is_label(t):
+    return bool(LABEL.match((t or "").strip()))
 
 
 def bad_title(t):
@@ -146,9 +156,21 @@ def page_text_hash(page, url):
     except Exception:
         pass
     page.wait_for_timeout(2000)
-    text = " ".join(page.inner_text("body").split())
-    h = hashlib.sha256(text.encode()).hexdigest()[:12]
-    return {f"page-{h}": item(f"page-{h}", "Careers page content changed - check it", url)}
+    body = page.inner_text("body")
+    h = hashlib.sha256(" ".join(body.split()).encode()).hexdigest()[:12]
+    it = item(f"page-{h}", "Careers page content changed - check it", url)
+    # keep the page text, so the change can be judged without opening the page again
+    it["snippet"] = "\n".join(" ".join(l.split()) for l in body.splitlines() if l.strip())[:PAGE_TEXT]
+    return {it["id"]: it}
+
+
+def page_change(old, it):
+    """Lines added to / removed from a page-change source since the last run (needs a stored text)."""
+    before = next((v["snippet"] for v in old.values() if v.get("snippet")), None)
+    if before is None or not it.get("snippet"):
+        return {}
+    a, b = before.splitlines(), it["snippet"].splitlines()
+    return {"added": [l for l in b if l not in a], "removed": [l for l in a if l not in b]}
 
 
 # ---------- source list ----------
@@ -192,7 +214,8 @@ API_SOURCES = {
 KEEP = re.compile(r"operation|\bops\b|implementation|integration|onboarding|delivery|partner|"
                   r"product|technical account|\btam\b|solution|customer success|marketplace|"
                   r"trust|safety|excellence|analyst|enablement|program|project|journey", re.I)
-DROP = re.compile(r"engineer|developer|intern|stage\b|stagiair|werkstudent|working student|"
+# "intern" must be a whole word: as a fragment it also dropped "International ..." and "Internal ..." roles
+DROP = re.compile(r"engineer|developer|\bintern(s|ships?)?\b|stage\b|stagiair|werkstudent|working student|"
                   r"designer|scientist|recruit|counsel|legal|accountant|account executive", re.I)
 
 
@@ -200,7 +223,7 @@ ALWAYS = re.compile(r"(implementation|integration|solutions?|onboarding|partner)
 
 
 def keep_title(t):
-    if ALWAYS.search(t or ""):
+    if ALWAYS.search(t or "") or is_label(t):   # no real title found: keep it, details.py reads it from the page
         return True
     return bool(KEEP.search(t or "")) and not DROP.search(t or "")
 
@@ -288,7 +311,8 @@ def main(watch_set="ticketing"):
         if name not in prev or reader_changed:
             baseline.append(name)        # first read (or reader changed): record, don't flood "new"
             continue
-        new += [dict(v, company=name) for k, v in items.items() if k not in old]
+        new += [dict(v, company=name, **(page_change(old, v) if k.startswith("page-") else {}))
+                for k, v in items.items() if k not in old]
         closed += [dict({f: x for f, x in v.items() if f != "text"}, company=name) for k, v in old.items() if k not in items]
 
     baseline_items = [dict(v, company=name) for name in baseline for v in results[name].values()
@@ -301,6 +325,10 @@ def main(watch_set="ticketing"):
         errors["details"] = f"posting details not added: {type(e).__name__}: {e}"[:300]
         for it in new + baseline_items:
             it.pop("text", None)
+
+    if prefilter:      # titles read from the posting page have not been through the title filter yet
+        new = [it for it in new if it["id"].startswith(("page-", "list-")) or keep_title(it["title"])]
+        baseline_items = [it for it in baseline_items if it["id"].startswith(("page-", "list-")) or keep_title(it["title"])]
 
     cur_path.write_text(json.dumps(current, indent=1, ensure_ascii=False, sort_keys=True))
     (DATA / "new.json").write_text(json.dumps({

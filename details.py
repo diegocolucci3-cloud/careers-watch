@@ -12,7 +12,7 @@ import html
 import json
 import re
 
-from watch import NL_PLACES, REMOTE_EU
+from watch import NL_PLACES, REMOTE_EU, is_label
 
 MAX_PAGES = 30          # posting pages opened per run (feeds with text don't count)
 EXCERPT = 2500          # characters of text passed to the task per posting
@@ -176,7 +176,7 @@ def _ld_location(jp):
 
 
 def from_page(page, url):
-    """Return (text, location) from a posting page."""
+    """Return (text, location, title) from a posting page."""
     page.goto(url, wait_until="domcontentloaded", timeout=30000)
     try:
         page.wait_for_load_state("networkidle", timeout=10000)
@@ -185,9 +185,18 @@ def from_page(page, url):
     page.wait_for_timeout(1500)
     jp = _jobposting(page.evaluate(JSONLD_JS))
     if jp and jp.get("description"):
-        return clean(jp["description"]), _ld_location(jp)
+        return clean(jp["description"]), _ld_location(jp), jp.get("title") or _heading(page)
     body = page.inner_text("body")
-    return body, ""
+    return body, "", _heading(page)
+
+
+def _heading(page):
+    """Job title as shown on the posting page: first heading that isn't a label, else the tab title."""
+    for t in page.locator("h1, h2").all_inner_texts()[:5] + [page.title()]:
+        t = " ".join((t or "").split())
+        if t and not is_label(t):
+            return t[:150]
+    return ""
 
 
 def enrich(items, browser_ctx_factory):
@@ -203,8 +212,10 @@ def enrich(items, browser_ctx_factory):
                         break
                     page = ctx.new_page()
                     try:
-                        text, loc = from_page(page, it["url"])
+                        text, loc, title = from_page(page, it["url"])
                         it["text"] = text
+                        if title and is_label(it.get("title")):
+                            it["title"] = title      # the careers page gave only a label ("Job")
                         if loc:
                             it["page_location"] = loc
                     except Exception:
