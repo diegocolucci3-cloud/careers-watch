@@ -158,7 +158,7 @@ def page_text_hash(page, url):
     page.wait_for_timeout(2000)
     body = page.inner_text("body")
     h = hashlib.sha256(" ".join(body.split()).encode()).hexdigest()[:12]
-    it = item(f"page-{h}", "Careers page content changed - check it", url)
+    it = item(f"page-{h}", "Careers page changed - read snippet (added = new lines), no need to open the page", url)
     # keep the page text, so the change can be judged without opening the page again
     it["snippet"] = "\n".join(" ".join(l.split()) for l in body.splitlines() if l.strip())[:PAGE_TEXT]
     return {it["id"]: it}
