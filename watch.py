@@ -213,9 +213,12 @@ API_SOURCES = {
 # ---------- title pre-filter (tech set only: big employers post dozens of irrelevant roles) ----------
 KEEP = re.compile(r"operation|\bops\b|implementation|integration|onboarding|delivery|partner|"
                   r"product|technical account|\btam\b|solution|customer success|marketplace|"
-                  r"trust|safety|excellence|analyst|enablement|program|project|journey", re.I)
+                  r"trust|safety|excellence|analyst|enablement|program|project|journey|"
+                  r"\bprocess(es)?\b|\b(technical|tech|product|partner) (customer )?support", re.I)
+# "engineering" alone is often just the department (Program Manager, ... Engineering); manager/lead roles still go
+# "stage" is the Dutch word for internship, not early-stage / late-stage / backstage
 # "intern" must be a whole word: as a fragment it also dropped "International ..." and "Internal ..." roles
-DROP = re.compile(r"engineer|developer|\bintern(s|ships?)?\b|stage\b|stagiair|werkstudent|working student|"
+DROP = re.compile(r"engineer(?!ing)|engineering (manager|lead|director)|developer|\bintern(s|ships?)?\b|(?<!early[- ])(?<!late[- ])(?<!multi[- ])(?<!back)stage\b|stagiair|werkstudent|working student|"
                   r"designer|scientist|recruit|counsel|legal|accountant|account executive", re.I)
 
 
