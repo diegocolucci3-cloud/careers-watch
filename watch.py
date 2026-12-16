@@ -191,7 +191,7 @@ API_SOURCES = {
 # ---------- title pre-filter (tech set only: big employers post dozens of irrelevant roles) ----------
 KEEP = re.compile(r"operation|\bops\b|implementation|integration|onboarding|delivery|partner|"
                   r"product|technical account|\btam\b|solution|customer success|marketplace|"
-                  r"trust|safety|excellence|analyst|enablement|program|project", re.I)
+                  r"trust|safety|excellence|analyst|enablement|program|project|journey", re.I)
 DROP = re.compile(r"engineer|developer|intern|stage\b|stagiair|werkstudent|working student|"
                   r"designer|scientist|recruit|counsel|legal|accountant|account executive", re.I)
 
