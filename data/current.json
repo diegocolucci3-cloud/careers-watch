@@ -1,31 +1,26 @@
 {
  "Bleep": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "page-f7dba9f468c5": {
     "id": "page-f7dba9f468c5",
     "location": "",
-    "title": "Careers page content changed - check it",
+    "snippet": "Select “Accept all” to agree to our use of cookies and similar technologies to enhance your browsing experience, security, analytics and customization. Select ”Manage cookies” to make more choices or opt out.\nMANAGE COOKIES\nDECLINE ALL\nACCEPT ALL\nSKIP TO CONTENT\nHome\nAbout\nFAQ\nContact\nJobs\nCome work with us!\nThere are currently no open vacancies at Bleep. Feel free to contact us in case you’d like to know more about working at Bleep.\nAddress\nIsolatorweg 36\n1014 AS Amsterdam\nThe Netherlands\nContact\nEmail us\nAbout us\nJobs\nTerms and conditions\nPrivacy policy\nCookie policy",
+    "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
     "url": "https://www.justbleep.it/jobs"
    }
   },
   "raw_count": 1,
-  "zero_runs": 6
+  "zero_runs": 7
  },
  "CM.com": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "2697688": {
     "id": "2697688",
     "location": "Breda, Noord-Brabant, Netherlands",
     "title": "Technical Support Specialist - Payments",
     "url": "https://jobs.cm.com/o/technical-support-specialist-payments"
-   },
-   "2709959": {
-    "id": "2709959",
-    "location": "Remote job (remote possible)",
-    "title": "AI Sales Solutions Engineer | Eastern US",
-    "url": "https://jobs.cm.com/o/ai-sales-solutions-engineer-eastern-us"
    },
    "2765710": {
     "id": "2765710",
@@ -75,12 +70,6 @@
     "title": "Marketing Manager SA",
     "url": "https://jobs.cm.com/o/marketing-manager-sa"
    },
-   "2838342": {
-    "id": "2838342",
-    "location": "Breda, Noord-Brabant, Netherlands",
-    "title": "iOS Developer",
-    "url": "https://jobs.cm.com/o/ios-developer-3"
-   },
    "2838555": {
     "id": "2838555",
     "location": "Breda, Noord-Brabant, Netherlands",
@@ -118,30 +107,37 @@
     "url": "https://jobs.cm.com/o/the-cmcom-talent-pool"
    }
   },
-  "raw_count": 17,
+  "raw_count": 15,
   "zero_runs": 0
  },
  "Celebratix": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "page-38f9c1cb8948": {
     "id": "page-38f9c1cb8948",
     "location": "",
-    "title": "Careers page content changed - check it",
+    "snippet": "Features\nBusiness types\nCases\nYour tickets\nSupport\nLog in\nStart selling\nCareers at Celebratix\n“Creating culture is simple. Hire good people and make sure they don't become idiots.”\nJohan Cruyff, Amsterdam, 1987\nCelebratix Culture\n01\nWe exist because organizers take risks\nTheir money, their reputation, their time. All on the line for every event. We exist to power their vision. We never let their event fail because of us.\n02\nDirect is not rude. It's respect\nDutch culture taught us that honesty is a form of care. We tell the truth because we respect you enough not to waste your time with anything less.\n03\nCelebratix Championship Team\nWe are not a family. Companies that tell you otherwise aren't being straight with you. We are a championship team. Driven, focused, here to win. You can't help but do great work, and so does everyone around you.\n04\nWhen one of us wins, we all win\nThe credits for closing a deal, a product shipped or a problem solved belong to everyone who made it possible. Every person's breakthrough moves the whole team forward.\n05\nFailure is just success in progress\nMistakes are inevitable. Not learning from them is not. We move fast, we get things wrong, and we get better every time. The only unacceptable failure is the one you learn nothing from.\n06\nNo rules rules\nWe don't manage with rules because rules don't build great companies, great people do. We hire amazing people and trust them. You don't need permission to act, you don't need approval to solve a problem. Freedom is yours. So is accountability.\nDo you think you're a match with our culture?\nWe don't have any specific roles available at the moment, but if you feel like you're a strong fit, please reach out to our Founder & CEO Frank Roskam via the button below.\nApply now\nCelebratix brings your entire event operation together, so you can sell out smoothly and grow with confidence.\nPRODUCT\nTicket wallet\nTicket protection\nCOMPANY\nAbout\nSOON\nCases\nBlog\nCareers\nContact\nRESOURCES\nHelp desk\nYour tickets\nLog in\nPrivacy policy\nTerms of service\nCookie policy\nLanguage\nEnglish\nNederlands\nEnglish\nDeutsch\nDansk\nInstagram\nLinkedIn\nTikTok\n© 2026 Celebratix B.V. — Amsterdam.\nRegistered in the Netherlands.\nCookie settings\nWe gebruiken cookies om je ervaring te verbeteren en om te begrijpen hoe de site gebruikt wordt. Lees ons privacybeleid.\nAccept all\nSettings",
+    "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
     "url": "https://www.celebratix.io/en/careers"
    }
   },
   "raw_count": 1,
-  "zero_runs": 6
+  "zero_runs": 7
  },
  "Eventim": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "https://careers.eventim.nl/o/b2b-marketing-intern": {
     "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
     "location": "",
     "title": "B2B MARKETING INTERN",
     "url": "https://careers.eventim.nl/o/b2b-marketing-intern"
+   },
+   "https://careers.eventim.nl/o/coordinator-financiele-administratie": {
+    "id": "https://careers.eventim.nl/o/coordinator-financiele-administratie",
+    "location": "",
+    "title": "COÖRDINATOR FINANCIËLE ADMINISTRATIE",
+    "url": "https://careers.eventim.nl/o/coordinator-financiele-administratie"
    },
    "https://careers.eventim.nl/o/meewerkstage-human-resources-recruitment": {
     "id": "https://careers.eventim.nl/o/meewerkstage-human-resources-recruitment",
@@ -155,11 +151,11 @@
     "title": "OPEN APPLICATION FOR OUR TALENT POOL",
     "url": "https://careers.eventim.nl/o/open-application-for-our-talent-pool"
    },
-   "https://careers.eventim.nl/o/stage-accountmanagement-ticketing": {
-    "id": "https://careers.eventim.nl/o/stage-accountmanagement-ticketing",
+   "https://careers.eventim.nl/o/stage-client-success-management": {
+    "id": "https://careers.eventim.nl/o/stage-client-success-management",
     "location": "",
-    "title": "STAGE ACCOUNTMANAGEMENT & TICKETING",
-    "url": "https://careers.eventim.nl/o/stage-accountmanagement-ticketing"
+    "title": "STAGE CLIENT SUCCESS MANAGEMENT",
+    "url": "https://careers.eventim.nl/o/stage-client-success-management"
    },
    "https://careers.eventim.nl/o/stage-event-operations": {
     "id": "https://careers.eventim.nl/o/stage-event-operations",
@@ -167,18 +163,24 @@
     "title": "STAGE EVENT OPERATIONS",
     "url": "https://careers.eventim.nl/o/stage-event-operations"
    },
-   "https://careers.eventim.nl/o/team-lead-accounting": {
-    "id": "https://careers.eventim.nl/o/team-lead-accounting",
+   "https://careers.eventim.nl/o/stage-office-facility-management": {
+    "id": "https://careers.eventim.nl/o/stage-office-facility-management",
     "location": "",
-    "title": "TEAM LEAD ACCOUNTING",
-    "url": "https://careers.eventim.nl/o/team-lead-accounting"
+    "title": "STAGE OFFICE & FACILITY MANAGEMENT",
+    "url": "https://careers.eventim.nl/o/stage-office-facility-management"
+   },
+   "https://careers.eventim.nl/o/workplace-it-facilities-intern": {
+    "id": "https://careers.eventim.nl/o/workplace-it-facilities-intern",
+    "location": "",
+    "title": "WORKPLACE IT & FACILITIES INTERN",
+    "url": "https://careers.eventim.nl/o/workplace-it-facilities-intern"
    }
   },
-  "raw_count": 6,
+  "raw_count": 8,
   "zero_runs": 0
  },
  "Fastlane": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "https://www.fastlane.events/en/vacatures/freelance-on-site-site-manager": {
     "id": "https://www.fastlane.events/en/vacatures/freelance-on-site-site-manager",
@@ -191,7 +193,7 @@
   "zero_runs": 0
  },
  "Fever": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "4940985101": {
     "id": "4940985101",
@@ -264,25 +266,31 @@
   "zero_runs": 0
  },
  "Stage Entertainment": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
+   "https://www.stage-entertainment.nl/en/vacancy/medewerker-geluid/zendertechnicus": {
+    "id": "https://www.stage-entertainment.nl/en/vacancy/medewerker-geluid/zendertechnicus",
+    "location": "",
+    "title": "Zendertechnicus",
+    "url": "https://www.stage-entertainment.nl/en/vacancy/medewerker-geluid/zendertechnicus"
+   },
    "https://www.stage-entertainment.nl/en/vacancy/medewerker-licht/volgspotter-juliet": {
     "id": "https://www.stage-entertainment.nl/en/vacancy/medewerker-licht/volgspotter-juliet",
     "location": "",
-    "title": "Volgspotter juliet",
+    "title": "Medewerker Licht / Volgspotter &Juliet",
     "url": "https://www.stage-entertainment.nl/en/vacancy/medewerker-licht/volgspotter-juliet"
+   },
+   "https://www.stage-entertainment.nl/en/vacancy/oproepkracht-medewerker-geluid/zendertechnicus": {
+    "id": "https://www.stage-entertainment.nl/en/vacancy/oproepkracht-medewerker-geluid/zendertechnicus",
+    "location": "",
+    "title": "Zendertechnicus",
+    "url": "https://www.stage-entertainment.nl/en/vacancy/oproepkracht-medewerker-geluid/zendertechnicus"
    },
    "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring": {
     "id": "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring",
     "location": "",
     "title": "Accountmanager B2B (2 - 3 jaar werkervaring)",
     "url": "https://www.stage-entertainment.nl/vacancy/accountmanager-b2b-2-3-jaar-werkervaring"
-   },
-   "https://www.stage-entertainment.nl/vacancy/assistent-company-manager": {
-    "id": "https://www.stage-entertainment.nl/vacancy/assistent-company-manager",
-    "location": "",
-    "title": "Assistent Company Manager",
-    "url": "https://www.stage-entertainment.nl/vacancy/assistent-company-manager"
    },
    "https://www.stage-entertainment.nl/vacancy/company-manager-2": {
     "id": "https://www.stage-entertainment.nl/vacancy/company-manager-2",
@@ -295,6 +303,12 @@
     "location": "",
     "title": "Deputy Company Manager",
     "url": "https://www.stage-entertainment.nl/vacancy/deputy-company-manager-0"
+   },
+   "https://www.stage-entertainment.nl/vacancy/group-reward-job-architecture-expert": {
+    "id": "https://www.stage-entertainment.nl/vacancy/group-reward-job-architecture-expert",
+    "location": "",
+    "title": "Group reward job architecture expert",
+    "url": "https://www.stage-entertainment.nl/vacancy/group-reward-job-architecture-expert"
    },
    "https://www.stage-entertainment.nl/vacancy/hoofd-geluid-harry-potter-en-het-vervloekte-kind-afas-circustheater": {
     "id": "https://www.stage-entertainment.nl/vacancy/hoofd-geluid-harry-potter-en-het-vervloekte-kind-afas-circustheater",
@@ -333,11 +347,11 @@
     "url": "https://www.stage-entertainment.nl/vacancy/stagiaire-sales-events-b2b-5"
    }
   },
-  "raw_count": 11,
+  "raw_count": 13,
   "zero_runs": 0
  },
  "Stager": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "internship-business-development-marketing-3": {
     "id": "internship-business-development-marketing-3",
@@ -356,7 +370,7 @@
   "zero_runs": 0
  },
  "Tixly": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "list-d13bb18cf207": {
     "id": "list-d13bb18cf207",
@@ -367,23 +381,24 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 6
+  "zero_runs": 7
  },
  "WeTicket": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
-   "page-9ad05b428eb5": {
-    "id": "page-9ad05b428eb5",
+   "page-4a9947fe6c3a": {
+    "id": "page-4a9947fe6c3a",
     "location": "",
-    "title": "Careers page content changed - check it",
+    "snippet": "We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy. You can change your cookie settings at any time by clicking “Preferences.”\nPreferences\nDecline\nAccept\nFeatures\nResources\nPricing\nSupport\nLogin\nTry for free\nJoin our team\nWeTicket consists of a team of programmers, organisers, designers, data engineers and creatives. Together, we ensure that organisers grow and that special experiences become possible for visitors. More and more organisations are joining WeTicket, which is why we are expanding our team.\nOpen roles\nCreator (internship Feb–Jul 2027)\nAmsterdam-Noord\nInternship, 32 hours a week\nSign up for our newsletter\nUse cases\nEvents\nClubs and nightlife\nFestivals\nMusic venues\nConferences\nAssociations\nFeatures\nTicketshop\nMarketing\nDoor management\nFinance\nPoint of Sale\nGuestlist\nResale\nPlanning\nBadge Printing\nCompany\nMission\nPricing\nCustomer stories\nBlog\nJobs\nReferral program\nContact\nResources\nHelp center\nAPI docs\nTicket support\nFind my ticket\nFeature releases\nNewsletter archive\nIntegrations\nCompare ticketing systems\nCompare costs\nCompare event suppliers\nUTM link builder\n© 2026 WeTicketTerms and conditionsPrivacy policyCookies\nEnglish",
+    "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
     "url": "https://www.weticket.com/jobs"
    }
   },
   "raw_count": 1,
-  "zero_runs": 6
+  "zero_runs": 7
  },
  "Weeztix": {
-  "checked_at": "2026-12-16T06:06:09+00:00",
+  "checked_at": "2026-12-18T11:32:37+00:00",
   "items": {
    "2220560": {
     "id": "2220560",
