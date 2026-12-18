@@ -1,19 +1,13 @@
 {
  "Adyen": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "feed_total": 230,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "feed_total": 217,
   "items": {
    "7862254": {
     "id": "7862254",
     "location": "Amsterdam",
     "title": "Group Product Manager – Fraud Intelligence",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/7862254"
-   },
-   "8045868": {
-    "id": "8045868",
-    "location": "Amsterdam",
-    "title": "Senior Product Manager - Split Payments",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8045868"
    },
    "8098423": {
     "id": "8098423",
@@ -39,17 +33,17 @@
     "title": "Senior Strategy & Operations Manager - Revenue Optimization",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8113927"
    },
+   "8138721": {
+    "id": "8138721",
+    "location": "Amsterdam",
+    "title": "Head of Tech Support EMEA",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8138721"
+   },
    "8207624": {
     "id": "8207624",
     "location": "Amsterdam",
     "title": "Senior Partner Solutions Engineer - Cellular Connectivity",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8207624"
-   },
-   "8227082": {
-    "id": "8227082",
-    "location": "Amsterdam",
-    "title": "Product Design Manager, Unified Platform",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8227082"
    },
    "8242494": {
     "id": "8242494",
@@ -87,6 +81,18 @@
     "title": "Senior CDD Risk Analyst, Direct Customer Onboarding",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8285367"
    },
+   "8302785": {
+    "id": "8302785",
+    "location": "Amsterdam",
+    "title": "Senior Product Manager - Domestic Card Schemes",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8302785"
+   },
+   "8305612": {
+    "id": "8305612",
+    "location": "Amsterdam",
+    "title": "Senior Internal Communications Business Partner, Tech",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8305612"
+   },
    "8345927": {
     "id": "8345927",
     "location": "Amsterdam",
@@ -111,6 +117,12 @@
     "title": "Strategy and Program Manager, Global Operations",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8360175"
    },
+   "8385339": {
+    "id": "8385339",
+    "location": "Amsterdam",
+    "title": "Team Lead - Technical Support",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8385339"
+   },
    "8396282": {
     "id": "8396282",
     "location": "Amsterdam",
@@ -123,23 +135,29 @@
     "title": "Product Manager - Business Intelligence and Data DevEx",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8411308"
    },
-   "8416465": {
-    "id": "8416465",
-    "location": "Amsterdam",
-    "title": "Team Lead - Product Finance",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8416465"
-   },
    "8447135": {
     "id": "8447135",
     "location": "Amsterdam; London",
     "title": "Senior Payments Partnerships Manager - Mastercard",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8447135"
    },
+   "8456320": {
+    "id": "8456320",
+    "location": "Amsterdam",
+    "title": "HR Business Partner - Operations",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8456320"
+   },
    "8456946": {
     "id": "8456946",
     "location": "Amsterdam",
     "title": "Senior HR Business Partner - Technology",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8456946"
+   },
+   "8471167": {
+    "id": "8471167",
+    "location": "Amsterdam",
+    "title": "Senior Product Manager - Local Payment Methods EMEA",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8471167"
    },
    "8476636": {
     "id": "8476636",
@@ -148,11 +166,11 @@
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8476636"
    }
   },
-  "raw_count": 68,
+  "raw_count": 63,
   "zero_runs": 0
  },
  "Backbase": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://www.backbase.com/careers/jobs/8305324-project-manager": {
     "id": "https://www.backbase.com/careers/jobs/8305324-project-manager",
@@ -189,14 +207,14 @@
   "zero_runs": 0
  },
  "Bird": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {},
   "raw_count": 4,
   "zero_runs": 0
  },
  "Bol": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "feed_total": 39,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "feed_total": 38,
   "items": {
    "8230359002": {
     "id": "8230359002",
@@ -227,13 +245,19 @@
     "location": "Utrecht",
     "title": "Marketing Intelligence Analyst",
     "url": "https://banen.bol.com/vacature/8966764002/?gh_jid=8966764002"
+   },
+   "8990365002": {
+    "id": "8990365002",
+    "location": "Utrecht",
+    "title": "Product Manager - Purchase Execution",
+    "url": "https://banen.bol.com/vacature/8990365002/?gh_jid=8990365002"
    }
   },
-  "raw_count": 39,
+  "raw_count": 38,
   "zero_runs": 0
  },
  "Bolt": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://bolt.eu/en/careers/positions/0a36e5f1-1474-4d51-bddf-575f2d0f69f8": {
     "id": "https://bolt.eu/en/careers/positions/0a36e5f1-1474-4d51-bddf-575f2d0f69f8",
@@ -379,7 +403,7 @@
   "zero_runs": 0
  },
  "Capisoft": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://capisoft.nl/careers/projectmanager-marketing": {
     "id": "https://capisoft.nl/careers/projectmanager-marketing",
@@ -392,7 +416,7 @@
   "zero_runs": 0
  },
  "Catawiki": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://catawiki.careers/vacancies/senior-director-people-operations-and-facilities-netherlands-3533168-8164032": {
     "id": "https://catawiki.careers/vacancies/senior-director-people-operations-and-facilities-netherlands-3533168-8164032",
@@ -407,11 +431,11 @@
     "url": "https://catawiki.careers/vacancies/tax-analyst-netherlands-3581812-8280727"
    }
   },
-  "raw_count": 12,
+  "raw_count": 10,
   "zero_runs": 0
  },
  "Chainels": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://chainels.factorial.com/job_posting/product-owner-integrations-marketplace-327319": {
     "id": "https://chainels.factorial.com/job_posting/product-owner-integrations-marketplace-327319",
@@ -430,8 +454,14 @@
   "zero_runs": 0
  },
  "Channable": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
+   "2770498": {
+    "id": "2770498",
+    "location": "Utrecht, Utrecht, Netherlands",
+    "title": "Technical Customer Support - French Speaking",
+    "url": "https://jobs.channable.com/o/technical-customer-support-french-speaking-1"
+   },
    "2786321": {
     "id": "2786321",
     "location": "Utrecht, Utrecht, Netherlands",
@@ -445,11 +475,11 @@
     "url": "https://jobs.channable.com/o/customer-success-manager-france-5"
    }
   },
-  "raw_count": 9,
+  "raw_count": 8,
   "zero_runs": 0
  },
  "EPI Company": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://careers.epicompany.eu/jobs/8151895-b2b-partner-operations-specialist-fintech-payments-remote-first": {
     "id": "https://careers.epicompany.eu/jobs/8151895-b2b-partner-operations-specialist-fintech-payments-remote-first",
@@ -464,23 +494,86 @@
     "url": "https://careers.epicompany.eu/jobs/8791165-test-project-manager-in-person-payement-remote-first"
    }
   },
-  "raw_count": 9,
+  "raw_count": 7,
   "zero_runs": 0
  },
  "Growy": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "items": {},
-  "raw_count": 3,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "items": {
+   "2840599": {
+    "id": "2840599",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "title": "People Operations Lead",
+    "url": "https://growy.recruitee.com/o/people-operations-lead"
+   }
+  },
+  "raw_count": 5,
   "zero_runs": 0
  },
  "Holie's": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "items": {},
-  "raw_count": 3,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "items": {
+   "https://holies.jobs.personio.com/job/2279616": {
+    "id": "https://holies.jobs.personio.com/job/2279616",
+    "location": "",
+    "title": "Job",
+    "url": "https://holies.jobs.personio.com/job/2279616"
+   },
+   "https://holies.jobs.personio.com/job/2921790": {
+    "id": "https://holies.jobs.personio.com/job/2921790",
+    "location": "",
+    "title": "Job",
+    "url": "https://holies.jobs.personio.com/job/2921790"
+   }
+  },
+  "raw_count": 2,
+  "zero_runs": 0
+ },
+ "ING": {
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "items": {
+   "https://careers.ing.com/en/job/amsterdam/lead-new-products-mga/3121/46990069888": {
+    "id": "https://careers.ing.com/en/job/amsterdam/lead-new-products-mga/3121/46990069888",
+    "location": "",
+    "title": "Lead New Products MGA",
+    "url": "https://careers.ing.com/en/job/amsterdam/lead-new-products-mga/3121/46990069888"
+   },
+   "https://careers.ing.com/en/job/amsterdam/product-domain-lead-payments/3121/47202475584": {
+    "id": "https://careers.ing.com/en/job/amsterdam/product-domain-lead-payments/3121/47202475584",
+    "location": "",
+    "title": "Product Domain Lead Payments",
+    "url": "https://careers.ing.com/en/job/amsterdam/product-domain-lead-payments/3121/47202475584"
+   },
+   "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864": {
+    "id": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864",
+    "location": "",
+    "title": "Product Owner for Savings",
+    "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864"
+   },
+   "https://careers.ing.com/en/job/amsterdam/product-owner-operational-excellence-collections/3121/47852039616": {
+    "id": "https://careers.ing.com/en/job/amsterdam/product-owner-operational-excellence-collections/3121/47852039616",
+    "location": "",
+    "title": "Product Owner – Operational Excellence | Collections",
+    "url": "https://careers.ing.com/en/job/amsterdam/product-owner-operational-excellence-collections/3121/47852039616"
+   },
+   "https://careers.ing.com/en/job/amsterdam/senior-product-manager-ing-wonen/3121/47196459200": {
+    "id": "https://careers.ing.com/en/job/amsterdam/senior-product-manager-ing-wonen/3121/47196459200",
+    "location": "",
+    "title": "Senior Product Manager ING Wonen",
+    "url": "https://careers.ing.com/en/job/amsterdam/senior-product-manager-ing-wonen/3121/47196459200"
+   },
+   "https://careers.ing.com/en/job/amsterdam/tribe-lead-product-and-experience/3121/47055130112": {
+    "id": "https://careers.ing.com/en/job/amsterdam/tribe-lead-product-and-experience/3121/47055130112",
+    "location": "",
+    "title": "Tribe Lead Product & Experience",
+    "url": "https://careers.ing.com/en/job/amsterdam/tribe-lead-product-and-experience/3121/47055130112"
+   }
+  },
+  "raw_count": 7,
   "zero_runs": 0
  },
  "Just Eat Takeaway": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://careers.justeattakeaway.com/global/en/job/R_051567/Operations-Manager-BeLux": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_051567/Operations-Manager-BeLux",
@@ -494,12 +587,6 @@
     "title": "Project Manager (m/k/os)",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_052259/Project-Manager-m-k-os"
    },
-   "https://careers.justeattakeaway.com/global/en/job/R_052986/Senior-Product-Manager-Partner-Algorithms": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_052986/Senior-Product-Manager-Partner-Algorithms",
-    "location": "",
-    "title": "Senior Product Manager - Partner Algorithms",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_052986/Senior-Product-Manager-Partner-Algorithms"
-   },
    "https://careers.justeattakeaway.com/global/en/job/R_053024/Lead-Vendor-Operations": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_053024/Lead-Vendor-Operations",
     "location": "",
@@ -512,12 +599,6 @@
     "title": "Senior Data Analyst - Fraud Analytics",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_053104/Senior-Data-Analyst-Fraud-Analytics"
    },
-   "https://careers.justeattakeaway.com/global/en/job/R_053384/Lead-Product-Manager": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_053384/Lead-Product-Manager",
-    "location": "",
-    "title": "Lead Product Manager",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_053384/Lead-Product-Manager"
-   },
    "https://careers.justeattakeaway.com/global/en/job/R_053390/Senior-Product-Manager": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_053390/Senior-Product-Manager",
     "location": "",
@@ -529,12 +610,6 @@
     "location": "",
     "title": "Director of Digital Expansion (Partner Growth)",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_053690/Director-of-Digital-Expansion-Partner-Growth"
-   },
-   "https://careers.justeattakeaway.com/global/en/job/R_053692/Country-Human-Resources-Business-Partner-1-Year-Contract": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_053692/Country-Human-Resources-Business-Partner-1-Year-Contract",
-    "location": "",
-    "title": "Country Human Resources Business Partner (1 Year Contract)",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_053692/Country-Human-Resources-Business-Partner-1-Year-Contract"
    },
    "https://careers.justeattakeaway.com/global/en/job/R_053752/Marketing-Communications-Partnerships-Manager": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_053752/Marketing-Communications-Partnerships-Manager",
@@ -554,18 +629,6 @@
     "title": "Senior Product Manager - Design System",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_053812/Senior-Product-Manager-Design-System"
    },
-   "https://careers.justeattakeaway.com/global/en/job/R_053814/Product-Manager": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_053814/Product-Manager",
-    "location": "",
-    "title": "Product Manager",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_053814/Product-Manager"
-   },
-   "https://careers.justeattakeaway.com/global/en/job/R_053826/Head-of-Product-Management": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_053826/Head-of-Product-Management",
-    "location": "",
-    "title": "Head of Product Management",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_053826/Head-of-Product-Management"
-   },
    "https://careers.justeattakeaway.com/global/en/job/R_053828/Junior-Product-Analyst": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_053828/Junior-Product-Analyst",
     "location": "",
@@ -578,29 +641,11 @@
     "title": "Product Analyst",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_053829/Product-Analyst"
    },
-   "https://careers.justeattakeaway.com/global/en/job/R_053851/Technical-Programme-Manager": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_053851/Technical-Programme-Manager",
-    "location": "",
-    "title": "Technical Programme Manager",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_053851/Technical-Programme-Manager"
-   },
    "https://careers.justeattakeaway.com/global/en/job/R_053880/People-Insights-Analyst": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_053880/People-Insights-Analyst",
     "location": "",
     "title": "People Insights Analyst",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_053880/People-Insights-Analyst"
-   },
-   "https://careers.justeattakeaway.com/global/en/job/R_053938/Reward-Strategy-Partner": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_053938/Reward-Strategy-Partner",
-    "location": "",
-    "title": "Reward Strategy Partner",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_053938/Reward-Strategy-Partner"
-   },
-   "https://careers.justeattakeaway.com/global/en/job/R_054009/Strategy-Planning-Analyst-Retail-Media-1-year-contract": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_054009/Strategy-Planning-Analyst-Retail-Media-1-year-contract",
-    "location": "",
-    "title": "Strategy & Planning Analyst Retail Media - 1 year contract",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_054009/Strategy-Planning-Analyst-Retail-Media-1-year-contract"
    },
    "https://careers.justeattakeaway.com/global/en/job/R_054025/Customer-Operations-Backoffice-Specialist-Enschede-32-uur-per-week": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_054025/Customer-Operations-Backoffice-Specialist-Enschede-32-uur-per-week",
@@ -608,29 +653,29 @@
     "title": "Customer Operations & Backoffice Specialist – Enschede(32 uur per week)",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_054025/Customer-Operations-Backoffice-Specialist-Enschede-32-uur-per-week"
    },
+   "https://careers.justeattakeaway.com/global/en/job/R_054048/Sales-Operations-Analyst": {
+    "id": "https://careers.justeattakeaway.com/global/en/job/R_054048/Sales-Operations-Analyst",
+    "location": "",
+    "title": "Sales Operations Analyst",
+    "url": "https://careers.justeattakeaway.com/global/en/job/R_054048/Sales-Operations-Analyst"
+   },
    "https://careers.justeattakeaway.com/global/en/job/R_054065/Delivery-Operations-Manager": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_054065/Delivery-Operations-Manager",
     "location": "",
     "title": "Delivery Operations Manager",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_054065/Delivery-Operations-Manager"
    },
-   "https://careers.justeattakeaway.com/global/en/job/R_054128/EIT-Operations-Support-technician": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_054128/EIT-Operations-Support-technician",
+   "https://careers.justeattakeaway.com/global/en/job/R_054206/Global-CS-Process-Policy-Manager": {
+    "id": "https://careers.justeattakeaway.com/global/en/job/R_054206/Global-CS-Process-Policy-Manager",
     "location": "",
-    "title": "EIT Operations - Support technician",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_054128/EIT-Operations-Support-technician"
+    "title": "Global CS Process & Policy Manager",
+    "url": "https://careers.justeattakeaway.com/global/en/job/R_054206/Global-CS-Process-Policy-Manager"
    },
    "https://careers.justeattakeaway.com/global/en/job/R_054217/Senior-Delivery-Lead-Commerce-Tech-Growth": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_054217/Senior-Delivery-Lead-Commerce-Tech-Growth",
     "location": "",
     "title": "Senior Delivery Lead- Commerce Tech Growth",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_054217/Senior-Delivery-Lead-Commerce-Tech-Growth"
-   },
-   "https://careers.justeattakeaway.com/global/en/job/R_054241/Senior-Marketing-Analyst": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_054241/Senior-Marketing-Analyst",
-    "location": "",
-    "title": "Senior Marketing Analyst",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_054241/Senior-Marketing-Analyst"
    },
    "https://careers.justeattakeaway.com/global/en/job/R_054308/Technical-Operations-Specialist": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_054308/Technical-Operations-Specialist",
@@ -662,50 +707,69 @@
     "title": "Partner Growth Lead — Germany",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_054402/Partner-Growth-Lead-%E2%80%94-Germany"
    },
-   "https://careers.justeattakeaway.com/global/en/job/R_054490/Data-Analyst": {
-    "id": "https://careers.justeattakeaway.com/global/en/job/R_054490/Data-Analyst",
+   "https://careers.justeattakeaway.com/global/en/job/R_054406/Partner-Growth-Lead-%E2%80%94-International-Markets": {
+    "id": "https://careers.justeattakeaway.com/global/en/job/R_054406/Partner-Growth-Lead-%E2%80%94-International-Markets",
     "location": "",
-    "title": "Data Analyst",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_054490/Data-Analyst"
+    "title": "Partner Growth Lead — International Markets",
+    "url": "https://careers.justeattakeaway.com/global/en/job/R_054406/Partner-Growth-Lead-%E2%80%94-International-Markets"
    },
    "https://careers.justeattakeaway.com/global/en/job/R_054531/Principal-Digital-Growth-Partner-Growth": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_054531/Principal-Digital-Growth-Partner-Growth",
     "location": "",
     "title": "Principal Digital Growth - Partner Growth",
     "url": "https://careers.justeattakeaway.com/global/en/job/R_054531/Principal-Digital-Growth-Partner-Growth"
+   },
+   "https://careers.justeattakeaway.com/global/en/job/R_054656/Event-Operations-Coordinator": {
+    "id": "https://careers.justeattakeaway.com/global/en/job/R_054656/Event-Operations-Coordinator",
+    "location": "",
+    "title": "Event Operations Coordinator",
+    "url": "https://careers.justeattakeaway.com/global/en/job/R_054656/Event-Operations-Coordinator"
    }
   },
-  "raw_count": 146,
+  "raw_count": 127,
   "zero_runs": 0
  },
  "Klarna": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {},
   "raw_count": 2,
   "zero_runs": 0
  },
  "Lightspeed": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "items": {},
-  "raw_count": 18,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "items": {
+   "https://www.lightspeedhq.com/careers/job/senior-partner-development-manager-hospitality-partnerships/5b6a8237-9f59-4046-a726-9f2363059e9b": {
+    "id": "https://www.lightspeedhq.com/careers/job/senior-partner-development-manager-hospitality-partnerships/5b6a8237-9f59-4046-a726-9f2363059e9b",
+    "location": "Sales | Madrid, Remote Spain",
+    "title": "Senior Partner Development Manager - Hospitality Partnerships",
+    "url": "https://www.lightspeedhq.com/careers/job/senior-partner-development-manager-hospitality-partnerships/5b6a8237-9f59-4046-a726-9f2363059e9b"
+   },
+   "https://www.lightspeedhq.com/careers/job/staff-technical-program-manager-agentic-engineering/6c7cf579-0f21-4893-a6d0-aba68eee0f83": {
+    "id": "https://www.lightspeedhq.com/careers/job/staff-technical-program-manager-agentic-engineering/6c7cf579-0f21-4893-a6d0-aba68eee0f83",
+    "location": "Product | Remote in Canada",
+    "title": "Staff Technical Program Manager, Agentic Engineering",
+    "url": "https://www.lightspeedhq.com/careers/job/staff-technical-program-manager-agentic-engineering/6c7cf579-0f21-4893-a6d0-aba68eee0f83"
+   }
+  },
+  "raw_count": 21,
   "zero_runs": 0
  },
  "Miro": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "feed_total": 11,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "feed_total": 10,
   "items": {},
   "raw_count": 0,
   "zero_runs": 0
  },
  "Mollie": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "feed_total": 44,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "feed_total": 40,
   "items": {
-   "15979103-234f-4017-874e-a4b5c141f063": {
-    "id": "15979103-234f-4017-874e-a4b5c141f063",
-    "location": "Amsterdam / Maastricht (remote)",
-    "title": "Merchant Risk Analyst",
-    "url": "https://jobs.ashbyhq.com/mollie/15979103-234f-4017-874e-a4b5c141f063"
+   "2370d8bb-396a-428b-b4c7-b43296f1870b": {
+    "id": "2370d8bb-396a-428b-b4c7-b43296f1870b",
+    "location": "Amsterdam",
+    "title": "Platform Partner Manager",
+    "url": "https://jobs.ashbyhq.com/mollie/2370d8bb-396a-428b-b4c7-b43296f1870b"
    },
    "42a2e220-2f7d-48d9-ac38-31ab269d63c9": {
     "id": "42a2e220-2f7d-48d9-ac38-31ab269d63c9",
@@ -719,12 +783,6 @@
     "title": "Solution Engineer I",
     "url": "https://jobs.ashbyhq.com/mollie/65ce6d8d-1ea4-47b7-a148-ae8b0812ee72"
    },
-   "9f9528c2-9708-4e53-ae9c-43edeb0007e9": {
-    "id": "9f9528c2-9708-4e53-ae9c-43edeb0007e9",
-    "location": "Amsterdam",
-    "title": "Partnerships Acquisition Manager SaaS - Benelux",
-    "url": "https://jobs.ashbyhq.com/mollie/9f9528c2-9708-4e53-ae9c-43edeb0007e9"
-   },
    "a58c1ae6-c9b5-4365-8039-751d5cb206c8": {
     "id": "a58c1ae6-c9b5-4365-8039-751d5cb206c8",
     "location": "Maastricht",
@@ -732,38 +790,38 @@
     "url": "https://jobs.ashbyhq.com/mollie/a58c1ae6-c9b5-4365-8039-751d5cb206c8"
    }
   },
-  "raw_count": 22,
+  "raw_count": 19,
   "zero_runs": 0
  },
  "Netflix": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {},
   "raw_count": 6,
   "zero_runs": 0
  },
  "Notion": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "feed_total": 169,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "feed_total": 172,
   "items": {},
   "raw_count": 0,
   "zero_runs": 0
  },
  "Otrium": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
-   "list-21e0002a952b": {
-    "id": "list-21e0002a952b",
+   "list-cd089d9bc57c": {
+    "id": "list-cd089d9bc57c",
     "location": "",
-    "snippet": "Total: 7 Sort by CX Intern Hybrid · Netherlands Posted on Oct 28, 2026 Engineering Working Student Hybrid · Netherlands Posted on Nov 6, 2026 Team Lead - Enterprise South Remote · EOR - all Posted on Nov 6, 2026 Merchandising Intern Hybrid · Netherlands Posted on Nov 10, 2026 People & Culture Intern Hybrid · Netherlands Posted on Oct 30, 2026 International CRM & Retention lead Hybrid · Netherlands Posted on Nov 17, 2026 Paid Digital Marketing Intern Hybrid · Netherlands Posted on Oct 28, 2026 CX Intern Hybrid · Netherlands Share job Apply Department CX Employment type Temporary contract Job description Our purpose Every year, billions of clothing items are produced but never sold. Much of this unworn fashion ends up in landfills – a massive waste of creativity, craftsmanship, resources, and investment. We're here to change that. As a purpose-led company, we use technology to help fashion brands give every item a chance to be worn. And we’re proud to be a certified B Corp – recognised for meeting high standards of social and environmental impact, transparency, and accountability. How we work We’re a purpose-driven scale-up, based in Amsterdam and active across Europe, with a diverse and international team. Our mission is simple: sell unsold inventory. Otrium values a healthy work-life balance. We have adopted a flexible hybrid way of working, encouraging our team members to come to our open, spacious, plant-filled Amsterdam HQ at the waterside of Houthavens at least twice a we",
-    "title": "Job list changed (Total: 7 openings) - read snippet",
+    "snippet": "Total: 8 Sort by CX Intern Hybrid · Netherlands Posted on Oct 28, 2026 Engineering Working Student Hybrid · Netherlands Posted on Nov 6, 2026 Head of Accounting & Tax Hybrid · Netherlands Posted on Dec 16, 2026 Merchandiser Hybrid · Netherlands Posted on May 19, 2026 Team Lead - Enterprise South Remote · EOR - all Posted on Nov 6, 2026 Merchandising Intern Hybrid · Netherlands Posted on Nov 10, 2026 People & Culture Intern Hybrid · Netherlands Posted on Oct 30, 2026 CX Intern Hybrid · Netherlands Share job Apply Department CX Employment type Temporary contract Job description Our purpose Every year, billions of clothing items are produced but never sold. Much of this unworn fashion ends up in landfills – a massive waste of creativity, craftsmanship, resources, and investment. We're here to change that. As a purpose-led company, we use technology to help fashion brands give every item a chance to be worn. And we’re proud to be a certified B Corp – recognised for meeting high standards of social and environmental impact, transparency, and accountability. How we work We’re a purpose-driven scale-up, based in Amsterdam and active across Europe, with a diverse and international team. Our mission is simple: sell unsold inventory. Otrium values a healthy work-life balance. We have adopted a flexible hybrid way of working, encouraging our team members to come to our open, spacious, plant-filled Amsterdam HQ at the waterside of Houthavens at least twice a week. Full-time office presen",
+    "title": "Job list changed (Total: 8 openings) - read snippet",
     "url": "https://otrium.careers.hibob.com/jobs"
    }
   },
   "raw_count": 1,
-  "zero_runs": 7
+  "zero_runs": 8
  },
  "Picnic": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands": {
     "id": "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands",
@@ -776,14 +834,20 @@
   "zero_runs": 0
  },
  "Polarsteps": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {},
   "raw_count": 7,
   "zero_runs": 0
  },
  "Rituals": {
-  "checked_at": "2026-12-14T07:54:06+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
+   "https://careers.rituals.com/en-NL/jobs/business-improvement-project-manager-sourcing-quality-and-regulatory/R31605": {
+    "id": "https://careers.rituals.com/en-NL/jobs/business-improvement-project-manager-sourcing-quality-and-regulatory/R31605",
+    "location": "",
+    "title": "Business improvement project manager sourcing quality and regulatory",
+    "url": "https://careers.rituals.com/en-NL/jobs/business-improvement-project-manager-sourcing-quality-and-regulatory/R31605"
+   },
    "https://careers.rituals.com/en-NL/jobs/director-digital-product/R25585": {
     "id": "https://careers.rituals.com/en-NL/jobs/director-digital-product/R25585",
     "location": "",
@@ -802,11 +866,11 @@
     "title": "Platform operations specialist commerce platform",
     "url": "https://careers.rituals.com/en-NL/jobs/platform-operations-specialist-commerce-platform/R31159"
    },
-   "https://careers.rituals.com/en-NL/jobs/product-analyst-learning/R30867": {
-    "id": "https://careers.rituals.com/en-NL/jobs/product-analyst-learning/R30867",
+   "https://careers.rituals.com/en-NL/jobs/product-analyst-workday/R31633": {
+    "id": "https://careers.rituals.com/en-NL/jobs/product-analyst-workday/R31633",
     "location": "",
-    "title": "Product analyst learning",
-    "url": "https://careers.rituals.com/en-NL/jobs/product-analyst-learning/R30867"
+    "title": "Product analyst workday",
+    "url": "https://careers.rituals.com/en-NL/jobs/product-analyst-workday/R31633"
    },
    "https://careers.rituals.com/en-NL/jobs/product-lead-finance-and-sustainability/R31126": {
     "id": "https://careers.rituals.com/en-NL/jobs/product-lead-finance-and-sustainability/R31126",
@@ -821,11 +885,11 @@
     "url": "https://careers.rituals.com/en-NL/jobs/sr-talent-acquisition-tech-partner/R31057"
    }
   },
-  "raw_count": 24,
+  "raw_count": 27,
   "zero_runs": 0
  },
  "Sendcloud": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://jobs.sendcloud.com/jobs/8872972-growth-customer-success-manager-belgium-be-hybrid": {
     "id": "https://jobs.sendcloud.com/jobs/8872972-growth-customer-success-manager-belgium-be-hybrid",
@@ -844,13 +908,19 @@
     "location": "Product · Eindhoven HQ · Hybrid",
     "title": "Jr. Product Manager (Carrier Management)",
     "url": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management"
+   },
+   "https://jobs.sendcloud.com/jobs/8897931-customer-success-manager-france": {
+    "id": "https://jobs.sendcloud.com/jobs/8897931-customer-success-manager-france",
+    "location": "Customer Success · Eindhoven HQ · Hybrid",
+    "title": "Customer Success Manager - France",
+    "url": "https://jobs.sendcloud.com/jobs/8897931-customer-success-manager-france"
    }
   },
   "raw_count": 9,
   "zero_runs": 0
  },
  "Silverflow": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "feed_total": 3,
   "items": {
    "2504366": {
@@ -864,7 +934,7 @@
   "zero_runs": 0
  },
  "Swapfiets": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://jobs.swapfiets.com/jobs/35442641488235": {
     "id": "https://jobs.swapfiets.com/jobs/35442641488235",
@@ -877,8 +947,8 @@
   "zero_runs": 0
  },
  "Tebi": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
-  "feed_total": 30,
+  "checked_at": "2026-12-18T11:52:27+00:00",
+  "feed_total": 28,
   "items": {
    "5ced1bab-fcbb-4506-afd8-d6b4ef46d5d5": {
     "id": "5ced1bab-fcbb-4506-afd8-d6b4ef46d5d5",
@@ -899,12 +969,18 @@
     "url": "https://jobs.ashbyhq.com/tebi/ced63465-9342-406f-9c07-dede985b3f9e"
    }
   },
-  "raw_count": 13,
+  "raw_count": 11,
   "zero_runs": 0
  },
  "Tiqets": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
+   "financial-strategy-analyst-3": {
+    "id": "financial-strategy-analyst-3",
+    "location": "",
+    "title": "Financial Strategy Analyst 3",
+    "url": "https://tiqets.homerun.co/financial-strategy-analyst-3"
+   },
    "product-marketing-tech-performance": {
     "id": "product-marketing-tech-performance",
     "location": "",
@@ -918,11 +994,11 @@
     "url": "https://tiqets.homerun.co/senior-product-manager-b2c"
    }
   },
-  "raw_count": 5,
+  "raw_count": 6,
   "zero_runs": 0
  },
  "Vinted": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://careers.vinted.com/jobs/j/5027453101": {
     "id": "https://careers.vinted.com/jobs/j/5027453101",
@@ -937,11 +1013,11 @@
     "url": "https://careers.vinted.com/jobs/j/5079680101"
    }
   },
-  "raw_count": 15,
+  "raw_count": 18,
   "zero_runs": 0
  },
  "Woolsocks": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "junior-operations-specialist": {
     "id": "junior-operations-specialist",
@@ -960,35 +1036,30 @@
   "zero_runs": 0
  },
  "Zenchef": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "page-5ce6300482dd": {
     "id": "page-5ce6300482dd",
     "location": "",
-    "title": "Careers page content changed - check it",
+    "snippet": "Product\nSolutions\nResources\nLogin\nPricing\nBook a demo\nEN\nBuild your career in Hospitality Tech\nYou are one of us if you care about sharing the joy of good food. If you are generous with your help and honest in your feedback. If you are always learning, and you move with momentum. Are you the friend who makes the dinner reservation and chooses the wine? Then you are home with us.\nOur values\nHOSPITALITY AT HEART\nBETTER TOGETHER\nPROGRESS OVER PERFECTION\nHOSPITALITY AT HEART\nWe have an appetite for the hospitality industry. We are always looking to do things bigger, better, and smarter for our restaurants and for each other.\nThe hospitality connection\nlives beyond frontiers\nCome explore our kitchens and meet the team behind the work.\nAmsterdam\nAntwerp\nBrussels\nParis\nBerlin\nLisbon\nRemote\nCurrent job openings\nExplore open roles across Zenchef and CoverManager. Let’s find out where you fit in.\nNo Jobs found.\nDISCOVER LIFE\nAT ZENCHEF\nKNOWLEDGE SHARING\nGREAT LUNCHES\nTEAM PORTUGAL\nCELEBRATE SUCCESS\nFUN AFTER WORK\nSTAY UP TO DATE\nCOMPANY\nWho we are\nJoin us\nWE ARE HIRING\nZenchef reviews\nContact us\nPRODUCT\nReserve\nPay\nConnect\nPromote\nInsights\nAI\nNEW\nIntegrations\nZenchef App\nFind a restaurant\nBUILT FOR YOUR RESTAURANT\nRestaurant owners\nRestaurant groups\nOperations & floor staff\nSOLUTIONS\nReduce no-shows\nFill last-minute tables\nGet more positive reviews\nBoost online visibility\nDigital menu\nWaitlist\nOPENING A RESTAURANT\nRUNNING A RESTAURANT\nRESOURCES\nBlog\nProduct videos\nCustomer stories\nROI calculator\nZenchef widget\nHelp Center\nRelease Notes\nSWITCH TO ZENCHEF\nFrom GuestPlan\nFrom TheFork\nFrom OpenTable\n© 2026 Zenchef SAS\nGeneral Terms of Use\nLegal Notice\nData protection policy\nCookie Policy",
+    "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
     "url": "https://www.zenchef.com/join-us"
    }
   },
   "raw_count": 1,
-  "zero_runs": 7
+  "zero_runs": 8
  },
  "bunq": {
-  "checked_at": "2026-12-16T06:39:15+00:00",
+  "checked_at": "2026-12-18T11:52:27+00:00",
   "items": {
    "https://careers.bunq.com/positions/finance-ai-automation-analyst": {
     "id": "https://careers.bunq.com/positions/finance-ai-automation-analyst",
     "location": "",
     "title": "Finance AI & Automation AnalystFinance & TreasuryAmsterdamfinance-ai-automation-analyst",
     "url": "https://careers.bunq.com/positions/finance-ai-automation-analyst"
-   },
-   "https://careers.bunq.com/positions/product-owner-reporting": {
-    "id": "https://careers.bunq.com/positions/product-owner-reporting",
-    "location": "",
-    "title": "Product Owner - ReportingAmsterdamproduct-owner-reporting",
-    "url": "https://careers.bunq.com/positions/product-owner-reporting"
    }
   },
-  "raw_count": 8,
+  "raw_count": 7,
   "zero_runs": 0
  }
 }
