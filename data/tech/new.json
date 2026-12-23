@@ -1,10 +1,10 @@
 {
- "run_at": "2026-12-21T13:46:41+00:00",
+ "run_at": "2026-12-23T12:54:48+00:00",
  "new": [
   {
-   "id": "8345923",
-   "title": "(Senior) Product Pricing Strategist",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8345923",
+   "id": "8456320",
+   "title": "HR Business Partner - Operations",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8456320",
    "location": "Amsterdam",
    "company": "Adyen",
    "details": {
@@ -14,216 +14,371 @@
     "dutch": "not mentioned",
     "dutch_evidence": "",
     "years": [
-     "nce Who you are You have a minimum of 5 years of experience in a pricing or strategy"
+     ", high-growth culture. What You Have: 3+ years of HRBP experience, in a fast-paced, gl"
     ],
     "sql": false,
     "api": false,
-    "python": false,
-    "seniority": "senior",
-    "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n (Senior) Product Pricing Strategist \n As Adyen continues to expand and deepen our product suite, we are looking for a (Senior) Product Pricing Strategist to h [...] Who you are \nYou have a minimum of 5 years of experience in a pricing or strategy related role, preferably in the technology and B2B sector.\nYou know how to translate pricing and monetization strategy into commercial execution—from model design through to rollout and adoption.\nYou manage competing priorities well in a fast-paced environment and take initiative to spot and solve commercial problems.\nYou communicate clearly, build strong cross-functional relationships across a global company, and use data to influence and push back on senior stakeholders when needed.\nYou take end-to-end ownership of projects, driving deliverables forward while keeping key partners aligned.\nExperience in the B2B technology, payments, or fintech sector is not required but preferred. \n Our Diversity, Equity and Inclusion commitments \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. \n Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! \n What’s next? \n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but ma"
-   }
-  },
-  {
-   "id": "8437592",
-   "title": "Senior Program Manager, Change & Integration",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8437592",
-   "location": "Amsterdam",
-   "company": "Adyen",
-   "details": {
-    "location": "Amsterdam",
-    "abroad": false,
-    "work_mode": "remote",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "es are achieved. Who you are You have 7+ years of experience leading in-house change m"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "senior",
-    "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The role \n Adyen is looking for a Senior Program Manager, Change & Integration to join the Global Strategy & Execution team and lead the change management asp [...] Who you are \nYou have 7+ years of experience leading in-house change management or organizational transformation in a large-scale organization.\nYou have hands-on experience with M&A integration or comparable large-scale organizational change.\nYou have strong program management skills: planning, identifying and managing risks, and coordinating activities across multiple workstreams.\nYou work well in ambiguity. You set direction, make decisions and bring teams along when the problem, the owner or the answer isn't fully defined.\nYou have a track record of working across functions and influencing stakeholders at all levels, including senior leadership.\nYou communicate clearly and manage stakeholders well.\nYou're comfortable moving between strategic discussions and the operational detail that makes plans work in practice.\n Our Diversity, Equity and Inclusion commitments \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. \n Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! \n What’s next? \n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview "
-   }
-  },
-  {
-   "id": "8505924",
-   "title": "Strategic Program Manager, Partnerships & GTM",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8505924",
-   "location": "Amsterdam",
-   "company": "Adyen",
-   "details": {
-    "location": "Amsterdam",
-    "abroad": false,
-    "work_mode": "remote",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "n track Who you are You have at least 5+ years of experience in partnerships, business"
-    ],
-    "sql": false,
-    "api": true,
     "python": false,
     "seniority": "",
     "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n About the role \n Adyen's commercial partners are involved in a large share of our new business and a significant portion of the volume we process today. The n [...] Who you are \nYou have at least 5+ years of experience in partnerships, business development, commercial strategy, or a related role in payments, fintech, SaaS or a comparable B2B environment.\nYou have led cross-functional programs that depend on influence and delivered measurable revenue or adoption results.\nYou understand how partner, sales and account management motions fit together, and you can build alignment between teams with different incentives.\nYou think in hypotheses and metrics. You can build a business case, define success criteria and read the data to decide what to scale.\nYou communicate clearly and concisely with senior stakeholders, partners and colleagues across regions.\nYou take ownership, prioritize ruthlessly and keep moving when the path is ambiguous.\nYou like building new motions as much as improving existing ones.\nExcellent communicator with fluent English, able to bring different functions together and align stakeholders toward shared goals\n Nice to have \nExperience with technology, platform or services partner ecosystems.\nFamiliarity with CRM and pipeline tooling, and partner or co-sell attribution.\nExperience working across regions and time zones. Flexibility to travel frequently.\n Our Diversity, Equity and Inclusion commitments \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. \n Studies show that women and m"
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n HR Business Partner - Operations Teams \n Adyen is looking for a hands-on HR Business Partner to execute a people strategy for our global Operations organisati [...] What You Have: \n3+ years of HRBP experience, in a fast-paced, global, matrixed organization, partnering with all levels of leadership. \nExpertise in HR practices, including performance management and employee relations. \nTrusted advisor who builds strong relationships and thrives in an evolving, unstructured environment.\nA \"builder\" and change agent with a continuous improvement mindset, comfortable challenging the status quo to drive efficiency and cultural alignment.\nAdept at organizational dynamics, fostering healthy, motivated teams.\nHands-on yet collaborative, always seeking simpler, more automated solutions.\nExceptional problem-solver and communicator, able to develop and articulate fact-based solutions.\n Our Diversity, Equity and Inclusion commitments \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. \n Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! \n What’s next? \n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about ou"
    }
   },
   {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_054526/Partner-Growth-Lead-%E2%80%94-NL",
-   "title": "Partner Growth Lead — NL",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_054526/Partner-Growth-Lead-%E2%80%94-NL",
-   "location": "",
-   "company": "Just Eat Takeaway",
+   "id": "8396282",
+   "title": "Principal Product Manager - Data Foundations",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
+   "location": "Amsterdam",
+   "company": "Adyen",
    "details": {
-    "location": "Amsterdam, Netherlands",
+    "location": "Amsterdam",
     "abroad": false,
     "work_mode": "",
-    "dutch": "mentioned - check",
-    "dutch_evidence": "Drive functional alignment: Operate under the functional leadership of the Head of Customer Value to align partner spending with broader P&V priorities and grocery investments across the Dutch market.",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "plans and ships. Who you are You have 7+ years in product, with several leading data p"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "principal",
+    "page_says_filled": false,
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The role \n Adyen runs payments, data, and financial products for businesses like Meta, Uber, H&M, and Microsoft, all on one platform. For two decades, that pl [...] Who you are \nYou have 7+ years in product, with several leading data platform or data infrastructure products at a global tech company.\nYou have worked at the scale where one standard touches hundreds of teams, and you made it stick.\nYou have changed the minds of senior leaders who did not report to you. Your narrative moved VPs.\nYou know modern data practice deeply: data mesh, contracts, semantic layers, catalogues, lineage, quality. You know when each one helps and when it is overhead.\nYou think in systems. You know where central control pays off, and where it slows everyone down.\nYou treat engineers, analysts, and AI models as customers, and data as a product.\nYou write and speak plainly, to engineers and executives alike.\nAmbiguity energizes you. You would rather build the playbook than follow one.\n Where you will work \n This role is based in Amsterdam, working closely with the Data Foundations lead and engineering leaders in Amsterdam and San Francisco. We are office-first and value working in person.\n Add the standard Adyen closing sections here: Diversity, Equity and Inclusion, What's next, and the equal opportunity statement. \n Diversity, Equity, and Inclusion at Adyen \n We actively seek different perspectives to sharpen our ideas. Our unique culture is a product of our diverse backgrounds and experiences. No matter who you are or where you’re from, you’re welcome to be your true self at Adyen. \n If you need accommodations or support during the recruitment process to perform at your best, you’ll have the opportunity to let our team know in your application. We encourage people from all backgrounds and abilities to apply. \n What’s next? \n Ensuring a smooth and enjo"
+   }
+  },
+  {
+   "id": "8045868",
+   "title": "Senior Product Manager - Split Payments",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8045868",
+   "location": "Amsterdam",
+   "company": "Adyen",
+   "details": {
+    "location": "Amsterdam",
+    "abroad": false,
+    "work_mode": "remote",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "d Product Leader: You have a minimum of 12 years of experience in a product management o"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "senior",
+    "page_says_filled": false,
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n Senior Product Manager, Split Payments \n Adyen is a truly global company that processes billions in payments annually. Adyen’s value goes beyond Ecommerce and [...] requirements into clear priorities, actionable roadmaps, and success metrics.\n Simplify Ambiguity: Simplify an ambiguous, highly complex space by defining clear, actionable split payment and monetization use cases alongside your engineering and commercial teams.\n Own Product Lifecycle: Lead the end-to-end product lifecycle for automated split configurations.\n Lead Through Influence \n Act as Product Authority: Operate as the primary product authority for split payments across Adyen.\n Subject Matter Expertise: Serve as a subject matter expert on payment lifecycle variations, clearing/settlement flows, and Adyen's overarching Adyen for platform's product.\n Cross-Functional Collaboration: Partner closely with Engineering, Support, Sales, and Implementation teams to align our core capabilities with evolving platform business models.\n Build for Scale & Customer-Centric \n Enhance Automated Engine: Design and scale rule-driven logic to handle automated commission calculations and fee distributions across various payment lifecycle stages.\n Optimize System Performance: Collaborate with engineering to maximize the performance, reliability, and scalability of our out-of-flow split generation infrastructure.\n Evolve Self-Service Tooling: Contribute to customer-facing automated splits tooling in the Customer Area to help platforms easily configure, version, and manage their monetization strategies.\n Engage with Platforms: Interact directly with platforms to understand their pain points in split payments, gather feedback on dashboards, and translate their needs into core product requirements.\n Monitor & Iterate Performance: Monitor product metrics and identify continuous optimization op"
+   }
+  },
+  {
+   "id": "5895110d-f972-488c-a40f-9d26015553df",
+   "title": "CDD Operations Associate",
+   "url": "https://jobs.ashbyhq.com/mollie/5895110d-f972-488c-a40f-9d26015553df",
+   "location": "Maastricht",
+   "company": "Mollie",
+   "details": {
+    "location": "Maastricht",
+    "abroad": false,
+    "work_mode": "hybrid",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
     "years": [],
     "sql": false,
     "api": false,
     "python": false,
-    "seniority": "lead",
+    "seniority": "associate",
     "page_says_filled": false,
-    "text": "Ready for a challenge?\n Then Just Eat Takeaway.com might be the place for you. We're a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it's a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe.\n About this role\n We are looking for a Partner Growth Lead — NL to own partner-level growth investment and strategy across our most important partner portfolios in the Netherlands. Based in our Amsterdam office and reporting to the Director of Growth NL (with functional leadership from the Head of Customer Value), you will deploy Price & Value (P&V) investment across Strategic Accoun [...] requirements with the Merchant Investment Platform (MIP), and ensure every campaign drives true incrementality without cannibalizing broader portfolio demand.\n These are some of the key components to the position:\n Own partner growth investment: Deploy P&V budgets (vouchers, offers, and promotional pricing) across Strategic Accounts, SMBs, and Grocery & Retail within the financial envelope agreed with the Head of Customer Value.\n Drive functional alignment: Operate under the functional leadership of the Head of Customer Value to align partner spending with broader P&V priorities and grocery investments across the Dutch market.\n Structure co-investment opportunities: Work together with Sales and Marketing on partner value commitments and co-funding promotional campaigns, leading on how we deploy our JET investments behind these key partners, grounded in ROI and incremental order growth.\n Collaborate across Sales and Marketing: Partner with local Sales on commercial terms and growth investment allocations, and partner with local Marketing on activation optimisation—with Marketing owning creative asset execution and marketing channel mix.\n Own campaign ROI accountability: Track promotional performance by partner type and campaign mechanic across your portfolio, reporting insights and recommendations to the Head of Customer Value.\n Sequence campaigns in the trade calendar: Work with the Growth Planning & Operations Principal to schedule partner campaigns alongside JET-funded activity without cannibalization.\n Adapt to city-cluster priorities: Flex partner investments across Dutch city clusters based on supply readiness, competitive intensity, and local customer demand signals"
+    "text": "Build with us\nSince 2004, we've had one clear goal: to make payments and money management effortless for every business in Europe.\nToday, more than 250,000 companies use Mollie to get paid, manage money and grow – with products designed to be simple, scalable, and dependable.\nWith 950+ Mollies across 14+ locations, we care deeply about autonomy and craft. So we work in small teams, with real ownership, and we trust you to make the right decisions.\nWe're building for the long term, so we provide the tools you need, processes you can rely on, and a balanced work environment to help you do work you're proud of.\nSound like your kind of place? Let's build together.\nYour impact\nThis is a hybrid support role in the Maastricht CDD department. You'll help keep Risk Operations and Business Support running seven days a week, with real exposure to both compliance operations and customer service.\nOn the Risk Operations side, you'll complete screening reviews, run website verifications and make sure our Know Your Customer (KYC) and CDD quality standards are met. On the Customer Support side, you'll take on tasks linked to cards and managing online reputation.\nYou'll get practical experience in AML, KYC and CDD, working in an environment that moves quickly and where you contribute to daily operations from the start. The role may grow to cover more CDD related tasks when needed, and if you perform strongly and meet expectations, there is growth to move in a fulltime role.\nWhat you'll ship\n - Complete Screening reviews\n - Conduct website verifications\n - Ensure adherence to Know Your Customer(KYC)/CDD quality standards\n - Perform tasks associated with cards and managing online reputation\nWhat you'll bring\n - Fluency in English. Other European languages are a plus.\n - Availability to work every weekend (8 hours) and at least one slot at the office\n - Strong communication skills and a customer service mindset\n - Attention to detail and a well organised way of working\n - The ability to work independently with a low risk appetite\nGrow your way\nAt Mollie, growth is personal. We believe everyone should have the chance to develop their skills, explore new challenges and shape their career on their own terms.\nYou'll get regular feedback and performance reviews to support your development, with fair and transparent salary reviews along the way. Many Mollies move into new roles or take on new projects to stretch themselves, and we actively hire from within to help you take the next "
+   }
+  },
+  {
+   "id": "operational-excellence-project-manager-2",
+   "title": "Operational Excellence Project Manager 2",
+   "url": "https://tiqets.homerun.co/operational-excellence-project-manager-2",
+   "location": "",
+   "company": "Tiqets",
+   "details": {
+    "location": "Amsterdam, NL",
+    "abroad": false,
+    "work_mode": "",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "Tiqets helps travellers discover and book museums, attractions and activities around the world. As part of Expedia Group, we bring our expertise in experiences to one of the world’s largest travel platforms.\n Who are we? We are revolutionizing the way people buy tickets to unforgettable experiences at the best destinations all over the world. Our technology makes planning easy for thousands of travelers to find all the experiences they don't want to miss during their trip (museums, zoos, theme parks, and more), so they can book all their tickets in one place. We are an international company committed to making culture accessible to our customers and our employees. We embed diversity, equity, and inclusion into our company fiber organically. These values are promoted from the inside out and [...] Who you are: \n Highly data-driven, curious, and motivated to deliver results in a timely manner\n Excellent project management and analytical skills\n Comfortable with process documentation and progress reporting\n Capable of working independently with a strong sense of responsibility and ownership\n Living in the Netherlands\n Perks and benefits at Tiqets\n Energetic, international work environment\n Bright, welcoming office located in the centre of Amsterdam\n Tiqets learning academy: skill lab, group & individual learning\n Annual company getaway to undisclosed location\n Mental health support through our partnership with OpenUp\n Daily fresh lunch buffet provided by Join Program\n Sports activities: free gym, running sessions, boot-camp, football, climbing and more\n Fun, sociable company events in and out of the office\n 20% employee discount code to explore great museums/venues worldwide\n Pension contribution and travel compensation"
+   }
+  },
+  {
+   "id": "https://www.backbase.com/careers/jobs/7721248-senior-business-analyst",
+   "title": "Senior Business Analyst",
+   "url": "https://www.backbase.com/careers/jobs/7721248-senior-business-analyst",
+   "location": "SERVICES · TORONTO",
+   "company": "Backbase",
+   "details": {
+    "location": "Toronto, CA",
+    "abroad": true,
+    "work_mode": "",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "s, Finance, or Information Technology. 7+ years of experience as a Business Analyst in"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "senior",
+    "page_says_filled": false,
+    "text": "About the Role\n As a Senior Business Analyst in Services at Backbase, you will define the essential functional and technical requirements that enable commercial banking clients to modernize their digital platforms and realize their customer experience vision. Acting as the customer’s proxy Product Owner, you will bridge the gap between commercial banks, implementation partners, and Backbase’s internationally diverse UX design and engineering (SCRUM) teams.\n You will serve as a trusted domain consultant—guiding clients through complex treasury management, payment execution, lending, and entitlement workflows while ensuring our enterprise platform is leveraged to its fullest potential.\n Key Responsibilities\n Client Consulting & Product Ownership \nServe as the proxy Product Owner on client en [...] requirements, manage expectations, and translate strategic vision into a prioritized project backlog.\nTranslate complex business pain points into clear user stories, process models, and detailed product requirements.\n Commercial Banking & Treasury Domain Execution \nDefine digital banking requirements across core commercial cash flow management capabilities, including payables, receivables, account views, transaction history, statement management, loans, card management, notifications, and fraud prevention (such as Positive Pay).\nDesign and document complex, role-based entitlements and multi-tier approval matrices (for example, configuring dual-approval workflows for high-value ACH batches alongside single sign-off rules for lower-value internal transfers).\nSpecify end-to-end commercial payment workflows across diverse payment rails, accounting for cut-off times, stricter corporate payment policies, automated payments, and accounting/ERP integrations (e.g., QuickBooks).\nCapture requirements for real-time and historical commercial reporting, file-based integrations, and treasury connectivity standards.\n Product Alignment & Gap Analysis \nConduct business process and product gap analyses to align customer needs with Backbase’s out-of-the-box capabilities.\nAdvise clients on optimal platform usage versus customization; when customization is required, collaborate with Backbase Product & Platform (PnP) colleagues to evaluate out-of-the-box options, identify harvestable features, and recommend product enhancements.\n Practice Excellence & Mentorship \nDefine and continuously improve BA best practices in your day-to-day delivery.\nActively contribute to the Backbase BA Chapter/Guild a"
+   }
+  },
+  {
+   "id": "https://www.backbase.com/careers/jobs/8225999-senior-project-manager",
+   "title": "Senior Project Manager",
+   "url": "https://www.backbase.com/careers/jobs/8225999-senior-project-manager",
+   "location": "SERVICES · GUADALAJARA",
+   "company": "Backbase",
+   "details": {
+    "location": "Guadalajara, MX",
+    "abroad": null,
+    "work_mode": "hybrid",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "to its full potential. Fundamentals: ● 5-8 years of experience; ● Can demonstrate recen"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "senior",
+    "page_says_filled": false,
+    "text": "As a Senior Project Manager, you will be part of the Services department. We undertake exciting projects at top-tier banks all over the world to implement our online banking solutions. Your task is to manage projects all around the world and be a bridge between Backbase internal teams and our clients. This role will be a hybrid role and you will be accepted to be in Mexico or Guadalajara two days per week.\n Backbase is a fast-growing and dynamic environment. Taking upon this position means that you will be a key person in providing effective coordination and communication among all the project stakeholders.\n You will be expected to support customers/partners and advise clients on implementing their online applications using Backbase Solution to its full potential.\n Fundamentals:\n● 5-8 years of experience;\n ● Can demonstrate recent experience in the banking sector; \n● Can demonstrate experience in startup/scaleup environment;\n● Managed a program;\n● Agile coach experience is beneficial.\nUse of Tools and Methods:\n● Superior knowledge of standard software tools related to daily position responsibilities, answers questions for colleagues related to those tools and leads tutorials on best practices for using software tools;\n● Provides teams and colleagues and customers with context for how software tools enhance their ability to perform their duties more efficiently and effectively- strongly promotes agile philosophy and ways of working.\nFinancial Management:\n● Able to create tools and processes around internal and external reporting;\n● Able to support strategy discussions based on reported data;\n● Able to address issues based on data;\n● Ensures effectiveness of the project (productivity/billability for the company).\nClient Management:\n● Able to spot business development opportunities and involve relevant people;\n● Able to design and facilitate client workshops;\n● Able to spot potential issues and minimize the impact through effective management;\n● Able to handle a large transformation program within one customer;\n● Able to work with senior stakeholders to define long-term program strategy.\nProject Team Management (internal):\n● Effectively manages project team and resolves issues;\n● Takes initiative to identify potential resources before liaising with the resourcing team;\n● Trains team members in scrum methodology;\n● Manages multiple teams in a large program or multiple projects.\nChange Management:\n● Is comfortable with ambiguity and a rapidly changing environme"
+   }
+  },
+  {
+   "id": "https://www.backbase.com/careers/jobs/8225998-senior-project-manager",
+   "title": "Senior Project Manager",
+   "url": "https://www.backbase.com/careers/jobs/8225998-senior-project-manager",
+   "location": "SERVICES · MEXICO CITY",
+   "company": "Backbase",
+   "details": {
+    "location": "Mexico City, MX",
+    "abroad": true,
+    "work_mode": "hybrid",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "to its full potential. Fundamentals: ● 5-8 years of experience; ● Can demonstrate recen"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "senior",
+    "page_says_filled": false,
+    "text": "As a Senior Project Manager, you will be part of the Services department. We undertake exciting projects at top-tier banks all over the world to implement our online banking solutions. Your task is to manage projects all around the world and be a bridge between Backbase internal teams and our clients. This role will be a hybrid role and you will be accepted to be in Mexico or Guadalajara two days per week.\n Backbase is a fast-growing and dynamic environment. Taking upon this position means that you will be a key person in providing effective coordination and communication among all the project stakeholders.\n You will be expected to support customers/partners and advise clients on implementing their online applications using Backbase Solution to its full potential.\n Fundamentals:\n● 5-8 years of experience;\n ● Can demonstrate recent experience in the banking sector; \n● Can demonstrate experience in startup/scaleup environment;\n● Managed a program;\n● Agile coach experience is beneficial.\nUse of Tools and Methods:\n● Superior knowledge of standard software tools related to daily position responsibilities, answers questions for colleagues related to those tools and leads tutorials on best practices for using software tools;\n● Provides teams and colleagues and customers with context for how software tools enhance their ability to perform their duties more efficiently and effectively- strongly promotes agile philosophy and ways of working.\nFinancial Management:\n● Able to create tools and processes around internal and external reporting;\n● Able to support strategy discussions based on reported data;\n● Able to address issues based on data;\n● Ensures effectiveness of the project (productivity/billability for the company).\nClient Management:\n● Able to spot business development opportunities and involve relevant people;\n● Able to design and facilitate client workshops;\n● Able to spot potential issues and minimize the impact through effective management;\n● Able to handle a large transformation program within one customer;\n● Able to work with senior stakeholders to define long-term program strategy.\nProject Team Management (internal):\n● Effectively manages project team and resolves issues;\n● Takes initiative to identify potential resources before liaising with the resourcing team;\n● Trains team members in scrum methodology;\n● Manages multiple teams in a large program or multiple projects.\nChange Management:\n● Is comfortable with ambiguity and a rapidly changing environme"
+   }
+  },
+  {
+   "id": "https://www.backbase.com/careers/jobs/7297927-senior-partnerships-manager",
+   "title": "Senior Partnerships Manager",
+   "url": "https://www.backbase.com/careers/jobs/7297927-senior-partnerships-manager",
+   "location": "AGENTIC PLATFORM · LONDON",
+   "company": "Backbase",
+   "details": {
+    "location": "London, GB",
+    "abroad": true,
+    "work_mode": "hybrid",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "sign, integrate and go live. About you 6+ years in partnerships, alliances or business"
+    ],
+    "sql": false,
+    "api": true,
+    "python": false,
+    "seniority": "senior",
+    "page_says_filled": false,
+    "text": "Senior Manager, Ecosystem Partnerships & Commercialisation\n About the role\n Backbase Marketplace and Connectors is a strategic team in the Agentic Platform unit. We bring strategic fintech product partnerships to banks alongside the Backbase Banking OS.\n The Marketplace has around 40 partners, including Mastercard, Feedzai, Entrust, Jumio and Twilio. They are integrated with the platform and sold through Backbase, covering onboarding, KYC, fraud, lending, payments, open banking, data and AI.\n The role has two parts: build new partnerships that drive revenue, and own key partnerships end to end with a focus on commercialisation. You will sign new partners, grow some of our largest ones, and build the commercial models and routines that make partner-led growth repeatable. The role reports to [...] About you\n6+ years in partnerships, alliances or business development in fintech, banking software, payments or financial services.\nYou have signed partnerships, built partnership programmes and grown them into revenue, and you can show the numbers.\nYou have negotiated complex commercial deals through Legal and Finance.\nYou have worked with Product and Product Marketing to shape how a partner is positioned and taken to market.\nYou know how banks buy software, and you know at least two of these areas well: onboarding and KYC, lending, payments, fraud and identity, open banking, data and AI.\nYou get things done across teams without direct authority, and you represent Backbase well with senior people outside the company.\nYou think from the end customer backwards, and you look for ways to give banks and partners more than the contract asks for.\nA Master’s degree is a plus.\nLocation: London or Amsterdam, hybrid. The role must be based in one of these two offices."
+   }
+  },
+  {
+   "id": "https://careers.bunq.com/positions/product-owner-reporting",
+   "title": "Product Owner - ReportingAmsterdamproduct-owner-reporting",
+   "url": "https://careers.bunq.com/positions/product-owner-reporting",
+   "location": "",
+   "company": "bunq",
+   "details": {
+    "location": "Amsterdam, NL",
+    "abroad": false,
+    "work_mode": "remote",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "a dedicated travel budget: €1.5k after 2 years and €3k after 4 years to visit another",
+     "dget: €1.5k after 2 years and €3k after 4 years to visit another core office. 📚 We sup"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "bunq is expanding with full local branches in Ireland, Germany, Belgium, Spain, Austria and Portugal. Each one has to file its own regulatory reports, handle audits, and run PARPs (our Product Approval and Review Process, the risk check new products and significant changes pass before launch). As PO Reporting, you own all of it, across every country. You're the link between all the colleagues who own a piece of the puzzle, and you build agents so most of the reporting runs automatically.\n Why it matters: Our users expect their bank to be compliant at all times. Missed or late reports can delay bunq's expansion.\n Take Ownership: \n Gather reporting needs with the country managers whenever bunq enters a new country, and keep reporting up to date\n Track every required report per country agains [...] requirements into specifications: you can take a regulation, policy or audit request and turn it into data needed, deadline, owner, and submission point\n Ownership mindset: you run your own project, find the information you need, work independently, and embody bunq's commandments\n Previous regulatory exposure \n Your space to perform \n We give you the space and the tools you need to succeed 💪🏼\n 🤟 Great, international colleagues who share your mindset\n 👩‍💻 Hybrid setup: after 3 months in-office, work 2 days remote, 3 days in-office weekly.\n 🧳 Digital Nomad Program: After your first year, enjoy up to 20 days per year to work while traveling, combining flexibility with strong team collaboration\n 🚀 We reward tenure with a dedicated travel budget: €1.5k after 2 years and €3k after 4 years to visit another core office.\n 📚 We support growth with bunq Academy and €1500 annual learning budget\n ﻿🚴 Massive discount with Urban Sports Club 💪\n 🚌﻿ Travel expenses are covered whether you come walking or by bike, bus or car (though we prefer green choices 🌳)\n ﻿💻 A MacBook so you can Get Shit Done with us\n 🥦 Delicious lunches from our fabulous in-house chefs with vegan and vegetarian options\n 💰 An optional pension plan with monthly contribution from bunq\n 💸 Monthly contribution to your phone and internet bills\n 🍻 Friday drinks and other celebrations - bunq style﻿"
+   }
+  },
+  {
+   "id": "https://www.lightspeedhq.com/careers/job/strategic-payments-partnerships-director/a1cb1eda-9cd5-49b9-a752-e7167ddd3541",
+   "title": "Strategic Payments Partnerships Director",
+   "url": "https://www.lightspeedhq.com/careers/job/strategic-payments-partnerships-director/a1cb1eda-9cd5-49b9-a752-e7167ddd3541",
+   "location": "Sales | Remote in the US",
+   "company": "Lightspeed",
+   "details": {
+    "location": "Sales | Remote in the US",
+    "abroad": null,
+    "work_mode": "remote",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "ing: Managing major payments providers (5+ years): Building and negotiating with payment",
+     "pay. Managing card-brand relationships (3+ years): Owning or co-developing growth strate",
+     "ncentives. Financial services strategy (5+ years): Shaping strategy in a financial servi"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "director",
+    "page_says_filled": false,
+    "text": "Business types\nProducts\nPartners\nLogin\nMore\n866-932-1801\nFree trial\nCareers\nCulture\nHow we hire\nOpenings\nStrategic Payments Partnerships Director\nApply\nHi there! Thanks for stopping by 👋\nAre you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place!\nThe Strategic Payments Partnerships Director will own the relationships with Lightspeed’s key financial services partners, including all major card brands and the world’s largest payments acquirers.\nThese relationships underpin Lightspeed Payments, Capital, and many other key products our customers rely on to run their businesses. This role is focused on creating and executing strategies that further the adoption of Lightspeed Payments and Capital while improving our economics, not solel [...] What you need to bring:\nWe're looking for candidates who have experience with the following:\nManaging major payments providers (5+ years): Building and negotiating with payments providers such as Fiserv, Stripe, Adyen, PayPal, and Worldpay.\nManaging card-brand relationships (3+ years): Owning or co-developing growth strategies with card brands such as Visa, Mastercard, and American Express- inclusive of negotiating incentives.\nFinancial services strategy (5+ years): Shaping strategy in a financial services, fintech, card-network, acquiring, or payments context.\nProduct launches and market expansion (3+ years): Supporting the launch of new financial services products, capabilities, or geographies.\nPayments economics and ecosystem knowledge (5+ years): Applied understanding of card network dynamics, acquiring models, economics, and the broader payments value chain.\nFluency in engaging at an executive level, with strong written and verbal communication skills across both internal cross-functional stakeholders and external partners.\nAbility to work independently with a high degree of accountability while collaborating effectively across a matrixed organization.\nStrong commercial instincts paired with analytical rigor, sound judgment, and close attention to execution detail.\nConfidence to bring forward ideas, share clear recommendations, and influence decisions in a constructive and credible way.\nDetermination, flexibility, and a proactive, action-oriented mindset with a strong desire to see opportunities through to outcomes.\nWhat's in it for you?\nCome live the Lightspeed experience…\nLots of autonomy, flexible work culture, and the option of fully remote work\nGenuine career op"
+   }
+  },
+  {
+   "id": "https://careers.rituals.com/en-NL/jobs/process-transformation-manager-supply/R31327",
+   "title": "Process transformation manager supply",
+   "url": "https://careers.rituals.com/en-NL/jobs/process-transformation-manager-supply/R31327",
+   "location": "",
+   "company": "Rituals",
+   "details": {
+    "location": "Amsterdam, NL",
+    "abroad": false,
+    "work_mode": "",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "Share your talents\nAs Process Transformation Manager, you will lead complex transformation initiatives that improve how our Supply Chain operates. Working within the Supply Chain Centre of Excellence, you translate business challenges into scalable improvements across Supply, Demand and related Supply Chain processes, systems and ways of working.\nYou work closely with operational Supply Chain teams, Value Stream Leads, Tech & Data and other cross-functional stakeholders to understand where processes can be improved and turn these opportunities into concrete transformation initiatives. You take ownership from analysis and design through implementation and go-live, ensuring that solutions work not only on paper, but also in day-to-day operations.\nYour portfolio will span multiple Supply Chain areas, with upcoming initiatives including Constrained Ordering, Supply and Demand alignment, Supplier Collaboration and Supplier Performance and Open-to-Buy reporting.\nWith your broad understanding of Supply Chain processes and systems, you connect dependencies across different areas and help ensure improvements are designed end-to-end rather than in isolation. You are comfortable moving between strategic objectives, detailed process design, system requirements, testing and implementation.\nIn this role you will:\nLead complex transformation initiatives across multiple Supply Chain processes, tools and systems, from analysis and process design through implementation and go-live.\nTranslate business needs into scalable solutions by turning operational challenges and improvement opportunities into clear process designs, system requirements and implementation plans.\nDrive end-to-end process improvement by connecting dependencies across Supply Chain functions and ensuring solutions improve the overall value stream rather than individual process steps.\nAct as a Supply Chain domain expert and sparring partner, challenging existing ways of working and proactively identifying opportunities to improve process effectiveness, integration and operational performance.\nWork closely with business and T&D teams to ensure solutions are practical, scalable and successfully embedded in daily operations.\nBuild and share process and system knowledge, helping operational teams understand new solutions and strengthening Supply Chain capabilities over time"
+   }
+  },
+  {
+   "id": "https://careers.rituals.com/en-NL/jobs/product-manager-candidate-attract-employer-branding-and-candidate-experience/R29937",
+   "title": "Product manager candidate attract employer branding and candidate experience",
+   "url": "https://careers.rituals.com/en-NL/jobs/product-manager-candidate-attract-employer-branding-and-candidate-experience/R29937",
+   "location": "",
+   "company": "Rituals",
+   "details": {
+    "location": "Amsterdam, NL",
+    "abroad": false,
+    "work_mode": "",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "",
+    "page_says_filled": false,
+    "text": "As Product Manager Candidate Attract, you will shape how Rituals attracts retail talent around the world, from the first moment someone discovers us as an employer to the moment they start their application. You will lead one of our multidisciplinary product teams within Global Talent Acquisition & Employer Branding. Ideally, you bring expertise from (career site) traffic management & recruitment marketing, employer branding, candidate experience, data, change, communications and technology. Rather than working through separate projects or initiatives, the team owns a clear part of the candidate journey and continuously improves it based on candidate needs, business priorities and data. You will set the product vision and roadmap, decide where the team can make the greatest impact and connect global solutions with the realities of our local markets. Your focus is clear: make it easier and more engaging for the right retail candidates to discover Rituals, understand what we offer and take the next step towards joining us. \nYOUR OWNERSHIP\nShape the vision, strategy and roadmap for Retail Attract, translating retail hiring needs and candidate insights into clear priorities and measurable outcomes across the attraction journey. \nLead a multidisciplinary product team around shared outcomes, creating focus across candidate attraction, career-site experiences & conversion, Employer Branding, recruitment marketing (organic and paid traffic management) and relevant local touchpoints. \nImprove the journey from awareness to application by identifying friction and opportunities, then turning these into clear product requirements and prioritised improvements. \nUse traffic, conversion, source quality, adoption, candidate feedback and market insights to make informed product decisions, measure impact and continuously improve the experience. \nBring global and local partners together around product priorities, making thoughtful trade-offs between candidate value, business impact, scalability, feasibility and local relevance."
    }
   }
  ],
  "closed": [
   {
-   "id": "8113927",
-   "location": "Amsterdam; Chicago; New York",
-   "title": "Senior Strategy & Operations Manager - Revenue Optimization",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8113927",
+   "id": "8385339",
+   "location": "Amsterdam",
+   "title": "Team Lead - Technical Support",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8385339",
    "company": "Adyen"
   },
   {
-   "id": "8207624",
+   "id": "8411308",
    "location": "Amsterdam",
-   "title": "Senior Partner Solutions Engineer - Cellular Connectivity",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8207624",
+   "title": "Product Manager - Business Intelligence and Data DevEx",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8411308",
    "company": "Adyen"
   },
   {
-   "id": "8242494",
+   "id": "8437592",
    "location": "Amsterdam",
-   "title": "FP&A Senior Manager, HR Business Partnering",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8242494",
+   "title": "Senior Program Manager, Change & Integration",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8437592",
    "company": "Adyen"
   },
   {
-   "id": "8281712",
-   "location": "Amsterdam",
-   "title": "Senior Product Manager, AML",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8281712",
-   "company": "Adyen"
-  },
-  {
-   "id": "8302785",
-   "location": "Amsterdam",
-   "title": "Senior Product Manager - Domestic Card Schemes",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8302785",
-   "company": "Adyen"
-  },
-  {
-   "id": "8396282",
-   "location": "Amsterdam",
-   "title": "Principal Product Manager - Data Foundations",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
-   "company": "Adyen"
-  },
-  {
-   "id": "8456320",
-   "location": "Amsterdam",
-   "title": "HR Business Partner - Operations",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8456320",
-   "company": "Adyen"
-  },
-  {
-   "id": "8471167",
-   "location": "Amsterdam",
-   "title": "Senior Product Manager - Local Payment Methods EMEA",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8471167",
-   "company": "Adyen"
-  },
-  {
-   "id": "8476636",
-   "location": "Amsterdam",
-   "title": "Senior Product Manager - Risk Capabilities Engine",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8476636",
-   "company": "Adyen"
-  },
-  {
-   "id": "9196e58c-31cb-4dc6-a835-a58e3f4e84be",
-   "location": "Amsterdam",
-   "title": "Senior Product Manager - AI Team",
-   "url": "https://jobs.ashbyhq.com/tebi/9196e58c-31cb-4dc6-a835-a58e3f4e84be",
-   "company": "Tebi"
-  },
-  {
-   "id": "ced63465-9342-406f-9c07-dede985b3f9e",
-   "location": "Amsterdam",
-   "title": "Revenue Operations Manager",
-   "url": "https://jobs.ashbyhq.com/tebi/ced63465-9342-406f-9c07-dede985b3f9e",
-   "company": "Tebi"
-  },
-  {
-   "id": "https://www.backbase.com/careers/jobs/8418384-product-operations-manager",
+   "id": "senior-product-manager-b2c",
    "location": "",
-   "title": "8418384 product operations manager",
-   "url": "https://www.backbase.com/careers/jobs/8418384-product-operations-manager",
+   "title": "Senior Product Manager B2C",
+   "url": "https://tiqets.homerun.co/senior-product-manager-b2c",
+   "company": "Tiqets"
+  },
+  {
+   "id": "https://www.backbase.com/careers/jobs/8330193-lead-principal-business-analyst",
+   "location": "",
+   "title": "8330193 lead principal business analyst",
+   "url": "https://www.backbase.com/careers/jobs/8330193-lead-principal-business-analyst",
    "company": "Backbase"
   },
   {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_053828/Junior-Product-Analyst",
+   "id": "https://www.backbase.com/careers/jobs/8405434-senior-solution-architect",
    "location": "",
-   "title": "Junior Product Analyst",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_053828/Junior-Product-Analyst",
+   "title": "8405434 senior solution architect",
+   "url": "https://www.backbase.com/careers/jobs/8405434-senior-solution-architect",
+   "company": "Backbase"
+  },
+  {
+   "id": "https://www.backbase.com/careers/jobs/8405439-senior-solution-architect",
+   "location": "",
+   "title": "8405439 senior solution architect",
+   "url": "https://www.backbase.com/careers/jobs/8405439-senior-solution-architect",
+   "company": "Backbase"
+  },
+  {
+   "id": "https://careers.bunq.com/positions/finance-ai-automation-analyst",
+   "location": "",
+   "title": "Finance AI & Automation AnalystFinance & TreasuryAmsterdamfinance-ai-automation-analyst",
+   "url": "https://careers.bunq.com/positions/finance-ai-automation-analyst",
+   "company": "bunq"
+  },
+  {
+   "id": "https://catawiki.careers/vacancies/tax-analyst-netherlands-3581812-8280727",
+   "location": "Netherlands | View vacancy",
+   "title": "Tax Analyst",
+   "url": "https://catawiki.careers/vacancies/tax-analyst-netherlands-3581812-8280727",
+   "company": "Catawiki"
+  },
+  {
+   "id": "https://careers.justeattakeaway.com/global/en/job/R_054217/Senior-Delivery-Lead-Commerce-Tech-Growth",
+   "location": "",
+   "title": "Senior Delivery Lead- Commerce Tech Growth",
+   "url": "https://careers.justeattakeaway.com/global/en/job/R_054217/Senior-Delivery-Lead-Commerce-Tech-Growth",
    "company": "Just Eat Takeaway"
   },
   {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_053829/Product-Analyst",
+   "id": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864",
    "location": "",
-   "title": "Product Analyst",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_053829/Product-Analyst",
-   "company": "Just Eat Takeaway"
-  },
-  {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_053880/People-Insights-Analyst",
-   "location": "",
-   "title": "People Insights Analyst",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_053880/People-Insights-Analyst",
-   "company": "Just Eat Takeaway"
-  },
-  {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_054048/Sales-Operations-Analyst",
-   "location": "",
-   "title": "Sales Operations Analyst",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_054048/Sales-Operations-Analyst",
-   "company": "Just Eat Takeaway"
-  },
-  {
-   "id": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management",
-   "location": "Product · Eindhoven HQ · Hybrid",
-   "title": "Jr. Product Manager (Carrier Management)",
-   "url": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management",
-   "company": "Sendcloud"
-  },
-  {
-   "id": "https://careers.ing.com/en/job/amsterdam/lead-new-products-mga/3121/46990069888",
-   "location": "",
-   "title": "Lead New Products MGA",
-   "url": "https://careers.ing.com/en/job/amsterdam/lead-new-products-mga/3121/46990069888",
+   "title": "Product Owner for Savings",
+   "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864",
    "company": "ING"
   },
   {
-   "id": "https://careers.ing.com/en/job/amsterdam/tribe-lead-product-and-experience/3121/47055130112",
+   "id": "https://careers.ing.com/en/job/amsterdam/senior-product-manager-ing-wonen/3121/47196459200",
    "location": "",
-   "title": "Tribe Lead Product & Experience",
-   "url": "https://careers.ing.com/en/job/amsterdam/tribe-lead-product-and-experience/3121/47055130112",
+   "title": "Senior Product Manager ING Wonen",
+   "url": "https://careers.ing.com/en/job/amsterdam/senior-product-manager-ing-wonen/3121/47196459200",
    "company": "ING"
   }
  ],
@@ -234,7 +389,7 @@
  "baseline_sources": [],
  "baseline_items": [],
  "details_coverage": {
-  "with_text": 4,
+  "with_text": 13,
   "without_text": 0
  },
  "counts": {
@@ -243,7 +398,7 @@
   "Booking": 20,
   "Channable": 3,
   "Miro": 0,
-  "Mollie": 4,
+  "Mollie": 5,
   "Netflix": 0,
   "Tebi": 1,
   "Tiqets": 3,
@@ -252,25 +407,25 @@
   "Silverflow": 1,
   "Growy": 1,
   "Capisoft": 1,
-  "Backbase": 4,
+  "Backbase": 5,
   "Bird": 0,
   "Bolt": 2,
   "bunq": 1,
-  "Catawiki": 2,
-  "Just Eat Takeaway": 22,
-  "Lightspeed": 2,
+  "Catawiki": 1,
+  "Just Eat Takeaway": 21,
+  "Lightspeed": 3,
   "Otrium": 1,
   "Picnic": 1,
   "Sendcloud": 3,
   "Swapfiets": 1,
   "Vinted": 2,
   "Zenchef": 1,
-  "Rituals": 7,
+  "Rituals": 9,
   "EPI Company": 2,
   "Klarna": 0,
   "Chainels": 2,
   "Polarsteps": 0,
   "Holie's": 2,
-  "ING": 4
+  "ING": 2
  }
 }
