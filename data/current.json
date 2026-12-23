@@ -1,6 +1,6 @@
 {
  "Bleep": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "page-f7dba9f468c5": {
     "id": "page-f7dba9f468c5",
@@ -11,22 +11,16 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 8
+  "zero_runs": 9
  },
  "CM.com": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "2697688": {
     "id": "2697688",
     "location": "Breda, Noord-Brabant, Netherlands",
     "title": "Technical Support Specialist - Payments",
     "url": "https://jobs.cm.com/o/technical-support-specialist-payments"
-   },
-   "2765710": {
-    "id": "2765710",
-    "location": "Breda, Noord-Brabant, Netherlands",
-    "title": "Legal Counsel",
-    "url": "https://jobs.cm.com/o/legal-counsel-2"
    },
    "2787499": {
     "id": "2787499",
@@ -100,6 +94,12 @@
     "title": "Business Controller",
     "url": "https://jobs.cm.com/o/business-controller-4"
    },
+   "2886901": {
+    "id": "2886901",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "F&B Specialist",
+    "url": "https://jobs.cm.com/o/fb-specialist-4"
+   },
    "748554": {
     "id": "748554",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -111,7 +111,7 @@
   "zero_runs": 0
  },
  "Celebratix": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "page-38f9c1cb8948": {
     "id": "page-38f9c1cb8948",
@@ -122,10 +122,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 8
+  "zero_runs": 9
  },
  "Eventim": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "https://careers.eventim.nl/o/b2b-marketing-intern": {
     "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
@@ -180,7 +180,7 @@
   "zero_runs": 0
  },
  "Fastlane": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "https://www.fastlane.events/en/vacatures/customer-success-manager": {
     "id": "https://www.fastlane.events/en/vacatures/customer-success-manager",
@@ -199,7 +199,7 @@
   "zero_runs": 0
  },
  "Fever": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "4940985101": {
     "id": "4940985101",
@@ -231,30 +231,6 @@
     "title": "Partner Project Manager",
     "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4969188101"
    },
-   "5010686101": {
-    "id": "5010686101",
-    "location": "Rotterdam",
-    "title": "Digital Marketing Associate (Madrid Based)",
-    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5010686101"
-   },
-   "5010708101": {
-    "id": "5010708101",
-    "location": "Amsterdam",
-    "title": "Digital Marketing Specialist (Madrid Based)",
-    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5010708101"
-   },
-   "5011482101": {
-    "id": "5011482101",
-    "location": "The Hague",
-    "title": "Digital Marketing Associate (Madrid Based)",
-    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5011482101"
-   },
-   "5011539101": {
-    "id": "5011539101",
-    "location": "Eindhoven",
-    "title": "Digital Marketing Associate (Madrid Based)",
-    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5011539101"
-   },
    "5026480101": {
     "id": "5026480101",
     "location": "Amsterdam",
@@ -268,12 +244,18 @@
     "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5028952101"
    }
   },
-  "raw_count": 11,
+  "raw_count": 7,
   "zero_runs": 0
  },
  "Stage Entertainment": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
+   "https://www.stage-entertainment.nl/en/vacancy/group-ux-expert": {
+    "id": "https://www.stage-entertainment.nl/en/vacancy/group-ux-expert",
+    "location": "",
+    "title": "Group ux expert",
+    "url": "https://www.stage-entertainment.nl/en/vacancy/group-ux-expert"
+   },
    "https://www.stage-entertainment.nl/en/vacancy/medewerker-geluid/zendertechnicus": {
     "id": "https://www.stage-entertainment.nl/en/vacancy/medewerker-geluid/zendertechnicus",
     "location": "",
@@ -353,11 +335,11 @@
     "url": "https://www.stage-entertainment.nl/vacancy/stagiaire-sales-events-b2b-5"
    }
   },
-  "raw_count": 13,
+  "raw_count": 14,
   "zero_runs": 0
  },
  "Stager": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "internship-business-development-marketing-3": {
     "id": "internship-business-development-marketing-3",
@@ -376,7 +358,7 @@
   "zero_runs": 0
  },
  "Tixly": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "list-bd57327733a0": {
     "id": "list-bd57327733a0",
@@ -387,10 +369,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 8
+  "zero_runs": 9
  },
  "WeTicket": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
    "page-4a9947fe6c3a": {
     "id": "page-4a9947fe6c3a",
@@ -401,11 +383,17 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 8
+  "zero_runs": 9
  },
  "Weeztix": {
-  "checked_at": "2026-12-21T13:25:51+00:00",
+  "checked_at": "2026-12-23T12:35:04+00:00",
   "items": {
+   "1457140": {
+    "id": "1457140",
+    "location": "Eindhoven, Noord-Brabant, Nederland",
+    "title": "Visitor Support | Evenement industrie | Eindhoven",
+    "url": "https://weeztix.recruitee.com/o/visitor-support-evenement-industrie-eindhoven-2"
+   },
    "2220560": {
     "id": "2220560",
     "location": "Amsterdam, Noord-Holland, Nederland",
@@ -455,7 +443,7 @@
     "url": "https://weeztix.recruitee.com/o/backend-developer"
    }
   },
-  "raw_count": 8,
+  "raw_count": 9,
   "zero_runs": 0
  }
 }
