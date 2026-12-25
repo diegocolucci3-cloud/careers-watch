@@ -1,6 +1,6 @@
 {
  "Bleep": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "page-f7dba9f468c5": {
     "id": "page-f7dba9f468c5",
@@ -11,10 +11,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 9
+  "zero_runs": 10
  },
  "CM.com": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "2697688": {
     "id": "2697688",
@@ -100,6 +100,30 @@
     "title": "F&B Specialist",
     "url": "https://jobs.cm.com/o/fb-specialist-4"
    },
+   "2888886": {
+    "id": "2888886",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "Cyber Security Professional",
+    "url": "https://jobs.cm.com/o/cyber-security-professional-2"
+   },
+   "2889086": {
+    "id": "2889086",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "Trust & Certification Manager",
+    "url": "https://jobs.cm.com/o/trust-certification-manager"
+   },
+   "2889109": {
+    "id": "2889109",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "Pricing & Commercial Models Manager",
+    "url": "https://jobs.cm.com/o/pricing-commercial-models-manager"
+   },
+   "2889514": {
+    "id": "2889514",
+    "location": "Breda, Noord-Brabant, Netherlands",
+    "title": "Client Representative",
+    "url": "https://jobs.cm.com/o/client-representative-1"
+   },
    "748554": {
     "id": "748554",
     "location": "Amsterdam, Noord-Holland, Netherlands",
@@ -107,11 +131,11 @@
     "url": "https://jobs.cm.com/o/the-cmcom-talent-pool"
    }
   },
-  "raw_count": 15,
+  "raw_count": 19,
   "zero_runs": 0
  },
  "Celebratix": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "page-38f9c1cb8948": {
     "id": "page-38f9c1cb8948",
@@ -122,10 +146,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 9
+  "zero_runs": 10
  },
  "Eventim": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "https://careers.eventim.nl/o/b2b-marketing-intern": {
     "id": "https://careers.eventim.nl/o/b2b-marketing-intern",
@@ -139,6 +163,36 @@
     "title": "COÖRDINATOR FINANCIËLE ADMINISTRATIE",
     "url": "https://careers.eventim.nl/o/coordinator-financiele-administratie"
    },
+   "https://careers.eventim.nl/o/internship-digital-workplace": {
+    "id": "https://careers.eventim.nl/o/internship-digital-workplace",
+    "location": "",
+    "title": "INTERNSHIP DIGITAL WORKPLACE",
+    "url": "https://careers.eventim.nl/o/internship-digital-workplace"
+   },
+   "https://careers.eventim.nl/o/mediastage-business-development": {
+    "id": "https://careers.eventim.nl/o/mediastage-business-development",
+    "location": "",
+    "title": "MEDIASTAGE BUSINESS DEVELOPMENT",
+    "url": "https://careers.eventim.nl/o/mediastage-business-development"
+   },
+   "https://careers.eventim.nl/o/mediastage-client-success-management": {
+    "id": "https://careers.eventim.nl/o/mediastage-client-success-management",
+    "location": "",
+    "title": "MEDIASTAGE CLIENT SUCCESS MANAGEMENT",
+    "url": "https://careers.eventim.nl/o/mediastage-client-success-management"
+   },
+   "https://careers.eventim.nl/o/mediastage-event-operations": {
+    "id": "https://careers.eventim.nl/o/mediastage-event-operations",
+    "location": "",
+    "title": "MEDIASTAGE EVENT OPERATIONS",
+    "url": "https://careers.eventim.nl/o/mediastage-event-operations"
+   },
+   "https://careers.eventim.nl/o/mediastage-office-facility-management": {
+    "id": "https://careers.eventim.nl/o/mediastage-office-facility-management",
+    "location": "",
+    "title": "MEDIASTAGE OFFICE & FACILITY MANAGEMENT",
+    "url": "https://careers.eventim.nl/o/mediastage-office-facility-management"
+   },
    "https://careers.eventim.nl/o/meewerkstage-human-resources-recruitment": {
     "id": "https://careers.eventim.nl/o/meewerkstage-human-resources-recruitment",
     "location": "",
@@ -150,37 +204,13 @@
     "location": "",
     "title": "OPEN APPLICATION FOR OUR TALENT POOL",
     "url": "https://careers.eventim.nl/o/open-application-for-our-talent-pool"
-   },
-   "https://careers.eventim.nl/o/stage-client-success-management": {
-    "id": "https://careers.eventim.nl/o/stage-client-success-management",
-    "location": "",
-    "title": "STAGE CLIENT SUCCESS MANAGEMENT",
-    "url": "https://careers.eventim.nl/o/stage-client-success-management"
-   },
-   "https://careers.eventim.nl/o/stage-event-operations": {
-    "id": "https://careers.eventim.nl/o/stage-event-operations",
-    "location": "",
-    "title": "STAGE EVENT OPERATIONS",
-    "url": "https://careers.eventim.nl/o/stage-event-operations"
-   },
-   "https://careers.eventim.nl/o/stage-office-facility-management": {
-    "id": "https://careers.eventim.nl/o/stage-office-facility-management",
-    "location": "",
-    "title": "STAGE OFFICE & FACILITY MANAGEMENT",
-    "url": "https://careers.eventim.nl/o/stage-office-facility-management"
-   },
-   "https://careers.eventim.nl/o/workplace-it-facilities-intern": {
-    "id": "https://careers.eventim.nl/o/workplace-it-facilities-intern",
-    "location": "",
-    "title": "WORKPLACE IT & FACILITIES INTERN",
-    "url": "https://careers.eventim.nl/o/workplace-it-facilities-intern"
    }
   },
-  "raw_count": 8,
+  "raw_count": 9,
   "zero_runs": 0
  },
  "Fastlane": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "https://www.fastlane.events/en/vacatures/customer-success-manager": {
     "id": "https://www.fastlane.events/en/vacatures/customer-success-manager",
@@ -199,7 +229,7 @@
   "zero_runs": 0
  },
  "Fever": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "4940985101": {
     "id": "4940985101",
@@ -242,13 +272,37 @@
     "location": "Amsterdam",
     "title": "Lead Partner Project Manager",
     "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5028952101"
+   },
+   "5088208101": {
+    "id": "5088208101",
+    "location": "Amsterdam",
+    "title": "Marketing Strategy Associate (Madrid based)",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088208101"
+   },
+   "5088211101": {
+    "id": "5088211101",
+    "location": "Rotterdam",
+    "title": "Marketing Strategy Associate (Madrid based)",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088211101"
+   },
+   "5088614101": {
+    "id": "5088614101",
+    "location": "Eindhoven",
+    "title": "Marketing Strategy Associate (Madrid based)",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088614101"
+   },
+   "5088654101": {
+    "id": "5088654101",
+    "location": "The Hague",
+    "title": "Marketing Strategy Associate (Madrid based)",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088654101"
    }
   },
-  "raw_count": 7,
+  "raw_count": 11,
   "zero_runs": 0
  },
  "Stage Entertainment": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "https://www.stage-entertainment.nl/en/vacancy/group-ux-expert": {
     "id": "https://www.stage-entertainment.nl/en/vacancy/group-ux-expert",
@@ -339,7 +393,7 @@
   "zero_runs": 0
  },
  "Stager": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "internship-business-development-marketing-3": {
     "id": "internship-business-development-marketing-3",
@@ -358,7 +412,7 @@
   "zero_runs": 0
  },
  "Tixly": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "list-bd57327733a0": {
     "id": "list-bd57327733a0",
@@ -369,10 +423,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 9
+  "zero_runs": 10
  },
  "WeTicket": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "page-4a9947fe6c3a": {
     "id": "page-4a9947fe6c3a",
@@ -383,10 +437,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 9
+  "zero_runs": 10
  },
  "Weeztix": {
-  "checked_at": "2026-12-23T12:35:04+00:00",
+  "checked_at": "2026-12-25T12:30:33+00:00",
   "items": {
    "1457140": {
     "id": "1457140",
