@@ -1,7 +1,7 @@
 {
  "Adyen": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
-  "feed_total": 194,
+  "checked_at": "2026-12-28T11:10:34+00:00",
+  "feed_total": 197,
   "items": {
    "8045868": {
     "id": "8045868",
@@ -51,6 +51,12 @@
     "title": "Senior CDD Risk Analyst, Reviews",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8274233"
    },
+   "8281712": {
+    "id": "8281712",
+    "location": "Amsterdam",
+    "title": "Senior Product Manager, AML",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8281712"
+   },
    "8285367": {
     "id": "8285367",
     "location": "Amsterdam",
@@ -93,11 +99,11 @@
     "title": "Strategy and Program Manager, Global Operations",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8360175"
    },
-   "8437592": {
-    "id": "8437592",
+   "8396282": {
+    "id": "8396282",
     "location": "Amsterdam",
-    "title": "Senior Program Manager, Change & Integration",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8437592"
+    "title": "Principal Product Manager - Data Foundations",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282"
    },
    "8447135": {
     "id": "8447135",
@@ -105,17 +111,23 @@
     "title": "Senior Payments Partnerships Manager - Mastercard",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8447135"
    },
-   "8456320": {
-    "id": "8456320",
+   "8456758": {
+    "id": "8456758",
     "location": "Amsterdam",
-    "title": "HR Business Partner - Operations",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8456320"
+    "title": "Associate Payment Risk Operations Analyst",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8456758"
    },
    "8456946": {
     "id": "8456946",
     "location": "Amsterdam",
     "title": "Senior HR Business Partner - Technology",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8456946"
+   },
+   "8476636": {
+    "id": "8476636",
+    "location": "Amsterdam",
+    "title": "Senior Product Manager - Risk Capabilities Engine",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8476636"
    },
    "8505924": {
     "id": "8505924",
@@ -124,11 +136,11 @@
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8505924"
    }
   },
-  "raw_count": 54,
+  "raw_count": 57,
   "zero_runs": 0
  },
  "Backbase": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://www.backbase.com/careers/jobs/7297927-senior-partnerships-manager": {
     "id": "https://www.backbase.com/careers/jobs/7297927-senior-partnerships-manager",
@@ -171,13 +183,13 @@
   "zero_runs": 0
  },
  "Bird": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {},
   "raw_count": 4,
   "zero_runs": 0
  },
  "Bol": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "feed_total": 32,
   "items": {
    "8230359002": {
@@ -221,7 +233,7 @@
   "zero_runs": 0
  },
  "Bolt": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://bolt.eu/en/careers/positions/0a36e5f1-1474-4d51-bddf-575f2d0f69f8": {
     "id": "https://bolt.eu/en/careers/positions/0a36e5f1-1474-4d51-bddf-575f2d0f69f8",
@@ -367,7 +379,7 @@
   "zero_runs": 0
  },
  "Capisoft": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://capisoft.nl/careers/projectmanager-marketing": {
     "id": "https://capisoft.nl/careers/projectmanager-marketing",
@@ -380,7 +392,7 @@
   "zero_runs": 0
  },
  "Catawiki": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://catawiki.careers/vacancies/senior-director-people-operations-and-facilities-netherlands-3533168-8164032": {
     "id": "https://catawiki.careers/vacancies/senior-director-people-operations-and-facilities-netherlands-3533168-8164032",
@@ -393,7 +405,7 @@
   "zero_runs": 0
  },
  "Chainels": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://chainels.factorial.com/job_posting/partnership-manager-real-estate-technology-ecosystem-340470": {
     "id": "https://chainels.factorial.com/job_posting/partnership-manager-real-estate-technology-ecosystem-340470",
@@ -414,11 +426,11 @@
     "url": "https://chainels.factorial.com/job_posting/solutions-engineer-327318"
    }
   },
-  "raw_count": 4,
+  "raw_count": 5,
   "zero_runs": 0
  },
  "Channable": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "2770498": {
     "id": "2770498",
@@ -443,7 +455,7 @@
   "zero_runs": 0
  },
  "EPI Company": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://careers.epicompany.eu/jobs/8151895-b2b-partner-operations-specialist-fintech-payments-remote-first": {
     "id": "https://careers.epicompany.eu/jobs/8151895-b2b-partner-operations-specialist-fintech-payments-remote-first",
@@ -462,7 +474,7 @@
   "zero_runs": 0
  },
  "Growy": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "2840599": {
     "id": "2840599",
@@ -475,7 +487,7 @@
   "zero_runs": 0
  },
  "Holie's": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://holies.jobs.personio.com/job/2279616": {
     "id": "https://holies.jobs.personio.com/job/2279616",
@@ -494,7 +506,7 @@
   "zero_runs": 0
  },
  "ING": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://careers.ing.com/en/job/amsterdam/product-domain-lead-payments/3121/47202475584": {
     "id": "https://careers.ing.com/en/job/amsterdam/product-domain-lead-payments/3121/47202475584",
@@ -519,7 +531,7 @@
   "zero_runs": 0
  },
  "Just Eat Takeaway": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://careers.justeattakeaway.com/global/en/job/R_051567/Operations-Manager-BeLux": {
     "id": "https://careers.justeattakeaway.com/global/en/job/R_051567/Operations-Manager-BeLux",
@@ -666,17 +678,17 @@
     "url": "https://careers.justeattakeaway.com/global/en/job/R_054656/Event-Operations-Coordinator"
    }
   },
-  "raw_count": 138,
+  "raw_count": 137,
   "zero_runs": 0
  },
  "Klarna": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {},
   "raw_count": 2,
   "zero_runs": 0
  },
  "Lightspeed": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://www.lightspeedhq.com/careers/job/senior-partner-development-manager-hospitality-partnerships/5b6a8237-9f59-4046-a726-9f2363059e9b": {
     "id": "https://www.lightspeedhq.com/careers/job/senior-partner-development-manager-hospitality-partnerships/5b6a8237-9f59-4046-a726-9f2363059e9b",
@@ -701,14 +713,14 @@
   "zero_runs": 0
  },
  "Miro": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "feed_total": 10,
   "items": {},
   "raw_count": 0,
   "zero_runs": 0
  },
  "Mollie": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "feed_total": 38,
   "items": {
    "2370d8bb-396a-428b-b4c7-b43296f1870b": {
@@ -740,20 +752,20 @@
   "zero_runs": 0
  },
  "Netflix": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {},
   "raw_count": 6,
   "zero_runs": 0
  },
  "Notion": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "feed_total": 174,
   "items": {},
   "raw_count": 0,
   "zero_runs": 0
  },
  "Otrium": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "list-cd089d9bc57c": {
     "id": "list-cd089d9bc57c",
@@ -764,10 +776,10 @@
    }
   },
   "raw_count": 1,
-  "zero_runs": 11
+  "zero_runs": 12
  },
  "Picnic": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands": {
     "id": "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands",
@@ -780,7 +792,7 @@
   "zero_runs": 0
  },
  "Polarsteps": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {},
   "raw_count": 8,
   "zero_runs": 0
@@ -853,8 +865,14 @@
   "zero_runs": 0
  },
  "Sendcloud": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
+   "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management": {
+    "id": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management",
+    "location": "Product · Eindhoven HQ · Hybrid",
+    "title": "Jr. Product Manager (Carrier Management)",
+    "url": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management"
+   },
    "https://jobs.sendcloud.com/jobs/8897931-customer-success-manager-france": {
     "id": "https://jobs.sendcloud.com/jobs/8897931-customer-success-manager-france",
     "location": "Customer Success · Eindhoven HQ · Hybrid",
@@ -878,7 +896,7 @@
   "zero_runs": 0
  },
  "Silverflow": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "feed_total": 3,
   "items": {
    "2504366": {
@@ -892,7 +910,7 @@
   "zero_runs": 0
  },
  "Swapfiets": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://jobs.swapfiets.com/jobs/35442641488235": {
     "id": "https://jobs.swapfiets.com/jobs/35442641488235",
@@ -905,7 +923,7 @@
   "zero_runs": 0
  },
  "Tebi": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "feed_total": 30,
   "items": {
    "5ced1bab-fcbb-4506-afd8-d6b4ef46d5d5": {
@@ -919,7 +937,7 @@
   "zero_runs": 0
  },
  "Tiqets": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "financial-strategy-analyst-3": {
     "id": "financial-strategy-analyst-3",
@@ -944,7 +962,7 @@
   "zero_runs": 0
  },
  "Vinted": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://careers.vinted.com/jobs/j/4429199101": {
     "id": "https://careers.vinted.com/jobs/j/4429199101",
@@ -965,11 +983,11 @@
     "url": "https://careers.vinted.com/jobs/j/5079680101"
    }
   },
-  "raw_count": 20,
+  "raw_count": 22,
   "zero_runs": 0
  },
  "Woolsocks": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "junior-operations-specialist": {
     "id": "junior-operations-specialist",
@@ -988,21 +1006,21 @@
   "zero_runs": 0
  },
  "Zenchef": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
-   "page-5ce6300482dd": {
-    "id": "page-5ce6300482dd",
+   "page-79f517f558d6": {
+    "id": "page-79f517f558d6",
     "location": "",
-    "snippet": "Product\nSolutions\nResources\nLogin\nPricing\nBook a demo\nEN\nBuild your career in Hospitality Tech\nYou are one of us if you care about sharing the joy of good food. If you are generous with your help and honest in your feedback. If you are always learning, and you move with momentum. Are you the friend who makes the dinner reservation and chooses the wine? Then you are home with us.\nOur values\nHOSPITALITY AT HEART\nBETTER TOGETHER\nPROGRESS OVER PERFECTION\nHOSPITALITY AT HEART\nWe have an appetite for the hospitality industry. We are always looking to do things bigger, better, and smarter for our restaurants and for each other.\nThe hospitality connection\nlives beyond frontiers\nCome explore our kitchens and meet the team behind the work.\nAmsterdam\nAntwerp\nBrussels\nParis\nBerlin\nLisbon\nRemote\nCurrent job openings\nExplore open roles across Zenchef and CoverManager. Let’s find out where you fit in.\nNo Jobs found.\nDISCOVER LIFE\nAT ZENCHEF\nKNOWLEDGE SHARING\nGREAT LUNCHES\nTEAM PORTUGAL\nCELEBRATE SUCCESS\nFUN AFTER WORK\nSTAY UP TO DATE\nCOMPANY\nWho we are\nJoin us\nWE ARE HIRING\nZenchef reviews\nContact us\nPRODUCT\nReserve\nPay\nConnect\nPromote\nInsights\nAI\nNEW\nIntegrations\nZenchef App\nFind a restaurant\nBUILT FOR YOUR RESTAURANT\nRestaurant owners\nRestaurant groups\nOperations & floor staff\nSOLUTIONS\nReduce no-shows\nFill last-minute tables\nGet more positive reviews\nBoost online visibility\nDigital menu\nWaitlist\nOPENING A RESTAURANT\nRUNNING A RESTAURANT\nRESOURCES\nBlog\nProduct videos\nCustomer stories\nROI calculator\nZenchef widget\nHelp Center\nRelease Notes\nSWITCH TO ZENCHEF\nFrom GuestPlan\nFrom TheFork\nFrom OpenTable\n© 2026 Zenchef SAS\nGeneral Terms of Use\nLegal Notice\nData protection policy\nCookie Policy",
+    "snippet": "Product\nSolutions\nResources\nLogin\nPricing\nBook a demo\nEN\nBuild your career in Hospitality Tech\nYou are one of us if you care about sharing the joy of good food. If you are generous with your help and honest in your feedback. If you are always learning, and you move with momentum. Are you the friend who makes the dinner reservation and chooses the wine? Then you are home with us.\nOur values\nHOSPITALITY AT HEART\nBETTER TOGETHER\nPROGRESS OVER PERFECTION\nHOSPITALITY AT HEART\nWe have an appetite for the hospitality industry. We are always looking to do things bigger, better, and smarter for our restaurants and for each other.\nThe hospitality connection\nlives beyond frontiers\nCome explore our kitchens and meet the team behind the work.\nAmsterdam\nAntwerp\nBrussels\nParis\nBerlin\nLisbon\nRemote\nCurrent job openings\nExplore open roles across Zenchef and CoverManager. Let’s find out where you fit in.\nBelgium, Hainaut, Hainaut\nField Sales - Belgium\nBelgium, Hainaut, Hainaut\nDISCOVER LIFE\nAT ZENCHEF\nKNOWLEDGE SHARING\nGREAT LUNCHES\nTEAM PORTUGAL\nCELEBRATE SUCCESS\nFUN AFTER WORK\nSTAY UP TO DATE\nCOMPANY\nWho we are\nJoin us\nWE ARE HIRING\nZenchef reviews\nContact us\nPRODUCT\nReserve\nPay\nConnect\nPromote\nInsights\nAI\nNEW\nIntegrations\nZenchef App\nFind a restaurant\nBUILT FOR YOUR RESTAURANT\nRestaurant owners\nRestaurant groups\nOperations & floor staff\nSOLUTIONS\nReduce no-shows\nFill last-minute tables\nGet more positive reviews\nBoost online visibility\nDigital menu\nWaitlist\nOPENING A RESTAURANT\nRUNNING A RESTAURANT\nRESOURCES\nBlog\nProduct videos\nCustomer stories\nROI calculator\nZenchef widget\nHelp Center\nRelease Notes\nSWITCH TO ZENCHEF\nFrom GuestPlan\nFrom TheFork\nFrom OpenTable\n© 2026 Zenchef SAS\nGeneral Terms of Use\nLegal Notice\nData protection policy\nCookie Policy",
     "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
     "url": "https://www.zenchef.com/join-us"
    }
   },
   "raw_count": 1,
-  "zero_runs": 11
+  "zero_runs": 12
  },
  "bunq": {
-  "checked_at": "2026-12-25T12:52:02+00:00",
+  "checked_at": "2026-12-28T11:10:34+00:00",
   "items": {
    "https://careers.bunq.com/positions/product-owner-reporting": {
     "id": "https://careers.bunq.com/positions/product-owner-reporting",

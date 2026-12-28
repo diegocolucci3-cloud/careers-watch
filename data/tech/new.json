@@ -1,10 +1,10 @@
 {
- "run_at": "2026-12-25T12:52:02+00:00",
+ "run_at": "2026-12-28T11:10:34+00:00",
  "new": [
   {
-   "id": "8437592",
-   "title": "Senior Program Manager, Change & Integration",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8437592",
+   "id": "8456758",
+   "title": "Associate Payment Risk Operations Analyst",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8456758",
    "location": "Amsterdam",
    "company": "Adyen",
    "details": {
@@ -14,291 +14,163 @@
     "dutch": "not mentioned",
     "dutch_evidence": "",
     "years": [
-     "es are achieved. Who you are You have 7+ years of experience leading in-house change m"
+     "ract. Who you are Analyst : You have 1+ years of experience in a fast-paced environme"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "associate",
+    "page_says_filled": false,
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.\n Associate Payment Risk Operations Analyst \n We are looking for an Associate Analyst to join our Payments Risk Operations team. This role is ideal for professio [...] requirements with a customer-centric mindset.\n In this role you will be contributing to our sustainable business growth, ensuring that both Adyen and its customers remain aligned with Payment Networks’ (Visa, Mastercard, American Express) regulations and our internal risk appetite. You will act as a partner to our global customers, educating them on compliance landscapes while proactively identifying and mitigating emerging threats across the full payment ecosystem. In addition, you will partner closely with our internal Compliance, Sales, Account Management, Product and Partnership teams to optimize internal processes and develop scalable solutions that protect our portfolio. By translating complex requirements into actionable strategies, you will be responsible for mitigating non-compliance losses and driving operational excellence at scale.\n The ideal candidate possesses a strong analytical skillset, the capacity to execute on cross-functional projects, and the ability to scale operations in a fast-paced environment.\n What You’ll Do \n Acquiring & Issuing Exposure: Work across both the acquiring and issuing domains, applying network rules and risk principles holistically to support end-to-end payment flows and ensure consistent compliance across the full transaction lifecycle.\n Risk & Compliance Ownership: Take ownership of risk mitigation by championing a proactive risk culture within the first line of defense. You will achieve this through consistent engagement, training, and cross-functional collaboration.\n Industry Expertise: Stay up to date on Payment Network requirements and Adyen’s product evolution. You will translate these updates into operational strategies an"
+   }
+  },
+  {
+   "id": "8396282",
+   "title": "Principal Product Manager - Data Foundations",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
+   "location": "Amsterdam",
+   "company": "Adyen",
+   "details": {
+    "location": "Amsterdam",
+    "abroad": false,
+    "work_mode": "",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "plans and ships. Who you are You have 7+ years in product, with several leading data p"
+    ],
+    "sql": false,
+    "api": false,
+    "python": false,
+    "seniority": "principal",
+    "page_says_filled": false,
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The role \n Adyen runs payments, data, and financial products for businesses like Meta, Uber, H&M, and Microsoft, all on one platform. For two decades, that pl [...] Who you are \nYou have 7+ years in product, with several leading data platform or data infrastructure products at a global tech company.\nYou have worked at the scale where one standard touches hundreds of teams, and you made it stick.\nYou have changed the minds of senior leaders who did not report to you. Your narrative moved VPs.\nYou know modern data practice deeply: data mesh, contracts, semantic layers, catalogues, lineage, quality. You know when each one helps and when it is overhead.\nYou think in systems. You know where central control pays off, and where it slows everyone down.\nYou treat engineers, analysts, and AI models as customers, and data as a product.\nYou write and speak plainly, to engineers and executives alike.\nAmbiguity energizes you. You would rather build the playbook than follow one.\n Where you will work \n This role is based in Amsterdam, working closely with the Data Foundations lead and engineering leaders in Amsterdam and San Francisco. We are office-first and value working in person.\n Add the standard Adyen closing sections here: Diversity, Equity and Inclusion, What's next, and the equal opportunity statement. \n Diversity, Equity, and Inclusion at Adyen \n We actively seek different perspectives to sharpen our ideas. Our unique culture is a product of our diverse backgrounds and experiences. No matter who you are or where you’re from, you’re welcome to be your true self at Adyen. \n If you need accommodations or support during the recruitment process to perform at your best, you’ll have the opportunity to let our team know in your application. We encourage people from all backgrounds and abilities to apply. \n What’s next? \n Ensuring a smooth and enjo"
+   }
+  },
+  {
+   "id": "8281712",
+   "title": "Senior Product Manager, AML",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8281712",
+   "location": "Amsterdam",
+   "company": "Adyen",
+   "details": {
+    "location": "Amsterdam",
+    "abroad": false,
+    "work_mode": "remote",
+    "dutch": "not mentioned",
+    "dutch_evidence": "",
+    "years": [
+     "he roadmap. Who you are: Experience: 8+ years of Product Management experience buildi",
+     "t-growing tech or fintech environments. 2+ years of experience in AML, fraud detection o"
     ],
     "sql": false,
     "api": false,
     "python": false,
     "seniority": "senior",
     "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The role \n Adyen is looking for a Senior Program Manager, Change & Integration to join the Global Strategy & Execution team and lead the change management asp [...] Who you are \nYou have 7+ years of experience leading in-house change management or organizational transformation in a large-scale organization.\nYou have hands-on experience with M&A integration or comparable large-scale organizational change.\nYou have strong program management skills: planning, identifying and managing risks, and coordinating activities across multiple workstreams.\nYou work well in ambiguity. You set direction, make decisions and bring teams along when the problem, the owner or the answer isn't fully defined.\nYou have a track record of working across functions and influencing stakeholders at all levels, including senior leadership.\nYou communicate clearly and manage stakeholders well.\nYou're comfortable moving between strategic discussions and the operational detail that makes plans work in practice.\n Our Diversity, Equity and Inclusion commitments \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. \n Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! \n What’s next? \n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview "
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The opportunity: \n We are seeking a Senior Product Manager to lead our Anti-Money Laundering (AML) detection product within Identity & Risk Intelligence. Fina [...] Who you are: \n Experience: 8+ years of Product Management experience building ML-driven, high-scale products in fast-growing tech or fintech environments. 2+ years of experience in AML, fraud detection or financial crime.\n ML Product Expertise: Proven track record of owning and scaling ML-driven products such as detection, scoring or risk models. Comfortable going deep with Data Scientists on model performance, evaluation and trade-offs.\n Regulated Environment: Experience building products in highly regulated environments such as payments, banking or fintech, with a solid understanding of how regulation shapes product decisions.\n Stakeholder Management: Strong influence with senior and opinionated stakeholders, especially Compliance, Legal and Risk. Able to hold a position, explain the reasoning and keep their trust.\n Decision-Making: Clear, data-driven trade-offs and the confidence to say no. Comfortable owning outcomes without a single clean success metric.\n Ownership: Highly autonomous and accountable, able to take an agreed strategy and drive it through execution.\n Diversity, Equity, and Inclusion at Adyen \n We actively seek different perspectives to sharpen our ideas. Our unique culture is a product of our diverse backgrounds and experiences. No matter who you are or where you’re from, you’re welcome to be your true self at Adyen. \n If you need accommodations or support during the recruitment process to perform at your best, you’ll have the opportunity to let our team know in your application. We encourage people from all backgrounds and abilities to apply. \n What’s next? \n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to"
    }
   },
   {
-   "id": "https://www.backbase.com/careers/jobs/8420502-senior-product-manager",
-   "title": "Senior Product Manager",
-   "url": "https://www.backbase.com/careers/jobs/8420502-senior-product-manager",
-   "location": "PRODUCT & PLATFORM · HYDERABAD",
-   "company": "Backbase",
+   "id": "8476636",
+   "title": "Senior Product Manager - Risk Capabilities Engine",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8476636",
+   "location": "Amsterdam",
+   "company": "Adyen",
    "details": {
-    "location": "Hyderabad, IN",
-    "abroad": true,
+    "location": "Amsterdam",
+    "abroad": false,
     "work_mode": "",
     "dutch": "not mentioned",
     "dutch_evidence": "",
     "years": [
-     ", and why. ● B2B Product Track Record: 10+ years in software technology with at least 5",
-     "rs in software technology with at least 5 years of product management experience within"
+     "d direction. Who you are: Experience: 8+ years of Product Management experience buildi"
     ],
     "sql": false,
     "api": true,
     "python": false,
     "seniority": "senior",
     "page_says_filled": false,
-    "text": "At Backbase, we are redefining how banks deliver seamless digital experiences. Open Banking & Finance is how Financial Institutions turn regulatory obligations into ecosystem advantage: exposing secure APIs to third parties, monetising premium data and services, and distributing banking products into non-banking brands. Across Backbase’s Engagement Banking Platform, your domain sits at the intersection of consent, payments, identity, and partner-facing API infrastructure, powering AIS, PIS, Confirmation of Funds, and the path from compliance into Connected Banking, API Banking, and Embedded / Open Finance.\n As the Senior Product Manager for Open Banking & Finance, you will lead the vision, strategy, and execution of this domain. You will shape a multi-year product narrative spanning three  [...] requirements and consumer / corporate UX, designing frictionless AIS account selection, PIS authorisation, consent dashboards, and multi-entity / fiduciary-ready experiences that reduce drop-off without weakening compliance.\n● Lead Modern Squad Execution: Lead product discovery and delivery for the Open Banking & Finance squad in Hyderabad, moving away from outdated scrum frameworks in favor of dynamic feature-based cells/pods and AI co-workers that automate ticket refinement, user story generation, and baseline designs from scheme specifications.\n● Partner with Engineering Leadership: Form a tight, two-in-a-box leadership unit with the Engineering Technical Lead (ETL). While the ETL orchestrates technical solution design and delivery, you own product discovery, strategic prioritization, commercial feedback loops from Sales/Delivery, and the narrative of what gets built, for whom, and why.\n ● B2B Product Track Record: 10+ years in software technology with at least 5 years of product management experience within a commercial B2B product development environment (fintech, enterprise SaaS, open banking platforms, or digital banking).\n● Ruthless Prioritizer with Frontline Commercial Grit: Experience supporting sales pursuits, handling bank architecture / CISO / compliance pushback, and translating regulatory mandates and partner demands into standard, scalable SaaS capabilities rather than one-off project builds.\n● Open Banking / Open Finance Domain Depth: Strong expertise across ASPSP and TPP landscapes: AIS, PIS, Confirmation of Funds, consent lifecycle, and SCA - plus working fluency with UK Open Banking (OBL), Berlin Group XS2A / openFinance and PSD2/PSD3/PSR (EU), and FDX"
+    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The opportunity: \n Every time an Adyen customer wants to accept a payment, send a payout, issue a card or open a bank account, a single question gets answered [...] requirements without disrupting a single customer's experience.\n This is a rare product to own. It sits at the intersection of regulation, risk and platform engineering, it touches every product Adyen offers, and its decisions are felt by customers and by regulators alike.\n Regulation is moving to continuous compliance . New European AML rules push the industry from point-in-time reviews to event-driven, perpetual KYC. The engine is how Adyen turns that shift into a smooth experience for customers.\n You will work with a team of software engineers, data engineers. You collaborate closely with Compliance, merchant Operations and the product teams across Adyen.\n What you'll do:\n Vision & Strategy: Set the long-term vision for the Capabilities Engine as the single, trusted answer to what a customer is allowed to do on Adyen, and turn it into a clear roadmap built around a few outcomes that matter.\n Alignment with Adyen's Goals: Connect the direction of the platform to what Adyen is trying to achieve: enabling safe, sustainable growth, scaling without becoming a bottleneck, and staying ahead of regulation. Make the trade-offs between growth, compliance and customer experience explicit, and prioritize accordingly.\n Direction Across Risk & Product Domains: Define the principles for how risk domains, processes and products contribute to and rely on capability decisions, so customers always get one consistent answer and every decision is explainable, with clear causality.\n Regulation as an Advantage: Anticipate regulatory change and shape the platform so that new requirements reach customers with minimal friction. Partner with Compliance to turn regulatory direction into product d"
    }
   },
   {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_053821/Delivery-Operations-Manager",
-   "title": "Delivery Operations Manager",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_053821/Delivery-Operations-Manager",
-   "location": "",
-   "company": "Just Eat Takeaway",
-   "details": {
-    "location": "Brussels, Belgium",
-    "abroad": true,
-    "work_mode": "",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     ", Statistics Applicant requirements 3+ years experience with data and analysis tools"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Role Overview \n The Delivery Operations Manager is accountable for achieving network KPI & budget targets within the Belgium Market. You will be expected to investigate the root cause of issues & trends to identify, and ultimately implement, opportunities for improvement and optimization. You will need to influence stakeholders across the business to achieve your desired outcomes, while functional SMEs will support you with global best practices. In addition to the day-to-day operations of the network, you will be asked to propose, analyse and lead experiments to improve outcomes and occasionally support logistics projects. \n You are someone who can simultaneously understand a broad set of logistics problems while having the ability to gain deep expertise on a number of technical areas. Yo [...] you bring to the table? \n High-level of comfort using data and analysis tools to derive actionable insights \n Ability to be simultaneously detailed-oriented while keeping the bigger picture in mind. You can get in the weeds and operate at the lowest level of detail, but can think long-term. \n Passion for driving positive results with a bias for action \n Ability to balance informed decision-making with critical-thinking with an “owners mindset” \n Fast-learner across a breadth of complex, sometimes technical, network tools. \n Passionate about the courier, customer and partner experience \n Excellent stakeholder management skills - proven ability to drive results in areas that aren't in your immediate responsibility. Ability to manage up and challenge the status quo. \n Strong communication skills to influence key (senior) stakeholders \n Willingness to “roll up your sleeves” and work in the details; you thrive in a fast-paced work environment because rapid change and learning is exciting to you. \n Bachelor's Degree or equivalent work experience in quantitative fields such as Business, Engineering, Operations, Technology, Statistics \n Applicant requirements \n 3+ years experience with data and analysis tools \n Experience & proven success in a budget-ownership role (incl. forecasting functions) \n Track record of driving operational targets, ideally in a digital-first environment \n Willing to work outside of regular business hours on an exception basis (e.g. during a crisis)"
-   }
-  },
-  {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_053945/Senior-Product-Analyst",
-   "title": "Senior Product Analyst",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_053945/Senior-Product-Analyst",
-   "location": "",
-   "company": "Just Eat Takeaway",
-   "details": {
-    "location": "Berlin, Germany",
-    "abroad": true,
-    "work_mode": "",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [],
-    "sql": true,
-    "api": false,
-    "python": true,
-    "seniority": "senior",
-    "page_says_filled": false,
-    "text": "Position: Senior Product Analyst (Courier Analytics & Experimentation) \n Department: Product Analytics / Logistics \n Location: Berlin, Amsterdam or London \n Ready for a challenge? \n Then Just Eat Takeaway.com might be the place for you. We’re a leading global online delivery platform, and our vision is to empower everyday convenience. \n Whether it’s a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe. \n About this role \n Are you a strategic thinker with a passion for optimizing the \"last mile\" of logistics? Do you look at a courier’s mobile workflow and immediately envision the event-tracking architecture required to stream [...] who you are, what you look like, who you love, or where you are from, you can find your place at Just Eat Takeaway.com. We’re committed to creating an inclusive culture, encouraging diversity of people and thinking, in which all employees feel they truly belong and can bring their most colourful selves to work every day. \n What else is cooking? \n Want to know more about our JETers, culture or company? Have a look at our career site where you can find people's stories, blogs, podcasts and more JET morsels. \n Are you ready to take your seat? Apply now! \n #LI-CA1"
-   }
-  },
-  {
-   "id": "https://careers.justeattakeaway.com/global/en/job/R_054642/Head-of-Global-Marketing-Operations-maternity-cover-1-year-fixed-term-contract",
-   "title": "Head of Global Marketing Operations (maternity cover 1 year fixed term contract)",
-   "url": "https://careers.justeattakeaway.com/global/en/job/R_054642/Head-of-Global-Marketing-Operations-maternity-cover-1-year-fixed-term-contract",
-   "location": "",
-   "company": "Just Eat Takeaway",
-   "details": {
-    "location": "London, United Kingdom",
-    "abroad": true,
-    "work_mode": "",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "head",
-    "page_says_filled": false,
-    "text": "Maternity cover (1-year fixed-term contract) from the 8th of February 2027 \nLocation: London or Amsterdam \nReady for a challenge?\n Then Just Eat Takeaway.com might be the place for you. We’re a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it’s a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe.\n About this role \n Ready to shape how 450+ marketers plan, execute, and operate globally? As our Head of Global Marketing Operations (Maternity Cover), you will own the strategic architecture of our marketing ecosystem—from planning workflows to agentic Artificial Intelligence ( [...] you bring to the team? \n Background guiding marketing operations, programme management, or transformation within a fast-paced, global tech environment. \n Systems-thinking mindset, able to hold a complex operating model together and make decisions that elevate the whole function. \n Comfort navigating ambiguity and evolving structures, providing clear direction to teams without defaulting to rigid processes. \n Ability to build trust quickly and influence senior leaders, including Chief Technology Officer (CTO) and Vice President (VP) level partners. \n People-first leadership style, empowering teams through change while fostering collaboration and resilience. \n Affinity for marketing technology, automation programmes, or agentic AI, serving as a credible partner to technical specialists. \n Commercial acumen paired with change management skills to drive widespread adoption across global teams.\n At JET, this is how we play \n Our teams forge connections internally and work with some of the best-known brands on the planet, giving us truly international impact in a dynamic environment.\n Being the best at what we do isn’t just about delivering on our strategy. It's a competition for something incredibly valuable – our customers' choice. Every time a customer decides where to order, they're picking a side.\n At the heart of the JET Customer League are our values and behaviours. They guide every interaction, every decision, every innovation. These are the actions we need to perform consistently and brilliantly, to surpass the competition and earn our customers’ loyalty, again and again.\n Fun, fast-paced and supportive, the JET culture is about movement, growth, helping one another to"
-   }
-  },
-  {
-   "id": "https://jobs.sendcloud.com/jobs/8944521-partner-manager-france",
-   "title": "Partner Manager France",
-   "url": "https://jobs.sendcloud.com/jobs/8944521-partner-manager-france",
-   "location": "Partnerships · Paris, France - Remote · Fully Remote",
-   "company": "Sendcloud",
-   "details": {
-    "location": "Paris, FR (remote)",
-    "abroad": true,
-    "work_mode": "remote",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "lish, written and spoken. A minimum of 2 years of Experience in partnerships, channel",
-     "cal Benefits - 4 weeks fully paid every 3 years 🏡 Home Benefits - Fully remote functi"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "📍Located in Paris, France - Remote | 🗓️ 40hrs per week\n 🚀 This is what you tell people at parties \n We didn't become Europe's leading e-commerce shipping platform by playing it safe. Sendcloud powers 30,000+ online retailers, marketplaces, and fulfillment companies. Helping them ship smarter, grow faster, and actually get shit done for their customers. Boring logistics? Not here. We're building the platform that solves shipping, at scale, globally! \n Over the past year, we've worked hard to take France to the next level, and we're proud that it's now one of our top markets. Part of that growth comes via our partners: the agencies, system integrators, integrations and e-commerce platforms that customers already trust. Your job is to find the partners who can help us grow in France and make  [...] What you bring to the table \n Personally \n You're commercially driven, and you know a good relationship only counts if it turns into revenue. \n You thrive on autonomy. You know which partners need attention and which deals need a push, so you don't wait to be told.\n You can get people aligned without formal authority. When teams disagree, you listen, find common ground and stay constructive.\n You bring unapologetic energy to everything, the kind that makes partners pay attention and colleagues want you in their corner.\n Professionally \n Full professional proficiency in French and English, written and spoken.\n A minimum of 2 years of Experience in partnerships, channel sales or a similar commercial role, ideally in SaaS, e-commerce or logistics.\n You're confident presenting, whether it's a 1:1 call, a partner training or a webinar.\n A strong plus: a network in the French e-commerce ecosystem (agencies, integrators, platforms).\n ❤️ Our Values \n 💩 No bullshit: Big egos suck. Be open, honest and transparent. Share your mistakes openly and learn from them. Don’t just talk about problems, solve them. \n 🎯 Grow & win: Be highly curious, adaptable & proactive. Embrace discomfort and change. Keep an open mindset and learn from others. You invest in our growth, so we invest in yours. \n 🎠 Have fun: Work hard, laugh harder. Not everything has to be serious. Be yourself, especially if you’re the good kind of crazy. Sendcloud is an adventure, not a corporate maze, enjoy the ride. \n 🎉 Benefits \n 💸 Salary - Starting from €50,000 annually \n 🧠 Brain Benefits - €2,000 learning budget · Courses, certifications & conferences · Growth in an international team \n 🌴 Time Benefits - 28 days of paid"
-   }
-  },
-  {
-   "id": "https://jobs.sendcloud.com/jobs/8944404-technical-fp-a-analyst",
-   "title": "Technical FP&A Analyst",
-   "url": "https://jobs.sendcloud.com/jobs/8944404-technical-fp-a-analyst",
-   "location": "Finance · Eindhoven HQ · Hybrid",
+   "id": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management",
+   "title": "Jr. Product Manager (Carrier Management)",
+   "url": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management",
+   "location": "Product · Eindhoven HQ · Hybrid",
    "company": "Sendcloud",
    "details": {
     "location": "Eindhoven, NL",
     "abroad": false,
     "work_mode": "hybrid",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
+    "dutch": "nice-to-have",
+    "dutch_evidence": "Fluent in English, Dutch is nice to have but not mandatory.",
     "years": [
-     "s or a similar quantitative study, plus 1–4 years of experience in FP&A, finance, busines",
      "cal Benefits - 4 weeks fully paid every 3 years 🏡 Home Benefits - Flexible hybrid mod"
     ],
-    "sql": true,
+    "sql": false,
     "api": false,
-    "python": true,
-    "seniority": "",
+    "python": false,
+    "seniority": "jr",
     "page_says_filled": false,
-    "text": "📍Eindhoven (3+ days in office) | 🗓️ 40hrs per week\n 🚀 This is what you tell people at parties \n We didn't become Europe's leading e-commerce shipping platform by playing it safe. Sendcloud powers 30,000+ online retailers, marketplaces, and fulfillment companies. Helping them ship smarter, grow faster, and actually get shit done for their customers. Boring logistics? Not here. We're building the platform that solves shipping, at scale, globally! \n Every shipment we process is a data point: what it costs, what it earns and what it tells us about where to grow next. In our Finance team, you turn that data into forecasts and decisions using Python and SQL, not copy-pasted spreadsheets. You work directly with commercial, operations and tech teams and take real ownership from day one. The number [...] you bring finance and code together in our Finance team in Eindhoven, turning raw data into forecasts, insights and decisions. \n Own the forecasting, budgeting and monthly management reporting cycle, and replace manual spreadsheet work with automated, reliable data flows.\n Dig into what drives our revenue, margin and costs, down to the individual shipment.\n Work side by side with commercial, support and tech teams, and challenge their assumptions with data.\n Help professionalise our financial tools and processes so they scale with the business.\n 🎯 What you'll do \n Own forecasting, budgeting and monthly management reporting, and automate them with Python and SQL. \n Build and maintain data models, dashboards and KPIs that let stakeholders track performance without waiting on Finance.\n Analyse revenue, margin and cost drivers, for example at transactional, per-shipment level, to guide strategic and operational decisions.\n Build scenario models and run ad-hoc analyses on growth and cost control.\n Partner with commercial, support and tech teams to share financial insight, challenge assumptions and improve outcomes.\n Improve our financial tools and processes continuously, so they keep up as the business grows.\n Use AI tools to speed up development and cut manual work.\n ✅ What you bring to the table \n Personally \n You are pragmatic and proactive: when you see a manual process, you build the fix instead of living with it. \n You speak up, challenge assumptions and own your work, including your mistakes.\n You explain numbers to non-finance colleagues in plain language, and you enjoy doing it.\n Professionally \n A bachelor's or master's degree in Finance, Econometrics, Economics, Bus"
+    "text": "📍Eindhoven (3 days in office) | 🗓️ 40hrs per week\n 🚀 This is what you tell people at parties \n We didn't become Europe's leading e-commerce shipping platform by playing it safe. Sendcloud powers 30,000+ online retailers, marketplaces, and fulfillment companies. Helping them ship smarter, grow faster, and actually get shit done for their customers. Boring logistics? Not here. We're building the platform that solves shipping, at scale, globally! \n Carrier Management is where merchants (our customer) set up and run the carriers behind every parcel; activating carriers under Sendcloud rates and your own negotiated rates , managing shipping options and comparing what each one offers. It is one of the trickiest corners of the product to get right, because it only works if someone truly understan [...] requirements, releases and decisions that fix merchant problems at the source — and you grow into a full product role while you do it. \n 🧐 The Role \n As the Junior Product Manager for Carrier Management, you own the functional scope and delivery of your items within the carrier activation and comparison experience. \n Translate your first-hand knowledge of carriers, contracts and onboarding into clear problems, requirements and releases that merchants can actually use. \n Work within outcomes and priorities set by a Product Manager, who also mentors you, while you take responsibility for whether your work moved the metric it was meant to. \n Act as the day-to-day product contact for engineering and UX on your items, keeping each release ready to ship. \n Grow into a broader product role over time, backed by a Product Manager mentor and a team that will teach you the product craft on top of the domain knowledge you bring. \n 🎯 What you'll do \n Turn a clearly defined merchant problem into functional requirements and small, testable deliverables with acceptance criteria. \n Act as the product contact for engineering and UX on your items day to day, and make sure every release is ready to go out. \n Bring merchant input and data into the team's discovery, testing small assumptions before building through merchant conversations, data checks or lightweight experiments, with guidance from a Product Manager. \n Check every release against the metric it was meant to move, and report what happened honestly — including when it didn't work. \n Spot risks and dependencies on other teams early, and raise strategic questions rather than deciding them alone. \n Use your knowledge of carriers to ke"
    }
   },
   {
-   "id": "https://careers.vinted.com/jobs/j/4429199101",
-   "title": "Senior Product Manager, Vinted Go",
-   "url": "https://careers.vinted.com/jobs/j/4429199101",
+   "id": "page-79f517f558d6",
+   "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
+   "url": "https://www.zenchef.com/join-us",
    "location": "",
-   "company": "Vinted",
-   "details": {
-    "location": "",
-    "abroad": null,
-    "work_mode": "hybrid",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "ng some of your personal data for up to 2 years – this includes your CV, email address,"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "senior",
-    "page_says_filled": false,
-    "text": "Vinted\nRelocation\nHow We Hire\nEarly Careers\nBlog\nAbout\nEn\nJobs\nSenior Product Manager, Vinted Go\nProduct Management\nAmsterdam, Netherlands\nVinted Go\nBrief info about Vinted \nOur mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life – or even a third.\nThe Vinted Group is made up of three business units that support this mission:\nVinted Marketplace is Europe’s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life.\nVinted Go enhances [...] About you \nSeveral years of proven product management experience in a fast-paced environment, working effectively with cross-functional teams in a matrix organisation.\nStrong ownership mindset: a self-starter comfortable driving alignment amid ambiguity, making decisions with incomplete data, and taking calculated risks.\nData-driven and analytical: comfortable applying a combination of qualitative and quantitative methods to define success metrics and act on insights.\nAdaptable, resilient, and comfortable operating in environments with shifting priorities.\nStrong problem-solving skills with a pragmatic, hands-on approach to getting things done.\nExcellent written and verbal communication skills, with the ability to articulate complex concepts clearly to both technical and operational stakeholders.\nWork perks \nThe opportunity to benefit from our share options programme\n25 days of paid annual leave\nNewest MacBook models\nConfidential Employee Assistance Program (EAP) for you and your family\nFrequent team-building events\nHome office support: we provide IT workstation equipment and a personal budget of up to €540 for home workplace furniture\nLunch benefit per working day\nA personal monthly budget for shopping on Vinted\nCollective Defined Contribution Pension plan\nNS Business Card for your commute to the office by public transport\nCompany bike leasing scheme\nMonthly budget for a flexible benefits platform\nWork from Home allowance \nA dog-friendly office\nWorking at Vinted \nWorkation policy\nBetter balance holidays with workdays by working remotely! Up to 90 days per year in the EU, of these, 21 days can be spent globally. For non-EU citizens, it's 21 days worldwide. This can be com"
-   }
-  },
-  {
-   "id": "https://careers.rituals.com/en-NL/jobs/business-analyst-i/R31672",
-   "title": "Business analyst i",
-   "url": "https://careers.rituals.com/en-NL/jobs/business-analyst-i/R31672",
-   "location": "",
-   "company": "Rituals",
-   "details": {
-    "location": "Amsterdam, NL",
-    "abroad": false,
-    "work_mode": "",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Are you passionate about understanding complex systems and turning business needs into practical solutions? Join our Digital Product department and help shape the technology powering Rituals' retail and omnichannel experiences.\nAs a System Analyst within our Omni Product team, you work at the heart of our commerce technology landscape. Focusing primarily on EVA, our central commerce platform, you help enable seamless customer experiences and efficient store operations across our international retail network. Your work directly impacts the technology behind customer transactions, connecting our stores, digital channels and commerce operations worldwide.\nYou combine functional and technical analysis with hands-on configuration, testing, exploring platform capabilities and translating requirements into reliable, scalable solutions.\nYou will join the Omni Product team within Rituals' Digital Product department. Alongside the Product Owner, and in close contact with architects, engineers and our technology partner, you help continuously improve our commerce platform across our retail and digital domains.\nWe value curiosity, collaboration and a hands-on mindset. You'll have the opportunity to explore complex challenges, challenge existing ways of working, and contribute to technology that makes a difference for our store employees and customers.\nYou will report to the Product Analyst lead."
-   }
-  },
-  {
-   "id": "https://chainels.factorial.com/job_posting/partnership-manager-real-estate-technology-ecosystem-340470",
-   "title": "Partnership Manager – Real Estate Technology Ecosystem",
-   "url": "https://chainels.factorial.com/job_posting/partnership-manager-real-estate-technology-ecosystem-340470",
-   "location": "Commercial | Hybrid | Apply now",
-   "company": "Chainels",
-   "details": {
-    "location": "Commercial | Hybrid | Apply now",
-    "abroad": null,
-    "work_mode": "hybrid",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "ad handover, and reporting. Who you are 5+ years in B2B commercial roles, with a strong"
-    ],
-    "sql": false,
-    "api": true,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Values\nBenefits\nJobs\nOffices\nJobs\n>\nPartnership Manager – Real Estate Technology Ecosystem\nPartnership Manager – Real Estate Technology Ecosystem\nTL;DR\nWe're hiring a Partnership Manager to grow pipeline through our technology partners. You build and manage relationships with property management software (PMS/ERP), PropTech and building-tech companies, and turn them into qualified leads and new revenue.\nAbout Chainels\nChainels is building the operating system for real estate. Our TenantOS helps property managers and landlords manage their properties, engage tenants, and demonstrate their impact.\nWe're post-Series A, trusted across 20+ countries, powering 1,000+ communities and 500,000+ users, and on a trajectory to €10M ARR.\nThe team you'll be joining\nYou'll join a Go-to-Market team of 15  [...] requirements.\nFeed partner and customer needs into the integrations roadmap.\nExplain our integrations clearly to partners, prospects, and colleagues.\nBuild our partnership playbook: partner tiers, lead handover, and reporting.\nWho you are\n5+ years in B2B commercial roles, with a strong focus on partnerships, channel sales, or business development.\nA track record of turning partner relationships into pipeline and revenue.\nTechnical: you're comfortable discussing APIs, integrations, and data flows.\nCommercial: you work towards targets and hold partners to theirs.\nA networker who enjoys events.\nA strong presenter and trainer.\nDisciplined in HubSpot: you track partner performance and work data-driven.\nExcellent command of English, written and spoken.\nBased in or near Rotterdam (hybrid, 3 days in the office).\nBonus points\nExperience with property management systems or smart building tech, like access control and smart lockers.\nYou've built a partner program from scratch.\nA network in the European PropTech ecosystem.\nExperience with partners across European markets.\nYou use AI tools daily to work faster.\nWe offer\nA competitive base salary, a solid commission structure, and a pension plan.\nA yearly personal development budget for certifications, events, memberships, and more.\nAn inspiring and dynamic work environment in a fast-growing, international company.\nA vibrant company culture that celebrates results and supports each other through shared failures and wins.\nA hybrid working model, with 3 days in the office.\nA laptop (Windows or MacBook) and phone (iOS or Android).\n25 days of annual leave.\nComplimentary lunch and snacks at the office 🥪\nTeam outings 💃, Friday afternoon drin"
-   }
-  },
-  {
-   "id": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864",
-   "title": "Product Owner for Savings",
-   "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864",
-   "location": "",
-   "company": "ING",
-   "details": {
-    "location": "Amsterdam, NL",
-    "abroad": false,
-    "work_mode": "hybrid",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "",
-    "page_says_filled": false,
-    "text": "Original internal posting date: 12 November 2026 \n The savings market is evolving rapidly. Customer expectations are rising, competition is intensifying, and technology is increasingly important in delivering simple, reliable, and attractive savings products.\n Within Product Savings, we are responsible for the end-to-end savings proposition, from customer journeys and product capabilities to IT development, operational processes, and pricing. Millions of customers rely on our savings products every day.\n For Team Nakamoto, we are looking for an experienced Product Owner who can connect customer and business needs with technology. You will set clear priorities, take ownership of a complex IT domain, and help the squad turn ideas into tangible results.\n The team \n Daily Banking & Mobile Led  [...] you bring business and IT together and take ownership of the squad’s priorities and delivery. This is not a role in which you simply manage a backlog. You understand what we are building, why we are building it, what comes first, and how to work with engineers to make it happen.\nShape and own the product vision for the squad, connecting it to the broader Savings product vision and securing stakeholder support.\nOwn and prioritize the squad backlog based on customer impact, business value, IT needs, and strategic priorities.\nCreate a shared understanding of business objectives, requirements, priorities, and timelines at Epic and Feature level.\nTranslate complex initiatives into clear requirements, realistic roadmaps, milestones, MVPs, and executable work.\nPartner with engineers and the IT Business Analyst to turn business objectives into effective solution designs and implementation choices.\nContribute to Quarterly Business Review planning by defining priorities, aligning stakeholders, and managing dependencies across teams.\nCoordinate the development, testing, and implementation of integrated IT solutions.\nSimplify and modernize the existing application landscape while protecting the reliability and continuity of Savings services.\nCollaborate with Product Management, architects, engineers, and other squads and stakeholders across Savings.\nIdentify risks, dependencies, and impediments early and actively drive them toward resolution.\n How to succeed \n We hire smart people like you for your potential. Our biggest expectation is that you’ll stay curious. Keep learning. Take on responsibility. In return, we’ll back you to develop into an even more awesome version of yourself.\n "
-   }
+   "snippet": "Product\nSolutions\nResources\nLogin\nPricing\nBook a demo\nEN\nBuild your career in Hospitality Tech\nYou are one of us if you care about sharing the joy of good food. If you are generous with your help and honest in your feedback. If you are always learning, and you move with momentum. Are you the friend who makes the dinner reservation and chooses the wine? Then you are home with us.\nOur values\nHOSPITALITY AT HEART\nBETTER TOGETHER\nPROGRESS OVER PERFECTION\nHOSPITALITY AT HEART\nWe have an appetite for the hospitality industry. We are always looking to do things bigger, better, and smarter for our restaurants and for each other.\nThe hospitality connection\nlives beyond frontiers\nCome explore our kitchens and meet the team behind the work.\nAmsterdam\nAntwerp\nBrussels\nParis\nBerlin\nLisbon\nRemote\nCurrent job openings\nExplore open roles across Zenchef and CoverManager. Let’s find out where you fit in.\nBelgium, Hainaut, Hainaut\nField Sales - Belgium\nBelgium, Hainaut, Hainaut\nDISCOVER LIFE\nAT ZENCHEF\nKNOWLEDGE SHARING\nGREAT LUNCHES\nTEAM PORTUGAL\nCELEBRATE SUCCESS\nFUN AFTER WORK\nSTAY UP TO DATE\nCOMPANY\nWho we are\nJoin us\nWE ARE HIRING\nZenchef reviews\nContact us\nPRODUCT\nReserve\nPay\nConnect\nPromote\nInsights\nAI\nNEW\nIntegrations\nZenchef App\nFind a restaurant\nBUILT FOR YOUR RESTAURANT\nRestaurant owners\nRestaurant groups\nOperations & floor staff\nSOLUTIONS\nReduce no-shows\nFill last-minute tables\nGet more positive reviews\nBoost online visibility\nDigital menu\nWaitlist\nOPENING A RESTAURANT\nRUNNING A RESTAURANT\nRESOURCES\nBlog\nProduct videos\nCustomer stories\nROI calculator\nZenchef widget\nHelp Center\nRelease Notes\nSWITCH TO ZENCHEF\nFrom GuestPlan\nFrom TheFork\nFrom OpenTable\n© 2026 Zenchef SAS\nGeneral Terms of Use\nLegal Notice\nData protection policy\nCookie Policy",
+   "company": "Zenchef",
+   "added": [
+    "Belgium, Hainaut, Hainaut",
+    "Field Sales - Belgium",
+    "Belgium, Hainaut, Hainaut"
+   ],
+   "removed": [
+    "No Jobs found."
+   ]
   }
  ],
  "closed": [
   {
-   "id": "7862254",
+   "id": "8437592",
    "location": "Amsterdam",
-   "title": "Group Product Manager – Fraud Intelligence",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/7862254",
+   "title": "Senior Program Manager, Change & Integration",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8437592",
    "company": "Adyen"
   },
   {
-   "id": "8396282",
+   "id": "8456320",
    "location": "Amsterdam",
-   "title": "Principal Product Manager - Data Foundations",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
+   "title": "HR Business Partner - Operations",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8456320",
    "company": "Adyen"
   },
   {
-   "id": "65ce6d8d-1ea4-47b7-a148-ae8b0812ee72",
-   "location": "Amsterdam (remote)",
-   "title": "Solution Engineer I",
-   "url": "https://jobs.ashbyhq.com/mollie/65ce6d8d-1ea4-47b7-a148-ae8b0812ee72",
-   "company": "Mollie"
-  },
-  {
-   "id": "https://jobs.sendcloud.com/jobs/8872972-growth-customer-success-manager-belgium-be-hybrid",
-   "location": "Customer Success · Belgium · Hybrid",
-   "title": "Growth Customer Success Manager Belgium - (BE H...",
-   "url": "https://jobs.sendcloud.com/jobs/8872972-growth-customer-success-manager-belgium-be-hybrid",
-   "company": "Sendcloud"
-  },
-  {
-   "id": "https://jobs.sendcloud.com/jobs/8883952-growth-customer-success-manager-belgium-nl-hybrid",
-   "location": "Customer Success · Eindhoven HQ · Hybrid",
-   "title": "Growth Customer Success Manager Belgium (NL- Hy...",
-   "url": "https://jobs.sendcloud.com/jobs/8883952-growth-customer-success-manager-belgium-nl-hybrid",
-   "company": "Sendcloud"
+   "id": "page-5ce6300482dd",
+   "location": "",
+   "snippet": "Product\nSolutions\nResources\nLogin\nPricing\nBook a demo\nEN\nBuild your career in Hospitality Tech\nYou are one of us if you care about sharing the joy of good food. If you are generous with your help and honest in your feedback. If you are always learning, and you move with momentum. Are you the friend who makes the dinner reservation and chooses the wine? Then you are home with us.\nOur values\nHOSPITALITY AT HEART\nBETTER TOGETHER\nPROGRESS OVER PERFECTION\nHOSPITALITY AT HEART\nWe have an appetite for the hospitality industry. We are always looking to do things bigger, better, and smarter for our restaurants and for each other.\nThe hospitality connection\nlives beyond frontiers\nCome explore our kitchens and meet the team behind the work.\nAmsterdam\nAntwerp\nBrussels\nParis\nBerlin\nLisbon\nRemote\nCurrent job openings\nExplore open roles across Zenchef and CoverManager. Let’s find out where you fit in.\nNo Jobs found.\nDISCOVER LIFE\nAT ZENCHEF\nKNOWLEDGE SHARING\nGREAT LUNCHES\nTEAM PORTUGAL\nCELEBRATE SUCCESS\nFUN AFTER WORK\nSTAY UP TO DATE\nCOMPANY\nWho we are\nJoin us\nWE ARE HIRING\nZenchef reviews\nContact us\nPRODUCT\nReserve\nPay\nConnect\nPromote\nInsights\nAI\nNEW\nIntegrations\nZenchef App\nFind a restaurant\nBUILT FOR YOUR RESTAURANT\nRestaurant owners\nRestaurant groups\nOperations & floor staff\nSOLUTIONS\nReduce no-shows\nFill last-minute tables\nGet more positive reviews\nBoost online visibility\nDigital menu\nWaitlist\nOPENING A RESTAURANT\nRUNNING A RESTAURANT\nRESOURCES\nBlog\nProduct videos\nCustomer stories\nROI calculator\nZenchef widget\nHelp Center\nRelease Notes\nSWITCH TO ZENCHEF\nFrom GuestPlan\nFrom TheFork\nFrom OpenTable\n© 2026 Zenchef SAS\nGeneral Terms of Use\nLegal Notice\nData protection policy\nCookie Policy",
+   "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
+   "url": "https://www.zenchef.com/join-us",
+   "company": "Zenchef"
   }
  ],
  "errors": {
-  "Booking": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  "Booking": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "Rituals": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://careers.rituals.com/en-NL/jobs/?locationType=offices&page=1\", waiting until \"domcontentloaded\"\n"
  },
  "warnings": {},
  "baseline_sources": [],
  "baseline_items": [],
  "details_coverage": {
-  "with_text": 11,
+  "with_text": 5,
   "without_text": 0
  },
  "counts": {
-  "Adyen": 20,
+  "Adyen": 22,
   "Bol": 6,
   "Booking": 20,
   "Channable": 3,
@@ -321,7 +193,7 @@
   "Lightspeed": 3,
   "Otrium": 1,
   "Picnic": 1,
-  "Sendcloud": 3,
+  "Sendcloud": 4,
   "Swapfiets": 1,
   "Vinted": 3,
   "Zenchef": 1,
