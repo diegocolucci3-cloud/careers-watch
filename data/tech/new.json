@@ -1,172 +1,33 @@
 {
- "run_at": "2026-12-28T11:10:34+00:00",
+ "run_at": "2026-12-28T15:04:08+00:00",
  "new": [
   {
-   "id": "8456758",
-   "title": "Associate Payment Risk Operations Analyst",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8456758",
-   "location": "Amsterdam",
-   "company": "Adyen",
-   "details": {
-    "location": "Amsterdam",
-    "abroad": false,
-    "work_mode": "remote",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "ract. Who you are Analyst : You have 1+ years of experience in a fast-paced environme"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "associate",
-    "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.\n Associate Payment Risk Operations Analyst \n We are looking for an Associate Analyst to join our Payments Risk Operations team. This role is ideal for professio [...] requirements with a customer-centric mindset.\n In this role you will be contributing to our sustainable business growth, ensuring that both Adyen and its customers remain aligned with Payment Networks’ (Visa, Mastercard, American Express) regulations and our internal risk appetite. You will act as a partner to our global customers, educating them on compliance landscapes while proactively identifying and mitigating emerging threats across the full payment ecosystem. In addition, you will partner closely with our internal Compliance, Sales, Account Management, Product and Partnership teams to optimize internal processes and develop scalable solutions that protect our portfolio. By translating complex requirements into actionable strategies, you will be responsible for mitigating non-compliance losses and driving operational excellence at scale.\n The ideal candidate possesses a strong analytical skillset, the capacity to execute on cross-functional projects, and the ability to scale operations in a fast-paced environment.\n What You’ll Do \n Acquiring & Issuing Exposure: Work across both the acquiring and issuing domains, applying network rules and risk principles holistically to support end-to-end payment flows and ensure consistent compliance across the full transaction lifecycle.\n Risk & Compliance Ownership: Take ownership of risk mitigation by championing a proactive risk culture within the first line of defense. You will achieve this through consistent engagement, training, and cross-functional collaboration.\n Industry Expertise: Stay up to date on Payment Network requirements and Adyen’s product evolution. You will translate these updates into operational strategies an"
-   }
-  },
-  {
-   "id": "8396282",
-   "title": "Principal Product Manager - Data Foundations",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
-   "location": "Amsterdam",
-   "company": "Adyen",
-   "details": {
-    "location": "Amsterdam",
-    "abroad": false,
-    "work_mode": "",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "plans and ships. Who you are You have 7+ years in product, with several leading data p"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "principal",
-    "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The role \n Adyen runs payments, data, and financial products for businesses like Meta, Uber, H&M, and Microsoft, all on one platform. For two decades, that pl [...] Who you are \nYou have 7+ years in product, with several leading data platform or data infrastructure products at a global tech company.\nYou have worked at the scale where one standard touches hundreds of teams, and you made it stick.\nYou have changed the minds of senior leaders who did not report to you. Your narrative moved VPs.\nYou know modern data practice deeply: data mesh, contracts, semantic layers, catalogues, lineage, quality. You know when each one helps and when it is overhead.\nYou think in systems. You know where central control pays off, and where it slows everyone down.\nYou treat engineers, analysts, and AI models as customers, and data as a product.\nYou write and speak plainly, to engineers and executives alike.\nAmbiguity energizes you. You would rather build the playbook than follow one.\n Where you will work \n This role is based in Amsterdam, working closely with the Data Foundations lead and engineering leaders in Amsterdam and San Francisco. We are office-first and value working in person.\n Add the standard Adyen closing sections here: Diversity, Equity and Inclusion, What's next, and the equal opportunity statement. \n Diversity, Equity, and Inclusion at Adyen \n We actively seek different perspectives to sharpen our ideas. Our unique culture is a product of our diverse backgrounds and experiences. No matter who you are or where you’re from, you’re welcome to be your true self at Adyen. \n If you need accommodations or support during the recruitment process to perform at your best, you’ll have the opportunity to let our team know in your application. We encourage people from all backgrounds and abilities to apply. \n What’s next? \n Ensuring a smooth and enjo"
-   }
-  },
-  {
-   "id": "8281712",
-   "title": "Senior Product Manager, AML",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8281712",
-   "location": "Amsterdam",
-   "company": "Adyen",
-   "details": {
-    "location": "Amsterdam",
-    "abroad": false,
-    "work_mode": "remote",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "he roadmap. Who you are: Experience: 8+ years of Product Management experience buildi",
-     "t-growing tech or fintech environments. 2+ years of experience in AML, fraud detection o"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "senior",
-    "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The opportunity: \n We are seeking a Senior Product Manager to lead our Anti-Money Laundering (AML) detection product within Identity & Risk Intelligence. Fina [...] Who you are: \n Experience: 8+ years of Product Management experience building ML-driven, high-scale products in fast-growing tech or fintech environments. 2+ years of experience in AML, fraud detection or financial crime.\n ML Product Expertise: Proven track record of owning and scaling ML-driven products such as detection, scoring or risk models. Comfortable going deep with Data Scientists on model performance, evaluation and trade-offs.\n Regulated Environment: Experience building products in highly regulated environments such as payments, banking or fintech, with a solid understanding of how regulation shapes product decisions.\n Stakeholder Management: Strong influence with senior and opinionated stakeholders, especially Compliance, Legal and Risk. Able to hold a position, explain the reasoning and keep their trust.\n Decision-Making: Clear, data-driven trade-offs and the confidence to say no. Comfortable owning outcomes without a single clean success metric.\n Ownership: Highly autonomous and accountable, able to take an agreed strategy and drive it through execution.\n Diversity, Equity, and Inclusion at Adyen \n We actively seek different perspectives to sharpen our ideas. Our unique culture is a product of our diverse backgrounds and experiences. No matter who you are or where you’re from, you’re welcome to be your true self at Adyen. \n If you need accommodations or support during the recruitment process to perform at your best, you’ll have the opportunity to let our team know in your application. We encourage people from all backgrounds and abilities to apply. \n What’s next? \n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to"
-   }
-  },
-  {
-   "id": "8476636",
-   "title": "Senior Product Manager - Risk Capabilities Engine",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8476636",
-   "location": "Amsterdam",
-   "company": "Adyen",
-   "details": {
-    "location": "Amsterdam",
-    "abroad": false,
-    "work_mode": "",
-    "dutch": "not mentioned",
-    "dutch_evidence": "",
-    "years": [
-     "d direction. Who you are: Experience: 8+ years of Product Management experience buildi"
-    ],
-    "sql": false,
-    "api": true,
-    "python": false,
-    "seniority": "senior",
-    "page_says_filled": false,
-    "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n The opportunity: \n Every time an Adyen customer wants to accept a payment, send a payout, issue a card or open a bank account, a single question gets answered [...] requirements without disrupting a single customer's experience.\n This is a rare product to own. It sits at the intersection of regulation, risk and platform engineering, it touches every product Adyen offers, and its decisions are felt by customers and by regulators alike.\n Regulation is moving to continuous compliance . New European AML rules push the industry from point-in-time reviews to event-driven, perpetual KYC. The engine is how Adyen turns that shift into a smooth experience for customers.\n You will work with a team of software engineers, data engineers. You collaborate closely with Compliance, merchant Operations and the product teams across Adyen.\n What you'll do:\n Vision & Strategy: Set the long-term vision for the Capabilities Engine as the single, trusted answer to what a customer is allowed to do on Adyen, and turn it into a clear roadmap built around a few outcomes that matter.\n Alignment with Adyen's Goals: Connect the direction of the platform to what Adyen is trying to achieve: enabling safe, sustainable growth, scaling without becoming a bottleneck, and staying ahead of regulation. Make the trade-offs between growth, compliance and customer experience explicit, and prioritize accordingly.\n Direction Across Risk & Product Domains: Define the principles for how risk domains, processes and products contribute to and rely on capability decisions, so customers always get one consistent answer and every decision is explainable, with clear causality.\n Regulation as an Advantage: Anticipate regulatory change and shape the platform so that new requirements reach customers with minimal friction. Partner with Compliance to turn regulatory direction into product d"
-   }
-  },
-  {
-   "id": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management",
-   "title": "Jr. Product Manager (Carrier Management)",
-   "url": "https://jobs.sendcloud.com/jobs/8887937-jr-product-manager-carrier-management",
-   "location": "Product · Eindhoven HQ · Hybrid",
-   "company": "Sendcloud",
-   "details": {
-    "location": "Eindhoven, NL",
-    "abroad": false,
-    "work_mode": "hybrid",
-    "dutch": "nice-to-have",
-    "dutch_evidence": "Fluent in English, Dutch is nice to have but not mandatory.",
-    "years": [
-     "cal Benefits - 4 weeks fully paid every 3 years 🏡 Home Benefits - Flexible hybrid mod"
-    ],
-    "sql": false,
-    "api": false,
-    "python": false,
-    "seniority": "jr",
-    "page_says_filled": false,
-    "text": "📍Eindhoven (3 days in office) | 🗓️ 40hrs per week\n 🚀 This is what you tell people at parties \n We didn't become Europe's leading e-commerce shipping platform by playing it safe. Sendcloud powers 30,000+ online retailers, marketplaces, and fulfillment companies. Helping them ship smarter, grow faster, and actually get shit done for their customers. Boring logistics? Not here. We're building the platform that solves shipping, at scale, globally! \n Carrier Management is where merchants (our customer) set up and run the carriers behind every parcel; activating carriers under Sendcloud rates and your own negotiated rates , managing shipping options and comparing what each one offers. It is one of the trickiest corners of the product to get right, because it only works if someone truly understan [...] requirements, releases and decisions that fix merchant problems at the source — and you grow into a full product role while you do it. \n 🧐 The Role \n As the Junior Product Manager for Carrier Management, you own the functional scope and delivery of your items within the carrier activation and comparison experience. \n Translate your first-hand knowledge of carriers, contracts and onboarding into clear problems, requirements and releases that merchants can actually use. \n Work within outcomes and priorities set by a Product Manager, who also mentors you, while you take responsibility for whether your work moved the metric it was meant to. \n Act as the day-to-day product contact for engineering and UX on your items, keeping each release ready to ship. \n Grow into a broader product role over time, backed by a Product Manager mentor and a team that will teach you the product craft on top of the domain knowledge you bring. \n 🎯 What you'll do \n Turn a clearly defined merchant problem into functional requirements and small, testable deliverables with acceptance criteria. \n Act as the product contact for engineering and UX on your items day to day, and make sure every release is ready to go out. \n Bring merchant input and data into the team's discovery, testing small assumptions before building through merchant conversations, data checks or lightweight experiments, with guidance from a Product Manager. \n Check every release against the metric it was meant to move, and report what happened honestly — including when it didn't work. \n Spot risks and dependencies on other teams early, and raise strategic questions rather than deciding them alone. \n Use your knowledge of carriers to ke"
-   }
-  },
-  {
-   "id": "page-79f517f558d6",
-   "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
-   "url": "https://www.zenchef.com/join-us",
+   "id": "list-78bec51dd62f",
+   "title": "Job list changed (Total: 7 openings) - read snippet",
+   "url": "https://otrium.careers.hibob.com/jobs",
    "location": "",
-   "snippet": "Product\nSolutions\nResources\nLogin\nPricing\nBook a demo\nEN\nBuild your career in Hospitality Tech\nYou are one of us if you care about sharing the joy of good food. If you are generous with your help and honest in your feedback. If you are always learning, and you move with momentum. Are you the friend who makes the dinner reservation and chooses the wine? Then you are home with us.\nOur values\nHOSPITALITY AT HEART\nBETTER TOGETHER\nPROGRESS OVER PERFECTION\nHOSPITALITY AT HEART\nWe have an appetite for the hospitality industry. We are always looking to do things bigger, better, and smarter for our restaurants and for each other.\nThe hospitality connection\nlives beyond frontiers\nCome explore our kitchens and meet the team behind the work.\nAmsterdam\nAntwerp\nBrussels\nParis\nBerlin\nLisbon\nRemote\nCurrent job openings\nExplore open roles across Zenchef and CoverManager. Let’s find out where you fit in.\nBelgium, Hainaut, Hainaut\nField Sales - Belgium\nBelgium, Hainaut, Hainaut\nDISCOVER LIFE\nAT ZENCHEF\nKNOWLEDGE SHARING\nGREAT LUNCHES\nTEAM PORTUGAL\nCELEBRATE SUCCESS\nFUN AFTER WORK\nSTAY UP TO DATE\nCOMPANY\nWho we are\nJoin us\nWE ARE HIRING\nZenchef reviews\nContact us\nPRODUCT\nReserve\nPay\nConnect\nPromote\nInsights\nAI\nNEW\nIntegrations\nZenchef App\nFind a restaurant\nBUILT FOR YOUR RESTAURANT\nRestaurant owners\nRestaurant groups\nOperations & floor staff\nSOLUTIONS\nReduce no-shows\nFill last-minute tables\nGet more positive reviews\nBoost online visibility\nDigital menu\nWaitlist\nOPENING A RESTAURANT\nRUNNING A RESTAURANT\nRESOURCES\nBlog\nProduct videos\nCustomer stories\nROI calculator\nZenchef widget\nHelp Center\nRelease Notes\nSWITCH TO ZENCHEF\nFrom GuestPlan\nFrom TheFork\nFrom OpenTable\n© 2026 Zenchef SAS\nGeneral Terms of Use\nLegal Notice\nData protection policy\nCookie Policy",
-   "company": "Zenchef",
-   "added": [
-    "Belgium, Hainaut, Hainaut",
-    "Field Sales - Belgium",
-    "Belgium, Hainaut, Hainaut"
-   ],
-   "removed": [
-    "No Jobs found."
-   ]
+   "snippet": "Total: 7 Sort by Engineering Working Student Hybrid · Netherlands Posted on Nov 6, 2026 Head of Accounting & Tax Hybrid · Netherlands Posted on Dec 16, 2026 Merchandiser Hybrid · Netherlands Posted on May 19, 2026 Team Lead - Enterprise South Remote · EOR - all Posted on Nov 6, 2026 Merchandising Intern Hybrid · Netherlands Posted on Nov 10, 2026 People & Culture Intern Hybrid · Netherlands Posted on Oct 30, 2026 International CRM & Retention lead Hybrid · Netherlands Posted on Nov 17, 2026 Engineering Working Student Hybrid · Netherlands Share job Apply Department Engineering Employment type Temporary contract Job description Otrium is a purpose-led business – we see a future where all clothing is worn. Every year, billions of items are produced globally but are never sold. Clothing goes unworn and often ends up in landfills. This is a huge waste of creative energy, labour, natural resources and investment. Otrium is changing fashion from the inside out: we are an online fashion outlet marketplace and we tech-enable designer brands to find an owner for every item they produce. How we work Founded and headquartered in Amsterdam, operating across Europe, Otrium is a start-up company whose diverse, talented and international team, works diligently and passionately. We have a hybrid set-up which offers flexibility and freedom to our O-Team - this means we encourage our (local) O-Team members to join together in our office based in the Houthavens, Amsterdam at least 2 days per we",
+   "company": "Otrium"
   }
  ],
  "closed": [
   {
-   "id": "8437592",
-   "location": "Amsterdam",
-   "title": "Senior Program Manager, Change & Integration",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8437592",
-   "company": "Adyen"
-  },
-  {
-   "id": "8456320",
-   "location": "Amsterdam",
-   "title": "HR Business Partner - Operations",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8456320",
-   "company": "Adyen"
-  },
-  {
-   "id": "page-5ce6300482dd",
+   "id": "list-cd089d9bc57c",
    "location": "",
-   "snippet": "Product\nSolutions\nResources\nLogin\nPricing\nBook a demo\nEN\nBuild your career in Hospitality Tech\nYou are one of us if you care about sharing the joy of good food. If you are generous with your help and honest in your feedback. If you are always learning, and you move with momentum. Are you the friend who makes the dinner reservation and chooses the wine? Then you are home with us.\nOur values\nHOSPITALITY AT HEART\nBETTER TOGETHER\nPROGRESS OVER PERFECTION\nHOSPITALITY AT HEART\nWe have an appetite for the hospitality industry. We are always looking to do things bigger, better, and smarter for our restaurants and for each other.\nThe hospitality connection\nlives beyond frontiers\nCome explore our kitchens and meet the team behind the work.\nAmsterdam\nAntwerp\nBrussels\nParis\nBerlin\nLisbon\nRemote\nCurrent job openings\nExplore open roles across Zenchef and CoverManager. Let’s find out where you fit in.\nNo Jobs found.\nDISCOVER LIFE\nAT ZENCHEF\nKNOWLEDGE SHARING\nGREAT LUNCHES\nTEAM PORTUGAL\nCELEBRATE SUCCESS\nFUN AFTER WORK\nSTAY UP TO DATE\nCOMPANY\nWho we are\nJoin us\nWE ARE HIRING\nZenchef reviews\nContact us\nPRODUCT\nReserve\nPay\nConnect\nPromote\nInsights\nAI\nNEW\nIntegrations\nZenchef App\nFind a restaurant\nBUILT FOR YOUR RESTAURANT\nRestaurant owners\nRestaurant groups\nOperations & floor staff\nSOLUTIONS\nReduce no-shows\nFill last-minute tables\nGet more positive reviews\nBoost online visibility\nDigital menu\nWaitlist\nOPENING A RESTAURANT\nRUNNING A RESTAURANT\nRESOURCES\nBlog\nProduct videos\nCustomer stories\nROI calculator\nZenchef widget\nHelp Center\nRelease Notes\nSWITCH TO ZENCHEF\nFrom GuestPlan\nFrom TheFork\nFrom OpenTable\n© 2026 Zenchef SAS\nGeneral Terms of Use\nLegal Notice\nData protection policy\nCookie Policy",
-   "title": "Careers page changed - read snippet (added = new lines), no need to open the page",
-   "url": "https://www.zenchef.com/join-us",
-   "company": "Zenchef"
+   "snippet": "Total: 8 Sort by CX Intern Hybrid · Netherlands Posted on Oct 28, 2026 Engineering Working Student Hybrid · Netherlands Posted on Nov 6, 2026 Head of Accounting & Tax Hybrid · Netherlands Posted on Dec 16, 2026 Merchandiser Hybrid · Netherlands Posted on May 19, 2026 Team Lead - Enterprise South Remote · EOR - all Posted on Nov 6, 2026 Merchandising Intern Hybrid · Netherlands Posted on Nov 10, 2026 People & Culture Intern Hybrid · Netherlands Posted on Oct 30, 2026 CX Intern Hybrid · Netherlands Share job Apply Department CX Employment type Temporary contract Job description Our purpose Every year, billions of clothing items are produced but never sold. Much of this unworn fashion ends up in landfills – a massive waste of creativity, craftsmanship, resources, and investment. We're here to change that. As a purpose-led company, we use technology to help fashion brands give every item a chance to be worn. And we’re proud to be a certified B Corp – recognised for meeting high standards of social and environmental impact, transparency, and accountability. How we work We’re a purpose-driven scale-up, based in Amsterdam and active across Europe, with a diverse and international team. Our mission is simple: sell unsold inventory. Otrium values a healthy work-life balance. We have adopted a flexible hybrid way of working, encouraging our team members to come to our open, spacious, plant-filled Amsterdam HQ at the waterside of Houthavens at least twice a week. Full-time office presen",
+   "title": "Job list changed (Total: 8 openings) - read snippet",
+   "url": "https://otrium.careers.hibob.com/jobs",
+   "company": "Otrium"
   }
  ],
  "errors": {
-  "Booking": "URLError: <urlopen error [Errno -2] Name or service not known>",
-  "Rituals": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://careers.rituals.com/en-NL/jobs/?locationType=offices&page=1\", waiting until \"domcontentloaded\"\n"
+  "Booking": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  "warnings": {},
  "baseline_sources": [],
  "baseline_items": [],
  "details_coverage": {
-  "with_text": 5,
+  "with_text": 0,
   "without_text": 0
  },
  "counts": {
