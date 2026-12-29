@@ -17,6 +17,7 @@ from watch import NL_PLACES, REMOTE_EU, is_label
 
 MAX_PAGES = int(os.environ.get("MAX_PAGES", "30"))   # posting pages opened per run (feeds with text don't count)
 EXCERPT = 5000          # characters of text passed to the task per posting
+MIN_TEXT = 200          # shorter "descriptions" are placeholders (Bol's feed only holds "x"): open the page instead
 INTRO = 600             # of which: opening lines, when the rest has to be cut
 
 NICE = re.compile(r"\b(plus|bonus|nice[- ]to[- ]have|advantage|preferred|asset|beneficial|desirable|pré|pluspunt)\b", re.I)
@@ -32,12 +33,13 @@ REQ_HEAD = re.compile(
     r"what you('ll| will) (need|bring)|(minimum |basic |preferred |key |job |role )?(requirements?|qualifications?)\b|"
     r"who (you are|are you)|about you\b|(your|the|ideal|candidate) ?(candidate )?profile|you (have|bring)\b|you('re| are) (someone|a )|"
     r"(must|nice)[- ]?(to )?haves?|(your )?(skills|experience)\b|(is this|does this sound like) you|this is you|"
-    r"how to succeed|knowledge and skills|"
+    r"what will you (bring|need)|who (are we|we are|we're) looking for|how about you|even better if|"
+    r"how to succeed|knowledge and skills|wie zoeken (we|wij)|succesfactoren|mooi meegenomen|"
     r"wat (breng|vragen|neem|verwachten|heb) |wie ben jij|dit ben jij|dit breng|jouw profiel|jij (hebt|bent)|functie-?eisen", re.I)
 DUTY_HEAD = re.compile(
     r"what (you'll|you will|will you|you|you'd) ?(be )?(do|doing|ship|own|work on|deliver|be responsible)|"
     r"(your |the |key |main |core |job |role )*(responsibilities|duties|tasks|accountabilities|impact|mission|role|challenge|job)\b|"
-    r"key result areas|about (the|this) (role|job|position)|in this role|the (opportunity|position)|"
+    r"roles? (and|&) responsibilities|rol(len)? en verantwoordelijkheden|your ownership|you will:?$|key result areas|about (the|this) (role|job|position)|in this role|the (opportunity|position)|"
     r"(these are|as an? .{3,60}you)|how you('ll| will) (make|contribute)|day[- ]to[- ]day|a (typical )?day|job description|"
     r"wat ga (je|jij) doen|wat (je|jij) (gaat )?doe|jouw (rol|functie|taken|werk)|de (functie|rol)|dit ga (je|jij)|(over )?de vacature", re.I)
 PERK_HEAD = re.compile(
@@ -45,7 +47,8 @@ PERK_HEAD = re.compile(
     r"what's in (it|store)|(our |your |the )?(perks|benefits)|why (join|you'll love|work|us|choose)|we offer|our offer|"
     r"(diversity|equal opportunit|inclusion)|about (us|our company|the company)|"
     r"at \w+, this is how we play|(how to apply|application process|recruitment process|hiring process|interview process|next steps)|"
-    r"wat (wij|we) bieden|wat (krijg|bieden)|dit (krijg|bieden)|(onze )?arbeidsvoorwaarden|ons aanbod|over ons|solliciteren", re.I)
+    r"rewards and benefits|beloning(en)? en|working at \w+$|additional information$|"
+    r"wat (wij|we) bieden|wat bieden (wij|we)|wat (krijg|bieden)|dit (krijg|bieden)|(onze )?arbeidsvoorwaarden|ons aanbod|over ons|solliciteren", re.I)
 
 
 def clean(raw):
@@ -247,7 +250,11 @@ def from_page(page, url):
     page.wait_for_timeout(1500)
     jp = _jobposting(page.evaluate(JSONLD_JS))
     if jp and jp.get("description"):
-        return clean(jp["description"]), _ld_location(jp), jp.get("title") or _heading(page)
+        text = clean(jp["description"])
+        if len(text) < 400:                  # some sites put only a teaser in the structured data (Picnic)
+            body = page.inner_text("body")
+            text = body if len(body) > len(text) else text
+        return text, _ld_location(jp), jp.get("title") or _heading(page)
     body = page.inner_text("body")
     return body, "", _heading(page)
 
@@ -264,7 +271,7 @@ def _heading(page):
 def enrich(items, browser_ctx_factory):
     """Add item['details'] to each real posting in items. Returns (with_text, without_text)."""
     todo = [it for it in items if not str(it.get("id", "")).startswith(("page-", "list-"))]
-    need_page = [it for it in todo if not it.get("text")]
+    need_page = [it for it in todo if len(clean(it.get("text"))) < MIN_TEXT]
     pages_opened, failed = 0, 0
     if need_page:
         try:
@@ -291,7 +298,7 @@ def enrich(items, browser_ctx_factory):
     for it in todo:
         text = it.pop("text", "") or ""
         loc = it.pop("page_location", "") or it.get("location") or ""   # posting page beats card text
-        if text.strip():
+        if len(clean(text)) >= MIN_TEXT:
             with_text += 1
             it["details"] = analyse(it.get("title", ""), loc, text)
         else:

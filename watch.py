@@ -264,13 +264,16 @@ def main(watch_set="ticketing"):
             browser = pw.chromium.launch()
             ctx = browser.new_context(user_agent=UA, locale="en-GB")
             for name, fn in browser_sources().items():
-                page = ctx.new_page()
-                try:
-                    results[name] = fn(page)
-                except Exception as e:
-                    errors[name] = f"{type(e).__name__}: {e}"[:300]
-                finally:
-                    page.close()
+                for attempt in (1, 2):       # a slow page often loads the second time (Rituals)
+                    page = ctx.new_page()
+                    try:
+                        results[name] = fn(page)
+                        errors.pop(name, None)
+                        break
+                    except Exception as e:
+                        errors[name] = f"{type(e).__name__}: {e}"[:300]
+                    finally:
+                        page.close()
             browser.close()
     except Exception as e:
         for name in browser_sources():
