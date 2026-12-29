@@ -1,6 +1,6 @@
 {
  "ticketing": {
-  "run_at": "2026-12-29T15:01:56+00:00",
+  "run_at": "2026-12-29T15:29:28+00:00",
   "sources": {
    "CM.com": 19,
    "Fever": 11,
@@ -501,9 +501,9 @@
    {
     "company": "Fever",
     "title": "Marketing Strategy Associate (Madrid based)",
-    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088211101",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088614101",
     "details": {
-     "location": "Rotterdam",
+     "location": "Eindhoven",
      "abroad": false,
      "work_mode": "hybrid",
      "dutch": "required",
@@ -543,9 +543,9 @@
    {
     "company": "Fever",
     "title": "Marketing Strategy Associate (Madrid based)",
-    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088614101",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088211101",
     "details": {
-     "location": "Eindhoven",
+     "location": "Rotterdam",
      "abroad": false,
      "work_mode": "hybrid",
      "dutch": "required",
@@ -846,12 +846,14 @@
   ]
  },
  "tech": {
-  "run_at": "2026-12-29T15:15:10+00:00",
+  "run_at": "2026-12-29T15:40:59+00:00",
   "sources": {
    "Adyen": 20,
    "Bol": 6,
+   "Channable": 2,
    "Miro": 0,
    "Mollie": 4,
+   "Netflix": 0,
    "Tebi": 1,
    "Tiqets": 3,
    "Woolsocks": 2,
@@ -872,6 +874,7 @@
    "Swapfiets": 1,
    "Vinted": 3,
    "Zenchef": 1,
+   "Rituals": 12,
    "EPI Company": 2,
    "Klarna": 0,
    "Chainels": 3,
@@ -880,23 +883,22 @@
    "ING": 3
   },
   "errors": {
-   "Booking": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "Channable": "HTTPError: HTTP Error 503: Service Unavailable",
-   "Netflix": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-   "Rituals": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://careers.rituals.com/en-NL/jobs/?locationType=offices&page=1\", waiting until \"domcontentloaded\"\n"
+   "Booking": "URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   "warnings": {},
   "details_coverage": {
-   "with_text": 89,
-   "without_text": 6
+   "with_text": 109,
+   "without_text": 0
   },
   "new": 0,
   "closed": 0,
   "baseline": [
    "Adyen",
    "Bol",
+   "Channable",
    "Miro",
    "Mollie",
+   "Netflix",
    "Tebi",
    "Tiqets",
    "Woolsocks",
@@ -917,6 +919,7 @@
    "Swapfiets",
    "Vinted",
    "Zenchef",
+   "Rituals",
    "EPI Company",
    "Klarna",
    "Chainels",
@@ -1351,67 +1354,161 @@
    {
     "company": "Bol",
     "title": "Data Analist Partner Sales & Marketing Excellence",
-    "url": "https://banen.bol.com/vacature/8785155002/?gh_jid=8785155002",
+    "url": "https://careers.bol.com/en/jobs/data-analist-partner-sales-marketing-excellence/8785155002/",
     "details": {
-     "location": "Utrecht",
+     "location": "Utrecht, NL",
      "abroad": false,
-     "text": "",
-     "note": "no description captured - open the page"
+     "work_mode": "",
+     "dutch": "Dutch-language posting",
+     "dutch_evidence": "",
+     "years": [
+      "elijke vervolgstappen. Je hebt minimaal 2+ jaar relevante ervaring en structureert zelf"
+     ],
+     "sql": true,
+     "api": false,
+     "python": true,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Data Analist Partner Sales & Marketing Excellence \n Commerciële data expert die onze partner sales & marketing organisatie laat vlammen\n Hoe maak jij onze klanten blij?\n Door richting te geven aan onze Partner Sales & Marketing organisatie met impactvolle analyses, concrete adviezen en schaalbare da"
     }
    },
    {
     "company": "Bol",
     "title": "Marketing Data Analyst",
-    "url": "https://banen.bol.com/vacature/8230359002/?gh_jid=8230359002",
+    "url": "https://careers.bol.com/en/jobs/marketing-data-analyst/8230359002/",
     "details": {
-     "location": "Utrecht",
+     "location": "Utrecht, NL",
      "abroad": false,
-     "text": "",
-     "note": "no description captured - open the page"
+     "work_mode": "",
+     "dutch": "Dutch-language posting",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": true,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Marketing Data Analyst \n Maak Marketing Analytics schaalbaar, robuust en snel\n Hoe maak jij partners blij?\n Bij bol werken we continu aan het platform om een betere toekomst te creëren voor meer dan 13 miljoen klanten en meer dan 47.000 partners. Onze Advertising via bol (Avb) proposities, die consu"
     }
    },
    {
     "company": "Bol",
     "title": "Marketing Intelligence Analyst",
-    "url": "https://banen.bol.com/vacature/8966764002/?gh_jid=8966764002",
+    "url": "https://careers.bol.com/en/jobs/marketing-intelligence-analyst/8966764002/",
     "details": {
-     "location": "Utrecht",
+     "location": "Utrecht, NL",
      "abroad": false,
-     "text": "",
-     "note": "no description captured - open the page"
+     "work_mode": "",
+     "dutch": "Dutch-language posting",
+     "dutch_evidence": "",
+     "years": [
+      "eringen. Data-expert Je hebt minimaal 5 jaar ervaring in marketing analytics, CRM, c"
+     ],
+     "sql": true,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Marketing Intelligence Analyst \n Help jij ons om miljoenen klanten relevanter te bereiken en onze owned channels naar een hoger niveau te tillen?\n Hoe maak jij onze klanten blij?\n Bij bol spelen owned channels zoals e-mail en app push een steeds grotere rol in hoe we klanten inspireren, activeren en"
     }
    },
    {
     "company": "Bol",
     "title": "Process Improvement Specialist Supplier Operations",
-    "url": "https://banen.bol.com/vacature/8885066002/?gh_jid=8885066002",
+    "url": "https://careers.bol.com/en/jobs/process-improvement-specialist-supplier-operations/8885066002/",
     "details": {
-     "location": "Utrecht",
+     "location": "Utrecht, NL",
      "abroad": false,
-     "text": "",
-     "note": "no description captured - open the page"
+     "work_mode": "",
+     "dutch": "mentioned - check",
+     "dutch_evidence": "Met jouw uitstekende communicatieve vaardigheden in zowel Nederlands als Engels, communiceer je effectief met diverse stakeholders.",
+     "years": [],
+     "sql": true,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Process Improvement Specialist Supplier Operations\n Hoe maak jij onze klanten blij?\n Bol wil het dagelijks leven van mensen makkelijker maken. Hoe? Bijvoorbeeld door te borgen dat klanten vinden wat ze zoeken. Relaties met onze leveranciers zijn hiervoor belangrijk en als Process Improvement Special"
     }
    },
    {
     "company": "Bol",
     "title": "Product Manager - Purchase Execution",
-    "url": "https://banen.bol.com/vacature/8990365002/?gh_jid=8990365002",
+    "url": "https://careers.bol.com/en/jobs/product-manager-purchase-execution/8990365002/",
     "details": {
-     "location": "Utrecht",
+     "location": "Utrecht, NL",
      "abroad": false,
-     "text": "",
-     "note": "no description captured - open the page"
+     "work_mode": "",
+     "dutch": "Dutch-language posting",
+     "dutch_evidence": "",
+     "years": [
+      "or een gezamenlijke visie. Met minimaal 3 jaar relevante ervaring, bij voorkeur in e-c"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Product Manager - Purchase Execution \n Bouw mee aan de schaalbare inkooptechnologie die zorgt dat onze artikelen altijd beschikbaar zijn voor miljoenen klanten\n Je zorgt ervoor dat elk artikel dat we direct verkopen beschikbaar is op het moment dat de klant wil kopen. Door nee-verkopen te voorkomen,"
     }
    },
    {
     "company": "Bol",
     "title": "Supply Chain Analyst - Commercial Demand Fashion",
-    "url": "https://banen.bol.com/vacature/8934978002/?gh_jid=8934978002",
+    "url": "https://careers.bol.com/en/jobs/supply-chain-analyst-commercial-demand-fashion/8934978002/",
     "details": {
-     "location": "Utrecht",
+     "location": "Utrecht, NL",
      "abroad": false,
-     "text": "",
-     "note": "no description captured - open the page"
+     "work_mode": "",
+     "dutch": "Dutch-language posting",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": true,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Supply Chain Analyst - Commercial Demand Fashion\n Bouwen aan en implementeren van een schaalbare en data-gedreven voorraadstrategie voor onze fashioncategorieën.\n Hoe maak jij onze klanten blij?\n Je zorgt ervoor dat de favoriete mode-items van onze klanten op het juiste moment op voorraad zijn. Door"
+    }
+   },
+   {
+    "company": "Channable",
+    "title": "Customer Success Manager France",
+    "url": "https://jobs.channable.com/o/customer-success-manager-france-5",
+    "details": {
+     "location": "Utrecht, Utrecht, Netherlands",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Your challenge \n You'll be part of one of the fastest-growing markets within Channable. You'll work with digital marketing agencies, fast-growing webshops and the marketing teams behind well-known international brands, building a network across the French e-commerce landscape. Working with (senior) "
+    }
+   },
+   {
+    "company": "Channable",
+    "title": "Senior Customer Success Manager Benelux",
+    "url": "https://jobs.channable.com/o/senior-customer-success-manager-benelux-9",
+    "details": {
+     "location": "Utrecht, Utrecht, Netherlands",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "required",
+     "dutch_evidence": "Your language skills include excellent written and spoken Dutch (C2) and English at a C1 level.",
+     "years": [
+      "processes. What you bring: You have 3+ years' experience in Customer Success, Accoun"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "Channable is a fast-growing B2B SaaS platform driving digital commerce across the globe. By offering a fully integrated solution, we empower marketers, online stores, and digital agencies to manage, scale, and optimize their online activities. \n As the market leader in the Benelux, we owe our succes"
     }
    },
    {
@@ -1650,46 +1747,6 @@
      "seniority": "lead",
      "page_says_filled": false,
      "text": "At Growy we are building the farms of the future. Indoors, vertically and pesticide-free. Our farm in Amsterdam is the first large-scale commercial vertical farm in the Netherlands. We grow salads, herbs and microgreens that we deliver to both supermarkets and restaurants across the Netherlands and "
-    }
-   },
-   {
-    "company": "Capisoft",
-    "title": "Projectmanager marketing",
-    "url": "https://capisoft.nl/careers/projectmanager-marketing",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "required",
-     "dutch_evidence": "Je spreekt en schrijft vloeiend Nederlands en Engels",
-     "years": [
-      "tegelijk Wie je bent Je hebt minimaal 1-3 jaar ervaring als project manager, bij voork"
-     ],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "",
-     "page_says_filled": false,
-     "text": "Je houdt overzicht over alles wat er voor een merk gemaakt en gelanceerd wordt: content, campagnes, shoots en de mensen die het doen. Bij Capisoft word je verantwoordelijk voor een van de merken die we nu opbouwen.\n Over Capisoft\n Capisoft is ontstaan aan de Vrije Universiteit Amsterdam en is uitgeg"
-    }
-   },
-   {
-    "company": "Backbase",
-    "title": "Talent Acquisition Business Partner GTM & Executive",
-    "url": "https://www.backbase.com/careers/jobs/8517282-talent-acquisition-business-partner-gtm-executive",
-    "details": {
-     "location": "RECRUITMENT · AMSTERDAM",
-     "abroad": false,
-     "work_mode": "hybrid",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "",
-     "page_says_filled": false,
-     "text": "Skip to main content\nBackbase introduces Delivery Factory\nSolutions\nSegments\nBanking OS\nMarketplace\nCustomers\nInsights\nSearch\nBOOK A STRATEGY CALL\nBOOK A STRATEGY CALL\nCAREERS\nOverview\nJobs\nStories\nLocations\nBackbase\n/\nCareers\n/\nJobs\n/\nTalent Acquisition Business Partner GTM & Executive\nAMSTERDAM - "
     }
    }
   ]
