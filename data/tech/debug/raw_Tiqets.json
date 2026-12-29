@@ -5,40 +5,34 @@
   "url": "https://tiqets.homerun.co/engineer-i-backend",
   "location": ""
  },
- "analytics-engineer": {
-  "id": "analytics-engineer",
-  "title": "Analytics Engineer",
-  "url": "https://tiqets.homerun.co/analytics-engineer",
-  "location": ""
- },
  "senior-platform-engineer-2": {
   "id": "senior-platform-engineer-2",
   "title": "Senior Platform Engineer 2",
   "url": "https://tiqets.homerun.co/senior-platform-engineer-2",
   "location": ""
  },
- "senior-product-manager-b2c": {
-  "id": "senior-product-manager-b2c",
-  "title": "Senior Product Manager B2C",
-  "url": "https://tiqets.homerun.co/senior-product-manager-b2c",
-  "location": ""
- },
- "digital-marketing-intern-5": {
-  "id": "digital-marketing-intern-5",
-  "title": "Digital Marketing Intern 5",
-  "url": "https://tiqets.homerun.co/digital-marketing-intern-5",
-  "location": ""
- },
- "merchandising-intern-5": {
-  "id": "merchandising-intern-5",
-  "title": "Merchandising Intern 5",
-  "url": "https://tiqets.homerun.co/merchandising-intern-5",
-  "location": ""
- },
  "product-marketing-tech-performance": {
   "id": "product-marketing-tech-performance",
   "title": "Product Marketing Tech Performance",
   "url": "https://tiqets.homerun.co/product-marketing-tech-performance",
+  "location": ""
+ },
+ "senior-data-scientist": {
+  "id": "senior-data-scientist",
+  "title": "Senior Data Scientist",
+  "url": "https://tiqets.homerun.co/senior-data-scientist",
+  "location": ""
+ },
+ "financial-strategy-analyst-3": {
+  "id": "financial-strategy-analyst-3",
+  "title": "Financial Strategy Analyst 3",
+  "url": "https://tiqets.homerun.co/financial-strategy-analyst-3",
+  "location": ""
+ },
+ "operational-excellence-project-manager-2": {
+  "id": "operational-excellence-project-manager-2",
+  "title": "Operational Excellence Project Manager 2",
+  "url": "https://tiqets.homerun.co/operational-excellence-project-manager-2",
   "location": ""
  }
 }

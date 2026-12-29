@@ -1,0 +1,32 @@
+{
+ "https://capisoft.nl/careers/social-media-manager": {
+  "id": "https://capisoft.nl/careers/social-media-manager",
+  "title": "Social media manager",
+  "url": "https://capisoft.nl/careers/social-media-manager",
+  "location": "Amsterdam"
+ },
+ "https://capisoft.nl/careers/sales-lead-legaltech-saas": {
+  "id": "https://capisoft.nl/careers/sales-lead-legaltech-saas",
+  "title": "Sales lead legaltech saas",
+  "url": "https://capisoft.nl/careers/sales-lead-legaltech-saas",
+  "location": "Amsterdam"
+ },
+ "https://capisoft.nl/careers/performance-and-growth-marketeer": {
+  "id": "https://capisoft.nl/careers/performance-and-growth-marketeer",
+  "title": "Performance and growth marketeer",
+  "url": "https://capisoft.nl/careers/performance-and-growth-marketeer",
+  "location": "Amsterdam"
+ },
+ "https://capisoft.nl/careers/projectmanager-marketing": {
+  "id": "https://capisoft.nl/careers/projectmanager-marketing",
+  "title": "Projectmanager marketing",
+  "url": "https://capisoft.nl/careers/projectmanager-marketing",
+  "location": "Amsterdam"
+ },
+ "https://capisoft.nl/careers/videograaf": {
+  "id": "https://capisoft.nl/careers/videograaf",
+  "title": "Videograaf",
+  "url": "https://capisoft.nl/careers/videograaf",
+  "location": "Amsterdam"
+ }
+}
