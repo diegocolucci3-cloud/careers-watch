@@ -1,77 +1,930 @@
 {
  "ticketing": {
-  "run_at": "2026-12-16T10:51:57+00:00",
+  "run_at": "2026-12-29T14:42:11+00:00",
   "sources": {
-   "CM.com": 17,
+   "CM.com": 19,
    "Fever": 11,
    "Stager": 2,
    "Weeztix": 8,
    "Bleep": 1,
    "Celebratix": 1,
-   "Eventim": 6,
-   "Fastlane": 1,
+   "Eventim": 9,
+   "Fastlane": 2,
    "Tixly": 1,
    "WeTicket": 1,
-   "Stage Entertainment": 11
+   "Stage Entertainment": 14
   },
   "errors": {},
   "warnings": {},
   "details_coverage": {
-   "with_text": 0,
+   "with_text": 65,
    "without_text": 0
   },
   "new": 0,
   "closed": 0,
-  "baseline": [],
-  "sample": []
+  "baseline": [
+   "CM.com",
+   "Fever",
+   "Stager",
+   "Weeztix",
+   "Bleep",
+   "Celebratix",
+   "Eventim",
+   "Fastlane",
+   "Tixly",
+   "WeTicket",
+   "Stage Entertainment"
+  ],
+  "sample": [
+   {
+    "company": "CM.com",
+    "title": "Client Representative",
+    "url": "https://jobs.cm.com/o/client-representative-1",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Fluent Dutch and English, French/German is a plus.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Pricing & Commercial Models Manager",
+    "url": "https://jobs.cm.com/o/pricing-commercial-models-manager",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Dutch is a plus.",
+     "years": [
+      "ble experience at that level. At least 7 years of relevant work experience in pricing"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "You probably remember the best interaction you’ve ever had with a company, and the worst one too. What makes one customer journey feel effortless and personal, while another feels slow and generic?\n With our AI-powered Customer Engagement Platform, we connect conversations, customer data and payment"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Trust & Certification Manager",
+    "url": "https://jobs.cm.com/o/trust-certification-manager",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "You speak and write Dutch and English fluently.",
+     "years": [
+      "ike a year from now. You have at least 5 years of work experience in a role involving"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "From security and quality to ESG: you prove that customers can trust us \n Behind every payment, every conversation and every customer relationship at CM.com is a promise: that our customers can safely entrust us with their data, their money and their customer contact. As Trust & Certification Manage"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Cyber Security Professional",
+    "url": "https://jobs.cm.com/o/cyber-security-professional-2",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Dutch is a plus",
+     "years": [
+      ", and share what works with your team. 5+ years of hands on experience in cyber securit"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "F&B Specialist",
+    "url": "https://jobs.cm.com/o/fb-specialist-4",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "Dutch-language posting",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "De Bistro van CM.com is hét werkgebied van CM’s Food en Beverage team. Als Kok zorg jij er samen met je collega’s van het team voor dat onze medewerkers op het hoofdkantoor van CM.com in Breda dag in dag uit kunnen genieten van goed eten.\n De Bistro biedt elke dag een divers ontbijt- en lunchbuffet "
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Junior IT Engineer (NOC)",
+    "url": "https://jobs.cm.com/o/junior-it-engineer-noc-5",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "You are fluent in Dutch and English;",
+     "years": [],
+     "sql": true,
+     "api": false,
+     "python": false,
+     "seniority": "junior",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Business Controller",
+    "url": "https://jobs.cm.com/o/business-controller-4",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Dutch is a plus, as is experience in an internationally operating, listed organization.",
+     "years": [],
+     "sql": true,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "HR Payroll Specialist",
+    "url": "https://jobs.cm.com/o/hr-payroll-specialist",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Fluent in Dutch and English",
+     "years": [
+      ", and share what works with your team. 3+ years of experience in Dutch payroll, running"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Customer Success Manager",
+    "url": "https://jobs.cm.com/o/customer-success-manager-14",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Fluency in both Dutch and English",
+     "years": [],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Marketing Manager SA",
+    "url": "https://jobs.cm.com/o/marketing-manager-sa",
+    "details": {
+     "location": "Cape Town, Western Cape, South Africa",
+     "abroad": true,
+     "work_mode": "hybrid",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      ", and share what works with your team. 3 to 5 years in B2B digital marketing, ideally in te"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "HR Specialist",
+    "url": "https://jobs.cm.com/o/hr-specialist-1",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Excellent Dutch and English, spoken and written",
+     "years": [
+      "elated field, or equivalent experience 3+ years of experience in HR Operations, HR admi"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Client Executive - SaaS & Solutions | Nordics & Baltics",
+    "url": "https://jobs.cm.com/o/client-executive-saas-solutions-nordics-baltics",
+    "details": {
+     "location": "Copenhagen, Hovedstaden, Denmark",
+     "abroad": true,
+     "work_mode": "hybrid",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform” \n What we value \n Every CM.com collea"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Partner Manager",
+    "url": "https://jobs.cm.com/o/partner-manager-2",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Fluent in Dutch and English, our internal company language",
+     "years": [
+      "team. A bachelor’s or master’s degree 5+ years of experience in the tech industry, in"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Head of Industry Retail & Ecommerce",
+    "url": "https://jobs.cm.com/o/head-of-industry-retail-ecommerce",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Languages: fluent English and Dutch.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "head",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Head of Partner Management",
+    "url": "https://jobs.cm.com/o/head-of-partner-management",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Languages fluent in English and Dutch.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "head",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Client Executive",
+    "url": "https://jobs.cm.com/o/client-executive",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Languages: fluent in Dutch and English, written and spoken",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Customer Success Manager (France)",
+    "url": "https://jobs.cm.com/o/customer-success-manager-france",
+    "details": {
+     "location": "Paris, Île-de-France, France",
+     "abroad": true,
+     "work_mode": "on-site",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "ork and share what works with the team 3-5+ years of experience in customer success, acco"
+     ],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform”\n What we value \n Every CM.com colleag"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "Technical Support Specialist - Payments",
+    "url": "https://jobs.cm.com/o/technical-support-specialist-payments",
+    "details": {
+     "location": "Breda, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Fluent in Dutch, this is a hard requirement",
+     "years": [],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform” \n What we value \n Every CM.com collea"
+    }
+   },
+   {
+    "company": "CM.com",
+    "title": "The CM.com Talent Pool",
+    "url": "https://jobs.cm.com/o/the-cmcom-talent-pool",
+    "details": {
+     "location": "Amsterdam, Noord-Holland, Netherlands",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "We turn every customer interaction into an opportunity. We connect conversations, customer data and payments with AI Agents so that companies can deliver personal customer journeys at scale: both online and in person.\n “The entire customer journey. One platform” \n What we value \n Every CM.com collea"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Business Development Manager",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4941037101",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "required",
+     "dutch_evidence": "Fluency in Dutch",
+     "years": [
+      "ng experiences Who You Are At least 4+ years of top tier consulting or equivalent ex",
+      "experience, with ideally an additional 4+ years of experience in relevant sectors (e.g."
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Junior Partner Associate",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4969160101",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Fluent English and Dutch, other languages are a plus!",
+     "years": [
+      "riented while looking around corners. 1+ years in a project management role or consult"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "associate, junior",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Lead Partner Project Manager",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5028952101",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Fluent English and Dutch, other languages are a plus!",
+     "years": [
+      "riented while looking around corners. 5+ years in a project management role or consult"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "lead",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Lead Strategic Partner Manager",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5026480101",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Fluent English and Dutch, other languages are a plus!",
+     "years": [
+      "riented while looking around corners. 5+ years in a project management role or consult"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "lead",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Marketing Strategy Associate (Madrid based)",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088208101",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "required",
+     "dutch_evidence": "You have a Native level of Dutch and a good level of English - no Spanish required!",
+     "years": [
+      "sed in Madrid Who You Are: You have 3-5 years of experience in Digital Marketing, Fac"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "associate",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Marketing Strategy Associate (Madrid based)",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088211101",
+    "details": {
+     "location": "Rotterdam",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "required",
+     "dutch_evidence": "You have a Native level of Dutch and a good level of English - no Spanish required!",
+     "years": [
+      "sed in Madrid Who You Are: You have 3-5 years of experience in Digital Marketing, Fac"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "associate",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Marketing Strategy Associate (Madrid based)",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088614101",
+    "details": {
+     "location": "Eindhoven",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "required",
+     "dutch_evidence": "You have a Native level of Dutch and a good level of English - no Spanish required!",
+     "years": [
+      "sed in Madrid Who You Are: You have 3-5 years of experience in Digital Marketing, Fac"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "associate",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Marketing Strategy Associate (Madrid based)",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5088654101",
+    "details": {
+     "location": "The Hague",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "required",
+     "dutch_evidence": "You have a Native level of Dutch and a good level of English - no Spanish required!",
+     "years": [
+      "sed in Madrid Who You Are: You have 3-5 years of experience in Digital Marketing, Fac"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "associate",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Partner Project Manager",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4969188101",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Fluent English and Dutch, other languages are a plus!",
+     "years": [
+      "riented while looking around corners. 2+ years in a project management role or consult"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Senior Business Development Manager",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4940989101",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "required",
+     "dutch_evidence": "Fluency in Dutch and English is required for this role.",
+     "years": [
+      "you should bring to the table: At least 5+ years of top tier consulting or equivalent ex",
+      "experience, with ideally an additional 4+ years of experience in relevant sectors (e.g."
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Fever",
+    "title": "Senior Market Strategy & Partnerships Manager",
+    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4940985101",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "hybrid",
+     "dutch": "required",
+     "dutch_evidence": "Fluency in Dutch and English is required for this role.",
+     "years": [
+      "you should bring to the table: At least 5+ years of top tier consulting or equivalent ex",
+      "experience, with ideally an additional 4+ years of experience in relevant sectors (e.g."
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "Hey there! \nWe’re Fever , the world’s leading tech platform for culture and live entertainment.\n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment"
+    }
+   },
+   {
+    "company": "Stager",
+    "title": "Internship Business Development Marketing 3",
+    "url": "https://stager.homerun.co/internship-business-development-marketing-3",
+    "details": {
+     "location": "Rotterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "required",
+     "dutch_evidence": "Je beheerst de Nederlandse en Engelse taal goed.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "internship",
+     "page_says_filled": false,
+     "text": "We bouwen aan het meest uitgebreide event tech platform op deze planeet. Ons systeem helpt evenementorganisatoren bij het plannen en het promoten van hun evenementen en de verkoop van tickets. We zijn op zoek naar een stagiair(e) vanaf februari 2027.\n Wat ga je doen? Als stagiair(e) business develop"
+    }
+   },
+   {
+    "company": "Stager",
+    "title": "Internship Software Engineer 2",
+    "url": "https://stager.homerun.co/internship-software-engineer-2",
+    "details": {
+     "location": "Rotterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "mentioned - check",
+     "dutch_evidence": "Je spreekt Engels en bij voorkeur Nederlands.",
+     "years": [],
+     "sql": true,
+     "api": true,
+     "python": false,
+     "seniority": "internship",
+     "page_says_filled": false,
+     "text": "We bouwen aan het meest uitgebreide event tech platform op deze planeet. Ons systeem helpt evenementorganisatoren bij het plannen en het promoten van hun evenementen en de verkoop van tickets. We zijn op zoek naar een stagiair(e) vanaf februari 2027.\n Over de Stager-applicatie De Stager-applicatie i"
+    }
+   },
+   {
+    "company": "Weeztix",
+    "title": "Lead Support | Organiser & Visitor",
+    "url": "https://weeztix.recruitee.com/o/lead-support-organiser-visitor",
+    "details": {
+     "location": "Eindhoven, Noord-Brabant, Nederland",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Fluent in Dutch and English, French is a plus",
+     "years": [
+      "when things get busy. And you bring: 3–5 years of experience in Support, Customer Serv"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "lead",
+     "page_says_filled": false,
+     "text": "Lead Support — Organiser & Visitor \n Our support team is one of the most important teams at Weeztix. Organisers rely on us to run their events every day, and thousands of visitors rely on us to get them through the gate. \n As Lead Support, you're responsible for the entire support operation. You'll "
+    }
+   },
+   {
+    "company": "Weeztix",
+    "title": "Sales Account Executive | Business & Sports",
+    "url": "https://weeztix.recruitee.com/o/sales-account-executive-business-sports",
+    "details": {
+     "location": "Amsterdam, Noord-Holland, Nederland",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "mentioned - check",
+     "dutch_evidence": "We zijn op zoek naar een Sales Account Executive Business & Sports die ons Nederlandse team komt versterken en organisaties helpt met ticketing.",
+     "years": [
+      "iemand je vertelt wat je moet doen Je 2-4 jaar commerciële ervaring hebt Je comforta"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Sales Account Executive | Business & Sports \n Ben jij een echte dealmaker die energie krijgt van het openen van nieuwe deuren, het bouwen van relaties en het winnen van nieuwe klanten? Heb je feeling met de business- en sportwereld en word je enthousiast van een snelgroeiende scale-up waar je echt i"
+    }
+   },
+   {
+    "company": "Weeztix",
+    "title": "Open Vacancy",
+    "url": "https://weeztix.recruitee.com/o/open-vacancy-1",
+    "details": {
+     "location": "Eindhoven, Noord-Brabant, Netherlands",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Is your dream job missing? Let’s create it together! 🚀 \n Are you scrolling through our current openings and thinking, \"These are great, but where do I fit in?\" If you’ve got a unique set of skills and the feeling that you belong at Weeztix, we want to hear from you. We don’t just hire for positions;"
+    }
+   },
+   {
+    "company": "Weeztix",
+    "title": "Stage Warehouse & Logistics",
+    "url": "https://weeztix.recruitee.com/o/stage-warehouse-logistics",
+    "details": {
+     "location": "Amsterdam, Noord-Holland, Nederland",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "mentioned - check",
+     "dutch_evidence": "Je spreekt Nederlands en Engels.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Stage Warehouse & Logistics \n Zonder jouw voorbereiding, geen show. Ben jij de ruggengraat van onze operatie? \n Stel je voor: Paaspop staat op het punt te beginnen. Duizenden scanners, pinterminals en servers moeten vlekkeloos werken. Eén hapering kan chaos betekenen. Wie zorgt dat die tech 100% bat"
+    }
+   },
+   {
+    "company": "Weeztix",
+    "title": "Stage Projectmanagement",
+    "url": "https://weeztix.recruitee.com/o/stage-projectmanagement",
+    "details": {
+     "location": "Amsterdam, Noord-Holland, Nederland",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "mentioned - check",
+     "dutch_evidence": "Je spreekt Nederlands en Engels.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Stage Project Management \n Vergeet koffie halen en kopietjes maken. Wij zoeken een stagiair die het festivalterrein op wil. \n Studieboeken zijn nuttig, maar het echte vak leer je niet in de collegebanken. Dat leer je als de poorten open gaan bij Paaspop, als de spanning stijgt bij Club Brugge of als"
+    }
+   },
+   {
+    "company": "Weeztix",
+    "title": "Sales Operations Stagiair Event Industry",
+    "url": "https://weeztix.recruitee.com/o/sales-operations-stagiair-event-industry",
+    "details": {
+     "location": "Amsterdam, Noord-Holland, Nederland",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "mentioned - check",
+     "dutch_evidence": "Je spreekt Nederlands én Engels.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Sales Operations Stagiair Event Industry \n Over Weeztix \nWeeztix is een snelgroeiend bedrijf dat de ticketing van evenementen verzorgt. Van wereldwijde festivals tot sporttoernooien en van lokale theaters tot poppodia, ieder soort evenement is bij ons aan het juiste adres. Weeztix is een Software-As"
+    }
+   },
+   {
+    "company": "Weeztix",
+    "title": "Sales Account Executive Cashless",
+    "url": "https://weeztix.recruitee.com/o/sales-account-executive-cashless",
+    "details": {
+     "location": "Amsterdam, Noord-Holland, Nederland",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "mentioned - check",
+     "dutch_evidence": "Je Nederlands en Engels spreekt",
+     "years": [
+      "iemand je vertelt wat je moet doen Je 2-4 jaar commerciële ervaring hebt Je comforta"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Sales Account Executive Cashless \n Ben jij een commerciële pionier die graag nieuwe markten verovert? Krijg jij energie van innovatieve software, het bouwen van relaties en het sluiten van deals? Dan is dit jouw rol. We zijn op zoek naar een Sales Account Executive Cashless die organisaties helpt me"
+    }
+   },
+   {
+    "company": "Weeztix",
+    "title": "Visitor Support | Evenement industrie | Eindhoven",
+    "url": "https://weeztix.recruitee.com/o/visitor-support-evenement-industrie-eindhoven-2",
+    "details": {
+     "location": "Eindhoven, Noord-Brabant, Nederland",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "required",
+     "dutch_evidence": "Vloeiend Nederlands en Engels.",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Visitor Support \n Visitor Support (32-40 uur) \n Je ticket is kwijt, je refund laat op zich wachten of je staat voor de poort en je QR-code werkt niet. Op dat moment wil je maar één ding: iemand die je snel en vriendelijk helpt. Jij bent die persoon! \n Als Visitor Support help je de bezoekers van dui"
+    }
+   }
+  ]
  },
  "tech": {
-  "run_at": "2026-12-16T11:03:06+00:00",
+  "run_at": "2026-12-29T14:54:06+00:00",
   "sources": {
-   "Adyen": 28,
-   "Bol": 5,
-   "Booking": 24,
-   "Channable": 3,
+   "Adyen": 21,
+   "Bol": 6,
+   "Channable": 2,
    "Miro": 0,
    "Mollie": 4,
    "Netflix": 0,
-   "Tebi": 3,
-   "Tiqets": 2,
+   "Tebi": 1,
+   "Tiqets": 3,
    "Woolsocks": 2,
    "Notion": 0,
    "Silverflow": 1,
    "Growy": 1,
    "Capisoft": 1,
-   "Backbase": 5,
+   "Backbase": 6,
    "Bird": 0,
    "Bolt": 2,
-   "bunq": 2,
-   "Catawiki": 2,
-   "Just Eat Takeaway": 32,
-   "Lightspeed": 1,
+   "bunq": 1,
+   "Catawiki": 0,
+   "Just Eat Takeaway": 24,
+   "Lightspeed": 4,
    "Otrium": 1,
    "Picnic": 1,
-   "Sendcloud": 3,
+   "Sendcloud": 4,
    "Swapfiets": 1,
-   "Vinted": 2,
+   "Vinted": 3,
    "Zenchef": 1,
-   "Rituals": 6,
+   "Rituals": 12,
    "EPI Company": 2,
    "Klarna": 0,
-   "Chainels": 2,
+   "Chainels": 3,
    "Polarsteps": 0,
-   "Holie's": 3,
-   "ING": 6
+   "Holie's": 2,
+   "ING": 3
   },
-  "errors": {},
+  "errors": {
+   "Booking": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
   "warnings": {},
   "details_coverage": {
-   "with_text": 23,
+   "with_text": 110,
    "without_text": 0
   },
-  "new": 15,
-  "closed": 5,
+  "new": 0,
+  "closed": 0,
   "baseline": [
+   "Adyen",
+   "Bol",
+   "Channable",
+   "Miro",
+   "Mollie",
+   "Netflix",
+   "Tebi",
+   "Tiqets",
+   "Woolsocks",
+   "Notion",
+   "Silverflow",
+   "Growy",
+   "Capisoft",
+   "Backbase",
+   "Bird",
+   "Bolt",
+   "bunq",
+   "Catawiki",
+   "Just Eat Takeaway",
+   "Lightspeed",
+   "Otrium",
+   "Picnic",
+   "Sendcloud",
+   "Swapfiets",
+   "Vinted",
+   "Zenchef",
+   "Rituals",
+   "EPI Company",
+   "Klarna",
+   "Chainels",
+   "Polarsteps",
+   "Holie's",
    "ING"
   ],
   "sample": [
@@ -98,8 +951,8 @@
    },
    {
     "company": "Adyen",
-    "title": "HR Business Partner - Operations",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8456320",
+    "title": "Manager, Salesforce Integration",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8273487",
     "details": {
      "location": "Amsterdam",
      "abroad": false,
@@ -107,12 +960,160 @@
      "dutch": "not mentioned",
      "dutch_evidence": "",
      "years": [
-      ", high-growth culture. What You Have: 3+ years of HRBP experience, in a fast-paced, gl"
+      "e continuous improvement. Who You Are 7+ years of Salesforce experience (with strong S",
+      "ith strong Service Cloud expertise) and 3+ years directly leading technical teams. Deep"
      ],
      "sql": false,
      "api": false,
      "python": false,
      "seniority": "",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Partnerships Growth & Operations Lead",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8345927",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "n track Who you are You have at least 5+ years of experience in partnerships, business"
+     ],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "lead",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Principal Product Manager - Data Foundations",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "plans and ships. Who you are You have 7+ years in product, with several leading data p"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "principal",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior CDD Risk Analyst, Direct Customer Onboarding",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8285367",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "ry changes. Who You Are Experience : 6+ years experience in CDD, KYC/EDD operations o"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior CDD Risk Analyst, Reviews",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8274233",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "onal goals. Who You Are Experience : 6+ years experience in CDD, KYC, or EDD operatio"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior Credit Risk Analyst",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8243156",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "lators. Who you are You have at least 5 years of working experience in a financial ri"
+     ],
+     "sql": true,
+     "api": false,
+     "python": true,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior Fraud Risk Management Expert",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8069118",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "a seasoned Fraud Risk expert. You have 3+ years of hands-on experience in a fraud role."
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior HR Business Partner - Technology",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8456946",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "h-performance culture. What You Have: 5+ years of HR Business Partner experience in a"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
      "page_says_filled": false,
      "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
     }
@@ -140,8 +1141,8 @@
    },
    {
     "company": "Adyen",
-    "title": "Senior Product Manager - Domestic Card Schemes",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8302785",
+    "title": "Senior Partner Solution Engineer - Device Assurance",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8352766",
     "details": {
      "location": "Amsterdam",
      "abroad": false,
@@ -149,7 +1150,71 @@
      "dutch": "not mentioned",
      "dutch_evidence": "",
      "years": [
-      "offs to leadership early. Who you are 8+ years of product management experience in pay"
+      "uct-readiness decisions. Who you are: 7–10+ years of relevant engineering experience in e"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior Payments Partnerships Manager - Mastercard",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8447135",
+    "details": {
+     "location": "Amsterdam; London",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "and industry reputation. Who you are 6+ years of relevant experience in strategic par"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior Product Manager, AML",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8281712",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "he roadmap. Who you are: Experience: 8+ years of Product Management experience buildi",
+      "t-growing tech or fintech environments. 2+ years of experience in AML, fraud detection o"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Senior Product Manager - Risk Capabilities Engine",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8476636",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "d direction. Who you are: Experience: 8+ years of Product Management experience buildi"
      ],
      "sql": false,
      "api": true,
@@ -161,19 +1226,19 @@
    },
    {
     "company": "Adyen",
-    "title": "Senior Product Manager - Local Payment Methods EMEA",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8471167",
+    "title": "Senior Product Manager - Split Payments",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8045868",
     "details": {
      "location": "Amsterdam",
      "abroad": false,
-     "work_mode": "",
+     "work_mode": "remote",
      "dutch": "not mentioned",
      "dutch_evidence": "",
      "years": [
-      "offs to leadership early. Who you are 8+ years of product management experience in pay"
+      "d Product Leader: You have a minimum of 12 years of experience in a product management o"
      ],
      "sql": false,
-     "api": true,
+     "api": false,
      "python": false,
      "seniority": "senior",
      "page_says_filled": false,
@@ -181,308 +1246,501 @@
     }
    },
    {
-    "company": "Booking",
-    "title": "Customer Success Manager - Spanish speaking",
-    "url": "https://jobs.booking.com/booking/jobs/30573",
+    "company": "Adyen",
+    "title": "(Senior) Product Pricing Strategist",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8345923",
     "details": {
-     "location": "Amsterdam, Netherlands",
+     "location": "Amsterdam",
      "abroad": false,
-     "work_mode": "hybrid",
+     "work_mode": "remote",
      "dutch": "not mentioned",
      "dutch_evidence": "",
-     "years": [],
+     "years": [
+      "nce Who you are You have a minimum of 5 years of experience in a pricing or strategy"
+     ],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "senior",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Solution Architect - EPM - Supply Chain",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8105598",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "ansion impacts. Who you are You bring 4–8 years of experience in supply chain analytics"
+     ],
+     "sql": true,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Strategic Program Manager, Partnerships & GTM",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8505924",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "n track Who you are You have at least 5+ years of experience in partnerships, business"
+     ],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Strategy and Program Manager, Global Operations",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8360175",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "d the business. Who you are You have 6+ years in strategy consulting, business operat"
+     ],
+     "sql": true,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Supply Chain Data Engineer & Integration Manager",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8105603",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "ns from day one. Who you are You have 4+ years of experience in data engineering, back"
+     ],
+     "sql": true,
+     "api": true,
+     "python": true,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with "
+    }
+   },
+   {
+    "company": "Adyen",
+    "title": "Vice President of Product Management, In Store Experience",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8098423",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "remote",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "n Experienced Product Leader: You bring 15+ years of experience in the technology industr",
+      "the technology industry, with at least 12+ years operating in a senior product leadershi"
+     ],
      "sql": false,
      "api": false,
      "python": false,
      "seniority": "",
      "page_says_filled": false,
-     "text": "At Booking.com for Business, you are the trusted face and voice of our platform for corporate customers around the globe. Whether representing us at international business events and trade fairs or engaging directly with clients via phone and web meetings, you will be the key driver in attracting, c"
+     "text": "About Adyen \n Adyen is the financial technology platform of choice for leading companies. By providing end-to-end payments capabilities, data-driven insights, and financial products in a single global solution, Adyen helps businesses achieve their ambitions faster. We are a fast-growing, dynamic com"
     }
    },
    {
-    "company": "Booking",
-    "title": "Principal Delivery Enablement",
-    "url": "https://jobs.booking.com/booking/jobs/30714",
+    "company": "Bol",
+    "title": "Data Analist Partner Sales & Marketing Excellence",
+    "url": "https://banen.bol.com/vacature/8785155002/?gh_jid=8785155002",
     "details": {
-     "location": "Amsterdam, Netherlands",
-     "abroad": false,
-     "work_mode": "hybrid",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "principal",
-     "page_says_filled": false,
-     "text": "About Us: At Booking.com, data drives our decisions. Technology is at our core. And innovation is everywhere. But our company is more than datasets, lines of code or A/B tests. We’re the thrill of the first night in a new place. The excitement of the next morning. The friends you encounter. The jour"
-    }
-   },
-   {
-    "company": "Booking",
-    "title": "Technical Product Manager - Engineering Insights",
-    "url": "https://jobs.booking.com/booking/jobs/32204",
-    "details": {
-     "location": "Amsterdam, Netherlands",
+     "location": "Utrecht",
      "abroad": false,
      "work_mode": "",
      "dutch": "not mentioned",
      "dutch_evidence": "",
      "years": [],
      "sql": false,
-     "api": true,
+     "api": false,
      "python": false,
      "seniority": "",
      "page_says_filled": false,
-     "text": "About Booking.com At Booking.com, we empower millions of travelers with seamless and memorable experiences. With hundreds of millions of monthly active users, thousands of partners, and a massive global engineering footprint, we rely on world-class developer platforms, tooling, and engineering pract"
+     "text": "x"
     }
    },
    {
-    "company": "Booking",
-    "title": "Finance Process Lead",
-    "url": "https://jobs.booking.com/booking/jobs/30386",
+    "company": "Bol",
+    "title": "Marketing Data Analyst",
+    "url": "https://banen.bol.com/vacature/8230359002/?gh_jid=8230359002",
     "details": {
-     "location": "Amsterdam, Netherlands",
+     "location": "Utrecht",
      "abroad": false,
-     "work_mode": "hybrid",
-     "dutch": "mentioned - check",
-     "dutch_evidence": "Finance Process Lead Founded in 1996 in Amsterdam, Booking.com has grown from a small Dutch start-up to one of the world’s leading digital travel companies.",
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
      "years": [],
      "sql": false,
      "api": false,
      "python": false,
-     "seniority": "lead",
+     "seniority": "",
      "page_says_filled": false,
-     "text": "Finance Process Lead Founded in 1996 in Amsterdam, Booking.com has grown from a small Dutch start-up to one of the world’s leading digital travel companies. Part of Booking Holdings Inc. (NASDAQ: BKNG), Booking.com’s mission is to make it easier for everyone to experience the world. Booking.com inve"
+     "text": "x"
+    }
+   },
+   {
+    "company": "Bol",
+    "title": "Marketing Intelligence Analyst",
+    "url": "https://banen.bol.com/vacature/8966764002/?gh_jid=8966764002",
+    "details": {
+     "location": "Utrecht",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "x"
+    }
+   },
+   {
+    "company": "Bol",
+    "title": "Process Improvement Specialist Supplier Operations",
+    "url": "https://banen.bol.com/vacature/8885066002/?gh_jid=8885066002",
+    "details": {
+     "location": "Utrecht",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "x"
+    }
+   },
+   {
+    "company": "Bol",
+    "title": "Product Manager - Purchase Execution",
+    "url": "https://banen.bol.com/vacature/8990365002/?gh_jid=8990365002",
+    "details": {
+     "location": "Utrecht",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "x"
+    }
+   },
+   {
+    "company": "Bol",
+    "title": "Supply Chain Analyst - Commercial Demand Fashion",
+    "url": "https://banen.bol.com/vacature/8934978002/?gh_jid=8934978002",
+    "details": {
+     "location": "Utrecht",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "x"
     }
    },
    {
     "company": "Channable",
-    "title": "Technical Customer Support - French Speaking",
-    "url": "https://jobs.channable.com/o/technical-customer-support-french-speaking-1",
+    "title": "Customer Success Manager France",
+    "url": "https://jobs.channable.com/o/customer-success-manager-france-5",
     "details": {
      "location": "Utrecht, Utrecht, Netherlands",
      "abroad": false,
      "work_mode": "hybrid",
      "dutch": "not mentioned",
      "dutch_evidence": "",
-     "years": [
-      "ou along the way. Channable was founded 10 years ago in the heart of Utrecht. We are now"
-     ],
-     "sql": false,
-     "api": true,
-     "python": false,
-     "seniority": "",
-     "page_says_filled": false,
-     "text": "Do you speak French fluently and are you passionate about solving complex problems for a diverse range of customers? Do you want to help ecommerce businesses grow by delivering high-quality technical support? Then this role might be for you!\nYou’ll be joining our international Support department, wh"
-    }
-   },
-   {
-    "company": "Growy",
-    "title": "People Operations Lead",
-    "url": "https://growy.recruitee.com/o/people-operations-lead",
-    "details": {
-     "location": "Amsterdam, Noord-Holland, Netherlands",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "required",
-     "dutch_evidence": "Strong Dutch and English communication skills",
-     "years": [
-      "What you bring & we are looking for 5+ years of experience in a similar role, ideall"
-     ],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "lead",
-     "page_says_filled": false,
-     "text": "At Growy we are building the farms of the future. Indoors, vertically and pesticide-free. Our farm in Amsterdam is the first large-scale commercial vertical farm in the Netherlands. We grow salads, herbs and microgreens that we deliver to both supermarkets and restaurants across the Netherlands and "
-    }
-   },
-   {
-    "company": "Just Eat Takeaway",
-    "title": "Global CS Process & Policy Manager",
-    "url": "https://careers.justeattakeaway.com/global/en/job/R_054206/Global-CS-Process-Policy-Manager",
-    "details": {
-     "location": "Amsterdam, Netherlands",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
      "years": [],
      "sql": false,
      "api": false,
      "python": false,
      "seniority": "",
      "page_says_filled": false,
-     "text": "Ready for a challenge? Then Just Eat Takeaway.com might be the place for you. We’re a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it’s a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of mi"
+     "text": "Your challenge \n You'll be part of one of the fastest-growing markets within Channable. You'll work with digital marketing agencies, fast-growing webshops and the marketing teams behind well-known international brands, building a network across the French e-commerce landscape. Working with (senior) "
     }
    },
    {
-    "company": "Lightspeed",
-    "title": "Staff Technical Program Manager, Agentic Engineering",
-    "url": "https://www.lightspeedhq.com/careers/job/staff-technical-program-manager-agentic-engineering/6c7cf579-0f21-4893-a6d0-aba68eee0f83",
+    "company": "Channable",
+    "title": "Senior Customer Success Manager Benelux",
+    "url": "https://jobs.channable.com/o/senior-customer-success-manager-benelux-9",
     "details": {
-     "location": "Product | Remote in Canada",
-     "abroad": true,
-     "work_mode": "remote",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [
-      "tform delivery. What you need to bring: 8+ years of technical program management at the"
-     ],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "staff",
-     "page_says_filled": false,
-     "text": "Business types\nProducts\nPartners\nLogin\nMore\n866-932-1801\nFree trial\nCareers\nCulture\nHow we hire\nOpenings\nStaff Technical Program Manager, Agentic Engineering\nApply\nHi there! Thanks for stopping by 👋\nWe're looking for a Staff Technical Program Manager to join our new Agentic Engineering team and own "
-    }
-   },
-   {
-    "company": "Otrium",
-    "title": "Job list changed (Total: 8 openings) - read snippet",
-    "url": "https://otrium.careers.hibob.com/jobs",
-    "details": {
-     "text": ""
-    }
-   },
-   {
-    "company": "Rituals",
-    "title": "Business improvement project manager sourcing quality and regulatory",
-    "url": "https://careers.rituals.com/en-NL/jobs/business-improvement-project-manager-sourcing-quality-and-regulatory/R31605",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "",
-     "page_says_filled": false,
-     "text": "Share your talents\nYou will be part of the SQR Business Improvement Team, driving long-term strategy and leading cross-functional projects within the SQR department and beyond. While operational teams keep the business running, we help managers and teams step back, envision future goals, and build t"
-    }
-   },
-   {
-    "company": "ING",
-    "title": "Product Domain Lead Payments",
-    "url": "https://careers.ing.com/en/job/amsterdam/product-domain-lead-payments/3121/47202475584",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "hybrid",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [
-      "valent level of thinking and working. 8+ years of experience in product delivery, tran"
-     ],
-     "sql": false,
-     "api": true,
-     "python": false,
-     "seniority": "lead",
-     "page_says_filled": false,
-     "text": "Product Domain Lead Payments (BMG) \n Lead the future of global payments \n Are you an experienced product and people leader with a passion for payments, innovation and large-scale transformation? Do you thrive in complex environments where customer value, operational resilience, technology and regula"
-    }
-   },
-   {
-    "company": "ING",
-    "title": "Senior Product Manager ING Wonen",
-    "url": "https://careers.ing.com/en/job/amsterdam/senior-product-manager-ing-wonen/3121/47196459200",
-    "details": {
-     "location": "Amsterdam, NL",
+     "location": "Utrecht, Utrecht, Netherlands",
      "abroad": false,
      "work_mode": "hybrid",
      "dutch": "required",
-     "dutch_evidence": "You have strong interpersonal and collaboration skills, affinity with Business-to-IT implementations, and excellent spoken and written Dutch and English.",
-     "years": [],
+     "dutch_evidence": "Your language skills include excellent written and spoken Dutch (C2) and English at a C1 level.",
+     "years": [
+      "processes. What you bring: You have 3+ years' experience in Customer Success, Accoun"
+     ],
      "sql": false,
      "api": false,
      "python": false,
      "seniority": "senior",
      "page_says_filled": false,
-     "text": "Introduction \n Are you an experienced product manager with a passion for mortgages? The Dutch housing market is constantly evolving. Whether it concerns the housing shortage, the sustainable housing transition or changing interest rates, ING has a significant impact on both prospective and existing "
+     "text": "Channable is a fast-growing B2B SaaS platform driving digital commerce across the globe. By offering a fully integrated solution, we empower marketers, online stores, and digital agencies to manage, scale, and optimize their online activities. \n As the market leader in the Benelux, we owe our succes"
     }
    },
    {
-    "company": "ING",
-    "title": "Tribe Lead Product & Experience",
-    "url": "https://careers.ing.com/en/job/amsterdam/tribe-lead-product-and-experience/3121/47055130112",
+    "company": "Mollie",
+    "title": "CDD Operations Associate",
+    "url": "https://jobs.ashbyhq.com/mollie/5895110d-f972-488c-a40f-9d26015553df",
     "details": {
-     "location": "Amsterdam, NL",
+     "location": "Maastricht",
      "abroad": false,
      "work_mode": "hybrid",
      "dutch": "not mentioned",
      "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "associate",
+     "page_says_filled": false,
+     "text": "Build with us\nSince 2004, we've had one clear goal: to make payments and money management effortless for every business in Europe.\nToday, more than 250,000 companies use Mollie to get paid, manage money and grow – with products designed to be simple, scalable, and dependable.\nWith 950+ Mollies acros"
+    }
+   },
+   {
+    "company": "Mollie",
+    "title": "Merchant Risk Analyst",
+    "url": "https://jobs.ashbyhq.com/mollie/a58c1ae6-c9b5-4365-8039-751d5cb206c8",
+    "details": {
+     "location": "Maastricht",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Build with us\nSince 2004, we've had one clear goal: to make payments and money management effortless for every business in Europe.\nToday, more than 250,000 companies use Mollie to get paid, manage money and grow – with products designed to be simple, scalable, and dependable.\nWith 950+ Mollies acros"
+    }
+   },
+   {
+    "company": "Mollie",
+    "title": "Product Delivery Manager II - In Person Payments",
+    "url": "https://jobs.ashbyhq.com/mollie/42a2e220-2f7d-48d9-ac38-31ab269d63c9",
+    "details": {
+     "location": "Amsterdam (remote)",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Product Delivery Manager II - In Person Payments \nBuild with us\nBusinesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe.\nToday, more than 250,000 companies trust our al"
+    }
+   },
+   {
+    "company": "Mollie",
+    "title": "Platform Partner Manager",
+    "url": "https://jobs.ashbyhq.com/mollie/2370d8bb-396a-428b-b4c7-b43296f1870b",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "on-site",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
      "years": [
-      "ceed in this role, you bring: More than 10 years of leading relevant product, technology"
+      "ize opportunities. What you’ll bring - 3+ years of experience in a commercial role in e"
      ],
      "sql": false,
      "api": false,
      "python": false,
-     "seniority": "lead",
+     "seniority": "",
      "page_says_filled": false,
-     "text": "first published date 10/11/2026\n People & Hubs shapes the employee experience and provides the capabilities, services and environments that help ING’s people perform at their best. Within People & Hubs, Corporate Technology serves ING globally by delivering and operating technology products, platfor"
+     "text": "Build with us\nBusinesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe.\nToday, more than 250,000 companies trust our all-in-one platform to get paid, manage money and gr"
     }
    },
    {
-    "company": "ING",
-    "title": "Lead New Products MGA",
-    "url": "https://careers.ing.com/en/job/amsterdam/lead-new-products-mga/3121/46990069888",
+    "company": "Tebi",
+    "title": "Data Analyst",
+    "url": "https://jobs.ashbyhq.com/tebi/5ced1bab-fcbb-4506-afd8-d6b4ef46d5d5",
+    "details": {
+     "location": "Amsterdam",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": true,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "ABOUT US\nTebi is building a modern connected hospitality operating system that helps entrepreneurs run their business more intelligently and smoothly. In one seamless platform, Tebi embeds sales, reservations, kitchen, inventory, and payments (as well as all the data that powers it) helping to autom"
+    }
+   },
+   {
+    "company": "Tiqets",
+    "title": "Product Marketing Tech Performance",
+    "url": "https://tiqets.homerun.co/product-marketing-tech-performance",
+    "details": {
+     "location": "Amsterdam, NL (remote)",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [
+      "am make better decisions Requirements 1-3 years in product management, or in a related"
+     ],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Tiqets helps travellers discover and book museums, attractions and activities around the world. As part of Expedia Group, we bring our expertise in experiences to one of the world’s largest travel platforms.\n Who are we? We are revolutionizing the way people buy tickets to unforgettable experiences "
+    }
+   },
+   {
+    "company": "Tiqets",
+    "title": "Financial Strategy Analyst 3",
+    "url": "https://tiqets.homerun.co/financial-strategy-analyst-3",
     "details": {
      "location": "Amsterdam, NL",
      "abroad": false,
-     "work_mode": "hybrid",
+     "work_mode": "",
+     "dutch": "nice-to-have",
+     "dutch_evidence": "Fluent in English, the Dutch language is a plus",
+     "years": [
+      "ree in Finance, Controlling, Economics 4+ years of experience in a similar role Exper"
+     ],
+     "sql": true,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Tiqets helps travellers discover and book museums, attractions and activities around the world. As part of Expedia Group, we bring our expertise in experiences to one of the world’s largest travel platforms.\n Who are we? We are revolutionizing the way people buy tickets to unforgettable experiences "
+    }
+   },
+   {
+    "company": "Tiqets",
+    "title": "Operational Excellence Project Manager 2",
+    "url": "https://tiqets.homerun.co/operational-excellence-project-manager-2",
+    "details": {
+     "location": "Amsterdam, NL",
+     "abroad": false,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": false,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "Tiqets helps travellers discover and book museums, attractions and activities around the world. As part of Expedia Group, we bring our expertise in experiences to one of the world’s largest travel platforms.\n Who are we? We are revolutionizing the way people buy tickets to unforgettable experiences "
+    }
+   },
+   {
+    "company": "Woolsocks",
+    "title": "Operations Analyst",
+    "url": "https://apc.homerun.co/operations-analyst",
+    "details": {
+     "location": "Barcelona, ES",
+     "abroad": true,
+     "work_mode": "",
+     "dutch": "not mentioned",
+     "dutch_evidence": "",
+     "years": [],
+     "sql": false,
+     "api": true,
+     "python": false,
+     "seniority": "",
+     "page_says_filled": false,
+     "text": "At Woolsocks we're looking for a Operations Analyst to join our team.\n About Woolsocks\nWoolsocks' mission is to improve financial wellbeing across Europe by making cashback, money management, and rewards effortless, fun, and valuable. We turn everyday financial interactions into engaging experiences"
+    }
+   },
+   {
+    "company": "Woolsocks",
+    "title": "Junior Operations Specialist",
+    "url": "https://apc.homerun.co/junior-operations-specialist",
+    "details": {
+     "location": "NL",
+     "abroad": null,
+     "work_mode": "",
      "dutch": "required",
-     "dutch_evidence": "Vloeiende beheersing van de Nederlandse en Engelse taal.",
+     "dutch_evidence": "You're fluent in Dutch and English.",
      "years": [],
      "sql": false,
      "api": false,
      "python": false,
-     "seniority": "lead",
+     "seniority": "junior",
      "page_says_filled": false,
-     "text": "Als Lead New Products MGA geef je vorm aan een van de meest veelbelovende transformaties binnen de verzekeringsmarkt. Binnen ING Insurance bouwen we aan onze Managing General Agent-propositie, waarmee we meer verantwoordelijkheid nemen voor producten, prijsstelling, acceptatiemogelijkheden en distri"
+     "text": "At Woolsocks we're looking for a Junior Operations Specialist to join our team.\n About Woolsocks Woolsocks' mission is to improve financial wellbeing across Europeby making cashback, money management, and rewards effortless, fun, and valuable. We turn everyday financial interactions into engaging ex"
     }
    },
    {
-    "company": "ING",
-    "title": "Customer Journey Expert / Business Analyst – PSS Cash and Intraday Liquidity Management",
-    "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-business-analyst-pss-cash-and-intraday-liquidity-management/3121/46757977664",
+    "company": "Silverflow",
+    "title": "Operations Analyst",
+    "url": "https://silverflow.jobs.personio.com/job/2504366",
     "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
-     "work_mode": "hybrid",
-     "dutch": "not mentioned",
-     "dutch_evidence": "",
-     "years": [],
-     "sql": false,
-     "api": false,
-     "python": false,
-     "seniority": "",
-     "page_says_filled": false,
-     "text": "Are you ready to shape the future of intraday liquidity management at ING? As a Business Analyst for Cash and Intraday Liquidity Management, you connect Treasury, operations and technology to design new capabilities from concept through implementation. Your work will help automate and centralise ope"
-    }
-   },
-   {
-    "company": "ING",
-    "title": "Business Analyst - Digital Assets",
-    "url": "https://careers.ing.com/en/job/amsterdam/business-analyst-digital-assets/3121/45735845312",
-    "details": {
-     "location": "Amsterdam, NL",
-     "abroad": false,
+     "location": "NL",
+     "abroad": null,
      "work_mode": "hybrid",
      "dutch": "not mentioned",
      "dutch_evidence": "",
      "years": [
-      "strategy into execution. Requirements 10+ years' experience in Product Management, Busi"
+      "djacent analytical field. Experience: 1–3 years of experience in Finance, Consulting, T"
      ],
-     "sql": false,
-     "api": false,
+     "sql": true,
+     "api": true,
      "python": false,
      "seniority": "",
      "page_says_filled": false,
-     "text": "We are looking for a Senior Customer Journey Expert, Digital Assets to join our international team in Amsterdam.\n This role combines product management, delivery leadership, payments expertise and business analysis. You will help shape and deliver digital asset capabilities that enable new forms of "
+     "text": "Who is Silverflow?\n Silverflow is a cloud-native payment processing platform replacing rigid legacy systems with a single, data-rich API directly integrated with the card networks.\nThe company was founded in 2019 by payments industry leaders and entrepreneurs Robert Kraal, Paul Buying, and Anne-Will"
     }
    }
   ]
