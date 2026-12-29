@@ -7,6 +7,7 @@ Feeds with worldwide jobs are limited to Dutch and remote-Europe locations.
 import json
 import pathlib
 import re
+import unicodedata
 from urllib.parse import urljoin
 
 import hashlib
@@ -32,6 +33,17 @@ def greenhouse(board):
         if in_nl(loc):
             it = item(j["id"], j.get("title"), j.get("absolute_url"), loc, j.get("content") or "")
             out[it["id"]] = it
+    return out
+
+
+def bol():
+    """The feed holds only "x" as description and its links now redirect to a general list (Dec 2026).
+    The posting itself is at careers.bol.com/en/jobs/<title-slug>/<id>/; details.py reads the text there."""
+    out = greenhouse("bolcom")
+    for it in out.values():
+        ascii_title = unicodedata.normalize("NFKD", it["title"]).encode("ascii", "ignore").decode().lower()
+        slug = re.sub(r"[^a-z0-9]+", "-", ascii_title).strip("-")
+        it["url"] = f"https://careers.bol.com/en/jobs/{slug}/{it['id']}/"
     return out
 
 
@@ -127,7 +139,7 @@ def capisoft():
 
 API_SOURCES = {
     "Adyen": lambda: greenhouse("adyen"),
-    "Bol": lambda: greenhouse("bolcom"),
+    "Bol": bol,
     "Miro": lambda: greenhouse("realtimeboardglobal"),
     "Mollie": lambda: ashby("mollie"),
     "Tebi": lambda: ashby("tebi"),
