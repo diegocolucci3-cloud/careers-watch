@@ -214,6 +214,8 @@ API_SOURCES = {
 KEEP = re.compile(r"operation|\bops\b|implementation|integration|onboarding|delivery|partner|"
                   r"product|technical account|\btam\b|solution|customer success|marketplace|"
                   r"trust|safety|excellence|analyst|enablement|program|project|journey|"
+                  r"improvement|transformation|\bplatforms?\b|\bfraud\b|ticketing|automation|workflow|"   # 29 Dec 2026
+                  r"\b(release|change|incident) manage(r|ment)\b|\b(technical|business|functional) consultant|"
                   r"\bprocess(es)?\b|\b(technical|tech|product|partner) (customer )?support", re.I)
 # "engineering" alone is often just the department (Program Manager, ... Engineering); manager/lead roles still go
 # "stage" is the Dutch word for internship, not early-stage / late-stage / backstage

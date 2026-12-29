@@ -8,6 +8,11 @@ on:
     branches: [main]
     paths: ["sheet_sources.py", "watch.py", "tech_sources.py", "details.py", ".github/workflows/test-tab.yml"]
   workflow_dispatch:
+    inputs:
+      all_postings:
+        description: "Read every open posting as if new and save the details (data/test-details.json)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,7 +35,11 @@ jobs:
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
       - name: Dry run both watches
+        env:
+          MAX_PAGES: ${{ inputs.all_postings && '150' || '30' }}
+          ALL_POSTINGS: ${{ inputs.all_postings && '1' || '' }}
         run: |
+          if [ -n "$ALL_POSTINGS" ]; then rm -f data/current.json data/tech/current.json; fi
           python watch.py || true
           python watch.py tech || true
           python - <<'EOF'
@@ -46,6 +55,11 @@ jobs:
                            "warnings": d.get("warnings"), "details_coverage": d.get("details_coverage"),
                            "new": len(d["new"]), "closed": len(d["closed"]), "baseline": d["baseline_sources"],
                            "sample": [short(i) for i in (d["new"] + d.get("baseline_items", []))[:40]]}
+          import os
+          if os.environ.get("ALL_POSTINGS"):
+              full = {n: json.loads(pathlib.Path(p).read_text())["baseline_items"]
+                      for n, p in [("ticketing", "data/new.json"), ("tech", "data/tech/new.json")]}
+              pathlib.Path("/tmp/test-details.json").write_text(json.dumps(full, indent=1, ensure_ascii=False))
           pathlib.Path("/tmp/test-run.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
           print(json.dumps(out, indent=1, ensure_ascii=False))
           EOF
@@ -55,6 +69,7 @@ jobs:
           git checkout -- data
           git clean -fdq data
           cp /tmp/test-run.json data/test-run.json
+          if [ -f /tmp/test-details.json ]; then cp /tmp/test-details.json data/test-details.json; git add data/test-details.json; fi
           mkdir -p data/test-debug && cp /tmp/dbg/* data/test-debug/ 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"

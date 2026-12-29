@@ -2,7 +2,9 @@ name: careers-watch
 
 on:
   schedule:
-    - cron: "30 5 * * 1,3,5"   # 05:30 UTC Mon/Wed/Fri = 06:30 Amsterdam in winter (weekdays until 2 Dec 2026)
+    # Evening before each Mon/Wed/Fri check (22:17 Amsterdam in winter). GitHub has started runs up to 9 hours
+    # late since 18 Dec 2026; from here even that lands before the scheduled task reads the result at 10:36.
+    - cron: "17 21 * * 0,2,4"
   workflow_dispatch:          # adds a "Run workflow" button for manual runs
 
 permissions:

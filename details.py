@@ -2,7 +2,7 @@
 
 For each new posting (and each posting of a source read for the first time) this adds item["details"]:
   location, abroad, work_mode, dutch (+ evidence), years, sql / api / python mentions,
-  seniority, page_says_filled, and a trimmed text excerpt (intro + requirements section).
+  seniority, page_says_filled, and a text excerpt (opening lines, duties, requirements; perks left out).
 
 Text comes from the job-board feed when it includes the description (Greenhouse, Ashby,
 Recruitee, Lever, Personio, Booking); otherwise the posting page is opened in the browser
@@ -10,12 +10,14 @@ and its JobPosting JSON-LD (or the visible page text) is used.
 """
 import html
 import json
+import os
 import re
 
 from watch import NL_PLACES, REMOTE_EU, is_label
 
-MAX_PAGES = 30          # posting pages opened per run (feeds with text don't count)
-EXCERPT = 2500          # characters of text passed to the task per posting
+MAX_PAGES = int(os.environ.get("MAX_PAGES", "30"))   # posting pages opened per run (feeds with text don't count)
+EXCERPT = 5000          # characters of text passed to the task per posting
+INTRO = 600             # of which: opening lines, when the rest has to be cut
 
 NICE = re.compile(r"\b(plus|bonus|nice[- ]to[- ]have|advantage|preferred|asset|beneficial|desirable|pré|pluspunt)\b", re.I)
 REQ = re.compile(r"\b(fluent|fluency|native|excellent|good|strong|proficien\w*|business[- ]level|professional|"
@@ -23,9 +25,27 @@ REQ = re.compile(r"\b(fluent|fluency|native|excellent|good|strong|proficien\w*|b
                  r"essential|necessary|prerequisite|speak|vloeiend|uitstekend|goede?|vereist|verplicht|beheersing)\b", re.I)
 DUTCH_WORDS = {"jij", "jouw", "je", "wij", "we", "het", "een", "voor", "zijn", "ons", "onze", "bij", "werk",
                "ervaring", "functie", "wat", "wie", "naar", "ook", "niet", "heb", "hebt", "binnen", "vacature"}
-REQ_HEAD = re.compile(r"(what you (bring|need|have|'ll need)|requirements|qualifications|who you are|about you|"
-                      r"your profile|you have|you bring|what we('re| are) looking for|must[- ]haves?|"
-                      r"wat (breng|vragen|neem) |wie ben jij|jouw profiel|functie-?eisen)", re.I)
+# Section headings. Matched at the start of a short line only: the same words turn up in the middle of
+# sentences ("translate requirements into ...", "you have no problem ..."), where the text was cut before.
+REQ_HEAD = re.compile(
+    r"what (do )?(you|you'll|you will|we) ?(need|bring|have|ask|expect|look for)|what (we're|we are|are we) looking for|"
+    r"what you('ll| will) (need|bring)|(minimum |basic |preferred |key |job |role )?(requirements?|qualifications?)\b|"
+    r"who (you are|are you)|about you\b|(your|the|ideal|candidate) ?(candidate )?profile|you (have|bring)\b|you('re| are) (someone|a )|"
+    r"(must|nice)[- ]?(to )?haves?|(your )?(skills|experience)\b|(is this|does this sound like) you|this is you|"
+    r"how to succeed|knowledge and skills|"
+    r"wat (breng|vragen|neem|verwachten|heb) |wie ben jij|dit ben jij|dit breng|jouw profiel|jij (hebt|bent)|functie-?eisen", re.I)
+DUTY_HEAD = re.compile(
+    r"what (you'll|you will|will you|you|you'd) ?(be )?(do|doing|ship|own|work on|deliver|be responsible)|"
+    r"(your |the |key |main |core |job |role )*(responsibilities|duties|tasks|accountabilities|impact|mission|role|challenge|job)\b|"
+    r"key result areas|about (the|this) (role|job|position)|in this role|the (opportunity|position)|"
+    r"(these are|as an? .{3,60}you)|how you('ll| will) (make|contribute)|day[- ]to[- ]day|a (typical )?day|job description|"
+    r"wat ga (je|jij) doen|wat (je|jij) (gaat )?doe|jouw (rol|functie|taken|werk)|de (functie|rol)|dit ga (je|jij)|(over )?de vacature", re.I)
+PERK_HEAD = re.compile(
+    r"what (we|we'll|we will|you'll|you will|you|you can|do we|'s in it)( can)? ?(offer|get|give|gain|receive|expect from us|for you)|what's in it|"
+    r"what's in (it|store)|(our |your |the )?(perks|benefits)|why (join|you'll love|work|us|choose)|we offer|our offer|"
+    r"(diversity|equal opportunit|inclusion)|about (us|our company|the company)|"
+    r"at \w+, this is how we play|(how to apply|application process|recruitment process|hiring process|interview process|next steps)|"
+    r"wat (wij|we) bieden|wat (krijg|bieden)|dit (krijg|bieden)|(onze )?arbeidsvoorwaarden|ons aanbod|over ons|solliciteren", re.I)
 
 
 def clean(raw):
@@ -96,14 +116,56 @@ def dutch_need(text, title=""):
     return "not mentioned", ""
 
 
+def heading(line):
+    """'req' | 'duty' | 'perk' if the line is a section heading, else None."""
+    l = re.sub(r"^[^\w']+", "", line.replace("\u2019", "'")).strip()
+    if not l or len(l) > 70 or l.endswith((".", ",", ";")) or len(l.split()) > 11:
+        return None
+    for kind, pat in (("perk", PERK_HEAD), ("req", REQ_HEAD), ("duty", DUTY_HEAD)):
+        m = pat.match(l)
+        # a bullet like "Experience with Jira" or "You have 3 years ..." is content, not a heading
+        if m and (len(l) - m.end() <= 25 or l.endswith((":", "?"))) and not re.search(r"\d", l):
+            if kind != "req" or l.endswith((":", "?")) or not re.match(r"(?i)(you (have|bring)|jij (hebt|bent)|skills|experience)\b.{8,}", l):
+                return kind
+    return None
+
+
+def cut(t, n):
+    """At most n characters, ending at a line or sentence end where possible."""
+    if len(t) <= n:
+        return t
+    p = max(t.rfind("\n", 0, n), t.rfind(". ", 0, n) + 1)
+    return t[:p if p > n * 0.6 else n].rstrip() + " [...]"
+
+
 def excerpt(text):
+    """The posting without its perks, about-us and how-to-apply sections. If that is still too long:
+    opening lines + duties + requirements, each with its own share, so neither pushes the other out."""
     if len(text) <= EXCERPT:
         return text
-    m = REQ_HEAD.search(text, 300)
-    if m:
-        head = text[:800]
-        return head + " [...] " + text[m.start():m.start() + EXCERPT - 800]
-    return text[:EXCERPT]
+    parts, kind = [["intro", ""]], None
+    for line in text.split("\n"):
+        k = heading(line)
+        if k and k != kind:
+            parts.append([k, ""])
+            kind = k
+        parts[-1][1] += line + "\n"
+    body = "\n".join(p[1].strip() for p in parts if p[0] != "perk").strip()
+    if len(body) < 600:              # the headings misled us: better too much than too little
+        body, parts = text, [["intro", text]]
+    if len(body) <= EXCERPT:
+        return body
+    sec = {k: "\n".join(p[1].strip() for p in parts if p[0] == k) for k in ("intro", "duty", "req")}
+    if not (sec["duty"] or sec["req"]):
+        # no headings at all (text in one block): start plus the end, where requirements usually are
+        return cut(body, EXCERPT * 3 // 5) + "\n" + body[-(EXCERPT * 2 // 5):]
+    # without a duties heading the duties sit in the opening text, so that gets the larger share
+    intro = cut(sec["intro"].strip(), INTRO if sec["duty"] and sec["req"] else EXCERPT // 2)
+    room = EXCERPT - len(intro)
+    duty, req = sec["duty"], sec["req"]
+    d_room = max(room // 2, room - len(req))
+    r_room = max(room // 2, room - len(duty))
+    return "\n".join(x for x in (intro, cut(duty, d_room), cut(req, r_room)) if x)
 
 
 def analyse(title, location, text):
